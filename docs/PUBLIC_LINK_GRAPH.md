@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-11-27
+Generated: 2026-11-28
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **240**
+- Total indexed records: **241**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -138,6 +138,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Coin Physics & Triple Buffer Atomic Swap Pack & Engine Kit](pages/itch-coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts.html) | Itch Asset Pack | https://garebearproductionz.itch.io/coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [COSMIC DISRUPTION – Free Fast-Paced Game Music Pack](pages/itch-cosmic-disruption-free-fast-paced-game-music-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/cosmic-disruption-free-fast-paced-game-music-pack | itch, game-assets, garebearproductionz |
 | [Crawl Space SVG Live Backdrop Engine & Animated Prop Layers](pages/itch-crawl-space-svg-live-backdrop-engine-animated-props.html) | Itch Asset Pack | https://garebearproductionz.itch.io/crawl-space-svg-live-backdrop-engine-animated-props | itch, game-assets, garebearproductionz |
+| [Crimson Gothic Bundle](pages/itch-crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art | itch, game-assets, garebearproductionz |
 | [Dark City - Rainy Industrial Night City Backdrop](pages/itch-dark-city-rainy-industrial-night-city-backdrop.html) | Itch Asset Pack | https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop | itch, game-assets, garebearproductionz |
 | [Dark Fantasy Dungeon Builder - Free Four-Realm Tileset](pages/itch-dark-fantasy-dungeon-builder-free-four-realm-tileset.html) | Itch Asset Pack | https://garebearproductionz.itch.io/dark-fantasy-dungeon-builder-free-four-realm-tileset | itch, game-assets, garebearproductionz |
 | [Dark Fantasy Modular GUI Pack - 704 UI Assets + 160 Icons](pages/itch-dark-fantasy-modular-gui-pack-704-ui-assets-160-icons.html) | Itch Asset Pack | https://garebearproductionz.itch.io/dark-fantasy-modular-gui-pack-704-ui-assets-160-icons | itch, game-assets, garebearproductionz |

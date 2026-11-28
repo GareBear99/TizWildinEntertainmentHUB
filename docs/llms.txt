@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-11-27
+Generated: 2026-11-28
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -325,7 +325,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: https://github.com/GareBear99/TizWildinEntertainmentHUB
   Tags: itch, game-assets, seller-page, vfx, svg, pixel-art, storefront
 
-- 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1: Programmable animated SVG backdrop pipeline pack for layered game scenes and moving environments. Official GareBearProductionz itch product ($2.50 -50%) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+- 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1: Programmable animated SVG backdrop pipeline pack for layered game scenes and moving environments. Official GareBearProductionz itch product ($3.75 -25%) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-10-svg-programmable-live-backdrop-pipelines.html
   Public URL: https://garebearproductionz.itch.io/10-svg-programmable-live-backdrop-pipelines
   GitHub: N/A
@@ -565,7 +565,13 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Dark City - Rainy Industrial Night City Backdrop: Rainy industrial night-city backdrop: 3 fences, wet streets, rain, embers. 282 files. Official GareBearProductionz itch product ($6.37 -25%) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+- Crimson Gothic Bundle: Four crimson gothic packs in one: 2 parallax backdrops, brick-road floors, and 24 undead with full animations. Official GareBearProductionz itch product ($5.24 -25%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art.html
+  Public URL: https://garebearproductionz.itch.io/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Dark City - Rainy Industrial Night City Backdrop: Rainy industrial night-city backdrop: 3 fences, wet streets, rain, embers. 282 files. Official GareBearProductionz itch product ($4.25 -50%) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-dark-city-rainy-industrial-night-city-backdrop.html
   Public URL: https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop
   GitHub: N/A
@@ -943,7 +949,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: free, pyro, chibi, sprite, pixel-art, itch, game-assets, garebearproductionz
 
-- Reward Pocket Generator Formula: Reward-pocket generator formula for item/reward pipeline concepts. Official GareBearProductionz itch product ($0.75 -25%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Reward Pocket Generator Formula: Reward-pocket generator formula for item/reward pipeline concepts. Official GareBearProductionz itch product ($0.50 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-reward-pocket-generator-formula.html
   Public URL: https://garebearproductionz.itch.io/reward-pocket-generator-formula
   GitHub: N/A

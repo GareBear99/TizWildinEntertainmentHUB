@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-27T18:59:20Z",
+  "generatedAt": "2026-11-28T17:34:52Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 131,
-  "itemsWritten": 131,
-  "mediaReadyItems": 131,
+  "itemsParsed": 132,
+  "itemsWritten": 132,
+  "mediaReadyItems": 132,
   "detailStatus": [
     {
       "slug": "dark-city-rainy-industrial-night-city-backdrop",
@@ -39,6 +39,10 @@
     },
     {
       "slug": "slagworks-cinderhaul-6-map-animated-tileset",
+      "status": "ok"
+    },
+    {
+      "slug": "crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art",
       "status": "ok"
     },
     {
@@ -531,10 +535,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 235,
-    "liveUrls": 235,
+    "checkedUrls": 237,
+    "liveUrls": 237,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 375,
+    "deadCandidatesSkippedDuringEnrich": 376,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
