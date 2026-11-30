@@ -1,10 +1,14 @@
 {
-  "generatedAt": "2026-11-29T17:50:54Z",
+  "generatedAt": "2026-11-30T22:34:07Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 132,
-  "itemsWritten": 132,
-  "mediaReadyItems": 132,
+  "itemsParsed": 133,
+  "itemsWritten": 133,
+  "mediaReadyItems": 133,
   "detailStatus": [
+    {
+      "slug": "tidewreck-harbor-blossom-shrine",
+      "status": "ok"
+    },
     {
       "slug": "dark-city-rainy-industrial-night-city-backdrop",
       "status": "ok"
@@ -535,10 +539,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 237,
-    "liveUrls": 237,
+    "checkedUrls": 239,
+    "liveUrls": 239,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 376,
+    "deadCandidatesSkippedDuringEnrich": 377,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

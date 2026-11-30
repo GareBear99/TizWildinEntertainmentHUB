@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "name": "TizWildin Entertainment HUB Public Link Index",
   "description": "Static crawler-friendly index of TizWildin audio, producer, public list, credibility, and ARC source-spine routes.",
   "owner": "GareBear99",
   "baseUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB",
-  "itemCount": 241,
+  "itemCount": 242,
   "items": [
     {
       "cluster": "AI and Automation Tools",
@@ -3414,7 +3414,7 @@
       "source_manifest": "all_items.json",
       "page_slug": "itch-flags-banners-collection-vol-1",
       "render_page": true,
-      "cover": "https://img.itch.zone/aW1hZ2UvNTMzNjE3Ny8zMjA3OTY5Ni5naWY=/original/tH93gl.gif",
+      "cover": "https://img.itch.zone/aW1nLzMzMDczMDcwLmpwZWc=/original/vaKNyX.jpeg",
       "animated": "https://img.itch.zone/aW1nLzMyMDc5MDI1LmdpZg==/original/3gEnhG.gif",
       "id": "itch-flags-banners-collection-vol-1",
       "page": "pages/itch-flags-banners-collection-vol-1.html",
@@ -5782,6 +5782,35 @@
       "page": "pages/itch-thor-mjolnir-svg-physics-engine.html",
       "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-thor-mjolnir-svg-physics-engine.html",
       "canonicalUrl": "https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine",
+      "repoUrl": "",
+      "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
+    },
+    {
+      "cluster": "Game Asset Store / Itch Inventory",
+      "kind": "Itch Game Tool / Formula",
+      "name": "TideWreck Harbor + Blossom Shrine",
+      "description": "Two side-view beat-'em-up pixel maps - a shipwreck harbour at dusk and a shrine garden in cherry-blossom season. Official GareBearProductionz itch product ($12.50 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.",
+      "repo": "",
+      "url": "https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine",
+      "docs": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html",
+      "status": "released",
+      "tags": [
+        "itch",
+        "game-assets",
+        "garebearproductionz"
+      ],
+      "priority": 42,
+      "license": "See individual itch page",
+      "language": "HTML / JavaScript / Assets",
+      "source_manifest": "all_items.json",
+      "page_slug": "itch-tidewreck-harbor-blossom-shrine",
+      "render_page": true,
+      "cover": "https://img.itch.zone/aW1hZ2UvNTQ4MDc5Mi8zMzA2MDQ4MS5naWY=/original/E6Wx%2BU.gif",
+      "animated": "https://img.itch.zone/aW1nLzMzMDYxMTUxLmdpZg==/original/ovw4h3.gif",
+      "id": "itch-tidewreck-harbor-blossom-shrine",
+      "page": "pages/itch-tidewreck-harbor-blossom-shrine.html",
+      "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-tidewreck-harbor-blossom-shrine.html",
+      "canonicalUrl": "https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine",
       "repoUrl": "",
       "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
     },

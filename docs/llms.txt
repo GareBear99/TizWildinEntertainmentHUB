@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-11-29
+Generated: 2026-11-30
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -1110,6 +1110,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine
   GitHub: N/A
   Tags: mjolnir, hammer, physics, svg, weapon, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle
+
+- TideWreck Harbor + Blossom Shrine: Two side-view beat-'em-up pixel maps - a shipwreck harbour at dusk and a shrine garden in cherry-blossom season. Official GareBearProductionz itch product ($12.50 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-tidewreck-harbor-blossom-shrine.html
+  Public URL: https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
 
 - Transparent D20 Dice Color 3D OBJ Pack: A 3D transparent D20 with glowing numbers, glass shading, hue-shifted colours, spin, roll, recolour, OBJ, PNG export. Official GareBearProductionz itch product ($9.75 -25%) in the Weapons, Props & Devices line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-d20-dice-color-3d-obj-pack.html
