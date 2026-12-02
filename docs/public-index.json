@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-02",
   "name": "TizWildin Entertainment HUB Public Link Index",
   "description": "Static crawler-friendly index of TizWildin audio, producer, public list, credibility, and ARC source-spine routes.",
   "owner": "GareBear99",
   "baseUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB",
-  "itemCount": 242,
+  "itemCount": 243,
   "items": [
     {
       "cluster": "AI and Automation Tools",
@@ -3420,6 +3420,35 @@
       "page": "pages/itch-flags-banners-collection-vol-1.html",
       "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-flags-banners-collection-vol-1.html",
       "canonicalUrl": "https://garebearproductionz.itch.io/flags-banners-collection-vol-1",
+      "repoUrl": "",
+      "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
+    },
+    {
+      "cluster": "Game Asset Store / Itch Inventory",
+      "kind": "Itch Game Tool / Formula",
+      "name": "Floating Platform — Cyberpunk Hover Deck",
+      "description": "Cyberpunk floating platform with looping hover-bob, neon rim and a 100 kg crate. Free GLBs for Blender & Godot. Official GareBearProductionz itch product (Free) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.",
+      "repo": "",
+      "url": "https://garebearproductionz.itch.io/floating-platform-cyberpunk-hover-deck",
+      "docs": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html",
+      "status": "released",
+      "tags": [
+        "itch",
+        "game-assets",
+        "garebearproductionz"
+      ],
+      "priority": 42,
+      "license": "See individual itch page",
+      "language": "HTML / JavaScript / Assets",
+      "source_manifest": "all_items.json",
+      "page_slug": "itch-floating-platform-cyberpunk-hover-deck",
+      "render_page": true,
+      "cover": "https://img.itch.zone/aW1hZ2UvNTQ5NzI3OS8zMzE1NDg0OS5naWY=/original/xpsRS1.gif",
+      "animated": "https://img.itch.zone/aW1nLzMzMTU1MDIxLmdpZg==/original/UH3SS0.gif",
+      "id": "itch-floating-platform-cyberpunk-hover-deck",
+      "page": "pages/itch-floating-platform-cyberpunk-hover-deck.html",
+      "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-floating-platform-cyberpunk-hover-deck.html",
+      "canonicalUrl": "https://garebearproductionz.itch.io/floating-platform-cyberpunk-hover-deck",
       "repoUrl": "",
       "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
     },

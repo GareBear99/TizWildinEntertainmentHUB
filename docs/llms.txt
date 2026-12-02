@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-11-30
+Generated: 2026-12-02
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -658,6 +658,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Flags & Banners Collection — Vol 1: 30 waving pixel-art flags: hanging banners, pole flags, pennants. Winter, gothic, hell, meadow and desert themes. Official GareBearProductionz itch product ($1.66 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-flags-banners-collection-vol-1.html
   Public URL: https://garebearproductionz.itch.io/flags-banners-collection-vol-1
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Floating Platform — Cyberpunk Hover Deck: Cyberpunk floating platform with looping hover-bob, neon rim and a 100 kg crate. Free GLBs for Blender & Godot. Official GareBearProductionz itch product (Free) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-floating-platform-cyberpunk-hover-deck.html
+  Public URL: https://garebearproductionz.itch.io/floating-platform-cyberpunk-hover-deck
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
