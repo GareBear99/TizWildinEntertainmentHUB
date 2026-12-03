@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-02T06:56:20Z",
+  "generatedAt": "2026-12-03T11:35:31Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 134,
-  "itemsWritten": 134,
-  "mediaReadyItems": 134,
+  "itemsParsed": 136,
+  "itemsWritten": 136,
+  "mediaReadyItems": 136,
   "detailStatus": [
+    {
+      "slug": "flags-and-banners-collection-vol-3-country-flags",
+      "status": "ok"
+    },
+    {
+      "slug": "flags-and-banners-collection-vol-2-banner-themes",
+      "status": "ok"
+    },
     {
       "slug": "floating-platform-cyberpunk-hover-deck",
       "status": "ok"
@@ -135,7 +143,7 @@
     },
     {
       "slug": "coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "orerry-solar-system-pack",
@@ -543,10 +551,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 241,
-    "liveUrls": 241,
+    "checkedUrls": 245,
+    "liveUrls": 245,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 378,
+    "deadCandidatesSkippedDuringEnrich": 379,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

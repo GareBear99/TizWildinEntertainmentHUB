@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-02
+Generated: 2026-12-03
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -655,9 +655,21 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Flags & Banners Collection — Vol 1: 30 waving pixel-art flags: hanging banners, pole flags, pennants. Winter, gothic, hell, meadow and desert themes. Official GareBearProductionz itch product ($1.66 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Flags & Banners Collection — Vol 1: 30 waving pixel-art flags: hanging banners, pole flags, pennants. Winter, gothic, hell, meadow and desert themes. Official GareBearProductionz itch product ($1.33 -60%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-flags-banners-collection-vol-1.html
   Public URL: https://garebearproductionz.itch.io/flags-banners-collection-vol-1
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Flags and Banners Collection — Vol. 2: Banner Themes: 26 animated banner themes — hanging banners, pole flags and pennants matched to the TizWildin packs. Official GareBearProductionz itch product ($2.40 -60%) in the Audio, Music & DSP line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-flags-and-banners-collection-vol-2-banner-themes.html
+  Public URL: https://garebearproductionz.itch.io/flags-and-banners-collection-vol-2-banner-themes
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Flags and Banners Collection — Vol. 3: 197 Country Flags: 197 animated country flags + 197 flat mocks — every nation on a gold-topped pole. Official GareBearProductionz itch product ($4 -60%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-flags-and-banners-collection-vol-3-country-flags.html
+  Public URL: https://garebearproductionz.itch.io/flags-and-banners-collection-vol-3-country-flags
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
