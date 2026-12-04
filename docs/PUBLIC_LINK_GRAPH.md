@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-03
+Generated: 2026-12-04
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **245**
+- Total indexed records: **247**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -162,6 +162,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [FreeEQ8 (Most Advanced EQ OpenSource)](pages/itch-freeeq8-most-advanced-free-eq-opensource.html) | Itch Asset Pack | https://garebearproductionz.itch.io/freeeq8-most-advanced-free-eq-opensource | freeeq8, audio, plugin, eq, open-source, itch, game-assets, garebearproductionz |
 | [Frostbound Arena - Winter Pixel Arena Kit (Tileset, Heroes, Enemies, Boss, UI, SFX + Music)](pages/itch-frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music.html) | Itch Asset Pack | https://garebearproductionz.itch.io/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music | itch, game-assets, garebearproductionz |
 | [FrostFall - Christmas Elves](pages/itch-frostfall-christmas-elves.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/frostfall-christmas-elves | itch, game-assets, garebearproductionz |
+| [GENERATOR: RIFT ASCENT — Infinite Heat](pages/itch-generator-rift-ascent-infinite-heat.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat | itch, game-assets, garebearproductionz |
 | [Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays](pages/itch-gossamer-pixel-cobwebs-corner-webs-screen-overlays.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/gossamer-pixel-cobwebs-corner-webs-screen-overlays | itch, game-assets, garebearproductionz |
 | [GW3 Style 2D Projected 3D Grid World Synth Engine (Free)](pages/itch-gw3-style-2d-projected-3d-grid-world-engine.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/gw3-style-2d-projected-3d-grid-world-engine | free, grid, engine, 2d, 3d, itch, game-assets, garebearproductionz |
 | [Halloween Asset & Audio SFX Pack (FREE)](pages/itch-halloween-asset-audio-sfx-pack-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/halloween-asset-audio-sfx-pack-free | itch, game-assets, garebearproductionz |
@@ -178,6 +179,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Impact FX Lite - Free Pixel VFX + SFX Sampler](pages/itch-impact-fx-lite-free-pixel-vfx-sfx-sampler.html) | Itch Asset Pack | https://garebearproductionz.itch.io/impact-fx-lite-free-pixel-vfx-sfx-sampler | itch, game-assets, garebearproductionz |
 | [Infernal Archetype Sprites (FREE)](pages/itch-infernal-archetypes.html) | Itch Asset Pack | https://garebearproductionz.itch.io/infernal-archetypes | free, infernal, sprites, demon, pixel-art, itch, game-assets, garebearproductionz |
 | [Japanese Dojo Tileset (FREE)](pages/itch-japanese-dojo-tileset-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/japanese-dojo-tileset-free | itch, game-assets, garebearproductionz |
+| [Jungle Eye Temple — Aurora Fire Synth Engine](pages/itch-jungle-eye-temple-aurora-fire-synth-engine.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/jungle-eye-temple-aurora-fire-synth-engine | itch, game-assets, garebearproductionz |
 | [Live Pentagram Formula 2D-2.5D](pages/itch-live-pentagram-formula-2d-3d.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/live-pentagram-formula-2d-3d | pentagram, ritual, 2d, 2.5d, formula, itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Live Smog VFX & Shadow Run Map Layers](pages/itch-shadow-run-map-layers-live-smog-fx.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/shadow-run-map-layers-live-smog-fx | itch, game-assets, garebearproductionz |
 | [Live SVG Icon Starter Kit Pipeline + 4 Live Hell FX Icons](pages/itch-svg-icon-starter-kit-pipeline.html) | Itch Asset Pack | https://garebearproductionz.itch.io/svg-icon-starter-kit-pipeline | icons, svg, hell, starter-kit, live-fx, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |

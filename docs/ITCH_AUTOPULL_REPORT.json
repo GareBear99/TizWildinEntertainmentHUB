@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-03T11:35:31Z",
+  "generatedAt": "2026-12-04T17:59:01Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 136,
-  "itemsWritten": 136,
-  "mediaReadyItems": 136,
+  "itemsParsed": 138,
+  "itemsWritten": 138,
+  "mediaReadyItems": 137,
   "detailStatus": [
+    {
+      "slug": "jungle-eye-temple-aurora-fire-synth-engine",
+      "status": "ok"
+    },
+    {
+      "slug": "generator-rift-ascent-infinite-heat",
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat: curl failed (22): curl: (22) The requested URL returned error: 429"
+    },
     {
       "slug": "flags-and-banners-collection-vol-3-country-flags",
       "status": "ok"
@@ -107,7 +115,7 @@
     },
     {
       "slug": "the-ultimate-everything-laser-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "animated-vfx-ui-pack-80-assets",
@@ -143,7 +151,7 @@
     },
     {
       "slug": "coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "orerry-solar-system-pack",
@@ -163,7 +171,7 @@
     },
     {
       "slug": "pharaohs-sands-crowds",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pharaohs-sands-crowds: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "arena-crowds-collection",
@@ -195,7 +203,7 @@
     },
     {
       "slug": "boss-backgrounds-free-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/boss-backgrounds-free-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "subwoofer-crown-bass-pack",
@@ -231,7 +239,7 @@
     },
     {
       "slug": "riftedge-1001-slash-fx",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/riftedge-1001-slash-fx: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "slash-fx-101",
@@ -347,7 +355,7 @@
     },
     {
       "slug": "aaaa-layered-mountain-dynamic-sky-live-backdrop-engine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "aaaa-pixel-combat-timeline-engine",
@@ -383,7 +391,7 @@
     },
     {
       "slug": "vfx-test-room-elemental-frequency-arena-engine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/vfx-test-room-elemental-frequency-arena-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "the-cathedral-of-madness-concept-pixel-art",
@@ -395,7 +403,7 @@
     },
     {
       "slug": "scarlette-witchs-darkhold-sprite-free",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "hells-jukebox-nekranomicon-author-cthulu",
@@ -463,7 +471,7 @@
     },
     {
       "slug": "spectral-icon-svg-pipeline-kit",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "thor-mjolnir-svg-physics-engine",
@@ -551,10 +559,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 245,
-    "liveUrls": 245,
+    "checkedUrls": 247,
+    "liveUrls": 247,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 379,
+    "deadCandidatesSkippedDuringEnrich": 333,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
