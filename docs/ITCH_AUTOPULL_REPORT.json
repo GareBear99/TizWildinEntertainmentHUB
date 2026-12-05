@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T17:59:01Z",
+  "generatedAt": "2026-12-05T18:00:06Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
   "itemsParsed": 138,
   "itemsWritten": 138,
-  "mediaReadyItems": 137,
+  "mediaReadyItems": 138,
   "detailStatus": [
     {
       "slug": "jungle-eye-temple-aurora-fire-synth-engine",
@@ -11,7 +11,7 @@
     },
     {
       "slug": "generator-rift-ascent-infinite-heat",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "flags-and-banners-collection-vol-3-country-flags",
@@ -115,7 +115,7 @@
     },
     {
       "slug": "the-ultimate-everything-laser-pack",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "animated-vfx-ui-pack-80-assets",
@@ -171,7 +171,7 @@
     },
     {
       "slug": "pharaohs-sands-crowds",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pharaohs-sands-crowds: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "arena-crowds-collection",
@@ -203,7 +203,7 @@
     },
     {
       "slug": "boss-backgrounds-free-pack",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/boss-backgrounds-free-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "subwoofer-crown-bass-pack",
@@ -239,7 +239,7 @@
     },
     {
       "slug": "riftedge-1001-slash-fx",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/riftedge-1001-slash-fx: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "slash-fx-101",
@@ -355,7 +355,7 @@
     },
     {
       "slug": "aaaa-layered-mountain-dynamic-sky-live-backdrop-engine",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "aaaa-pixel-combat-timeline-engine",
@@ -391,7 +391,7 @@
     },
     {
       "slug": "vfx-test-room-elemental-frequency-arena-engine",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/vfx-test-room-elemental-frequency-arena-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "the-cathedral-of-madness-concept-pixel-art",
@@ -399,11 +399,11 @@
     },
     {
       "slug": "pride-crown-concept-art",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pride-crown-concept-art: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "scarlette-witchs-darkhold-sprite-free",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "hells-jukebox-nekranomicon-author-cthulu",
@@ -471,7 +471,7 @@
     },
     {
       "slug": "spectral-icon-svg-pipeline-kit",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "thor-mjolnir-svg-physics-engine",
@@ -559,10 +559,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 247,
-    "liveUrls": 247,
+    "checkedUrls": 248,
+    "liveUrls": 248,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 333,
+    "deadCandidatesSkippedDuringEnrich": 368,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
