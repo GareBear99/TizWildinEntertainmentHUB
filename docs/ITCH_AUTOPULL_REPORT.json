@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-05T18:00:06Z",
+  "generatedAt": "2026-12-06T17:54:26Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 138,
-  "itemsWritten": 138,
-  "mediaReadyItems": 138,
+  "itemsParsed": 146,
+  "itemsWritten": 146,
+  "mediaReadyItems": 146,
   "detailStatus": [
-    {
-      "slug": "jungle-eye-temple-aurora-fire-synth-engine",
-      "status": "ok"
-    },
     {
       "slug": "generator-rift-ascent-infinite-heat",
       "status": "ok"
@@ -39,6 +35,42 @@
     },
     {
       "slug": "santas-steampunk-workshop-cursed-toys-bundle",
+      "status": "ok"
+    },
+    {
+      "slug": "the-machine-steampunk-boss-clockwork-minions",
+      "status": "ok"
+    },
+    {
+      "slug": "brick-room-vol-5",
+      "status": "ok"
+    },
+    {
+      "slug": "brick-floors-vol-4",
+      "status": "ok"
+    },
+    {
+      "slug": "brick-wall-pack-vol-3",
+      "status": "ok"
+    },
+    {
+      "slug": "brick-wall-pack-vol-2",
+      "status": "ok"
+    },
+    {
+      "slug": "brick-wall-pack-vol-1",
+      "status": "ok"
+    },
+    {
+      "slug": "brick-wall-border",
+      "status": "ok"
+    },
+    {
+      "slug": "mode-7",
+      "status": "ok"
+    },
+    {
+      "slug": "jungle-eye-temple-aurora-fire-synth-engine",
       "status": "ok"
     },
     {
@@ -87,7 +119,7 @@
     },
     {
       "slug": "pharaohs-sands-desert-sun-court-arena-kit",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "pharaohs-sands-warriors",
@@ -218,6 +250,10 @@
       "status": "ok"
     },
     {
+      "slug": "pixel-hunnies",
+      "status": "ok"
+    },
+    {
       "slug": "avatar-generator",
       "status": "ok"
     },
@@ -306,10 +342,6 @@
       "status": "ok"
     },
     {
-      "slug": "mode-7",
-      "status": "ok"
-    },
-    {
       "slug": "bundle",
       "status": "ok"
     },
@@ -387,7 +419,7 @@
     },
     {
       "slug": "wraith-necropolis-gate-backdrop",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "vfx-test-room-elemental-frequency-arena-engine",
@@ -399,7 +431,7 @@
     },
     {
       "slug": "pride-crown-concept-art",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pride-crown-concept-art: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "scarlette-witchs-darkhold-sprite-free",
@@ -559,10 +591,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 248,
-    "liveUrls": 248,
+    "checkedUrls": 264,
+    "liveUrls": 264,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 368,
+    "deadCandidatesSkippedDuringEnrich": 369,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

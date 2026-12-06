@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -523,6 +523,42 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- Brick Floors Vol 4: Brick floors in six colors — parquet and paver patterns for rooms, levels, and scenery Official GareBearProductionz itch product ($1.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-floors-vol-4.html
+  Public URL: https://garebearproductionz.itch.io/brick-floors-vol-4
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Brick Room Vol 5: Brick room walls, floors, and animated doors for rooms, levels, and scenery Official GareBearProductionz itch product ($2.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-room-vol-5.html
+  Public URL: https://garebearproductionz.itch.io/brick-room-vol-5
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Brick Wall Border - Free Pixel Art Wall and Border: Free brick wall tile and ornate border from The Machine. One palette. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-border.html
+  Public URL: https://garebearproductionz.itch.io/brick-wall-border
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Brick Wall Pack Vol 1: 12 brick wall variants with 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-1.html
+  Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-1
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Brick Wall Pack Vol 2: Basketweave and Flemish brick walls in 6 colors — 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-2.html
+  Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-2
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Brick Wall Pack Vol 3: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery. Official GareBearProductionz itch product ($1.99 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-3.html
+  Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-3
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Cash Cloud Sprite Pack (FREE): A clean vector currency pack for game UI: symbol, sigil, pulse, rain, loader spinner, animated loops. SVG and PNG. Official GareBearProductionz itch product (FREE) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-cash-cloud.html
   Public URL: https://garebearproductionz.itch.io/cash-cloud
@@ -943,6 +979,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: free, hammer, physics, 2d, 2.5d, itch, game-assets, garebearproductionz
 
+- Pixel Hunnies - Succubus Siren Ghost Neko Demon Angel Pixel Sprites: 6 adult pixel hunnies, 5 expressions each, censored + uncensored variants, 60 transparent PNG sprites Official GareBearProductionz itch product ($1) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-pixel-hunnies.html
+  Public URL: https://garebearproductionz.itch.io/pixel-hunnies
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Pixel MegaBot Rigging Concept + SVG (Free): Free MegaBot rigging concept assets and SVG. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-megabot-rigging-concept-free.html
   Public URL: https://garebearproductionz.itch.io/megabot-rigging-concept-free
@@ -1126,6 +1168,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - THE KING'S GAMBIT - GOTHIC ARENA KIT v1.0.0: THE KING'S GAMBIT - GOTHIC ARENA KIT Official GareBearProductionz itch product ($2.25 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-the-kings-gambit-gothic-arena-kit-v100.html
   Public URL: https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle): An animated brass boss machine-face with a full fight kit, plus 24 clockwork minions. One palette. Official GareBearProductionz itch product ($3.99 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-the-machine-steampunk-boss-clockwork-minions.html
+  Public URL: https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 

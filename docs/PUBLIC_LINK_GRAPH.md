@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **247**
+- Total indexed records: **255**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -131,6 +131,12 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Black & Red Dice SVG & PNG 2D-3D Export Engine](pages/itch-black-red-dice-svg-png-export-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/black-red-dice-svg-png-export-engine | itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Blood Bound by Pixel Scythe & SVG (FREE)](pages/itch-blood-bound-scythe-svg-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/blood-bound-scythe-svg-free | free, scythe, weapon, svg, pixel-art, itch, game-assets, garebearproductionz |
 | [Boss Backgrounds — Free Pack](pages/itch-boss-backgrounds-free-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/boss-backgrounds-free-pack | itch, game-assets, garebearproductionz |
+| [Brick Floors Vol 4](pages/itch-brick-floors-vol-4.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-floors-vol-4 | itch, game-assets, garebearproductionz |
+| [Brick Room Vol 5](pages/itch-brick-room-vol-5.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-room-vol-5 | itch, game-assets, garebearproductionz |
+| [Brick Wall Border - Free Pixel Art Wall and Border](pages/itch-brick-wall-border.html) | Itch Asset Pack | https://garebearproductionz.itch.io/brick-wall-border | itch, game-assets, garebearproductionz |
+| [Brick Wall Pack Vol 1](pages/itch-brick-wall-pack-vol-1.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-wall-pack-vol-1 | itch, game-assets, garebearproductionz |
+| [Brick Wall Pack Vol 2](pages/itch-brick-wall-pack-vol-2.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-wall-pack-vol-2 | itch, game-assets, garebearproductionz |
+| [Brick Wall Pack Vol 3](pages/itch-brick-wall-pack-vol-3.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-wall-pack-vol-3 | itch, game-assets, garebearproductionz |
 | [Cash Cloud Sprite Pack (FREE)](pages/itch-cash-cloud.html) | Itch Asset Pack | https://garebearproductionz.itch.io/cash-cloud | itch, game-assets, garebearproductionz |
 | [Chaos Arcanum Part 1 - Blood FX & More](pages/itch-ichor-glyph.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/ichor-glyph | itch, game-assets, garebearproductionz |
 | [Cinder Wastes - 283 Assets](pages/itch-cinder-wastes.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/cinder-wastes | itch, game-assets, garebearproductionz |
@@ -201,6 +207,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Pixel Abyssal Teleportation Device](pages/itch-pixel-abyssal-teleporter.html) | Itch Asset Pack | https://garebearproductionz.itch.io/pixel-abyssal-teleporter | teleporter, abyssal, pedestal, pixel-art, prop, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Pixel Blood & Bone Demon Scythe + SVG (FREE)](pages/itch-blood-bone-scythe.html) | Itch Asset Pack | https://garebearproductionz.itch.io/blood-bone-scythe | free, scythe, demon, weapon, svg, itch, game-assets, garebearproductionz |
 | [Pixel Elemental Velocity Weight Physics 2.5D Quake Hammer (FREE Thor Engine)](pages/itch-pixel-velocity-weight-physics-quake-hammer.html) | Itch Asset Pack | https://garebearproductionz.itch.io/pixel-velocity-weight-physics-quake-hammer | free, hammer, physics, 2d, 2.5d, itch, game-assets, garebearproductionz |
+| [Pixel Hunnies - Succubus Siren Ghost Neko Demon Angel Pixel Sprites](pages/itch-pixel-hunnies.html) | Itch Asset Pack | https://garebearproductionz.itch.io/pixel-hunnies | itch, game-assets, garebearproductionz |
 | [Pixel MegaBot Rigging Concept + SVG (Free)](pages/itch-megabot-rigging-concept-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/megabot-rigging-concept-free | free, megabot, rigging, svg, robot, itch, game-assets, garebearproductionz |
 | [Pride Crown Concept Sprite Art (Free)](pages/itch-pride-crown-concept-art.html) | Itch Asset Pack | https://garebearproductionz.itch.io/pride-crown-concept-art | free, crown, concept, sprite, pixel-art, itch, game-assets, garebearproductionz |
 | [Professional Grade Studio Violin Audio Synth Formula](pages/itch-professional-grade-studio-violin-audio-synth-formula.html) | Itch Asset Pack | https://garebearproductionz.itch.io/professional-grade-studio-violin-audio-synth-formula | audio, synth, violin, physical-modeling, formula, itch, game-assets, garebearproductionz |
@@ -232,6 +239,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [The Cathedral of Madness - Concept Pixel Art](pages/itch-the-cathedral-of-madness-concept-pixel-art.html) | Itch Asset Pack | https://garebearproductionz.itch.io/the-cathedral-of-madness-concept-pixel-art | cathedral, concept, pixel-art, dark-fantasy, itch, game-assets, garebearproductionz |
 | [The Infina Dix Engine (Ultimate Free Dice Pack)](pages/itch-infina-dix-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/infina-dix-engine | itch, game-assets, garebearproductionz |
 | [THE KING'S GAMBIT - GOTHIC ARENA KIT v1.0.0](pages/itch-the-kings-gambit-gothic-arena-kit-v100.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100 | itch, game-assets, garebearproductionz |
+| [The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle)](pages/itch-the-machine-steampunk-boss-clockwork-minions.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions | itch, game-assets, garebearproductionz |
 | [The WidowMaker: Live HD Vanta Black SVG 3 Phase Boss + GIF Exporter (Free)](pages/itch-the-widowmaker-live-vanta-black-svg-3-phase-boss.html) | Itch Asset Pack | https://garebearproductionz.itch.io/the-widowmaker-live-vanta-black-svg-3-phase-boss | free, boss, svg, gif, vanta-black, itch, game-assets, garebearproductionz |
 | [Thor Mjölnir 4 Set + SVG Physics Velocity Engine + Bonus Quake Hammer Set](pages/itch-thor-mjolnir-svg-physics-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine | mjolnir, hammer, physics, svg, weapon, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [TideWreck Harbor + Blossom Shrine](pages/itch-tidewreck-harbor-blossom-shrine.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine | itch, game-assets, garebearproductionz |
