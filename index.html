@@ -164,6 +164,13 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;background:ra
 <meta name="v1-build" content="V1_WITH_LISTS_TAB_2026">
 <meta name="v1-build" content="V1_START_HERE_AUDIO_PLUGINS_DEV_2026">
 <meta name="v1-build" content="V2_SAAS_POLISH_SOURCE_SPINE_HYBRID_2026">
+<!-- Google AdSense (HUB activates the account; ADMENSION never runs AdSense) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5584590642779290" crossorigin="anonymous"></script>
+<style>
+.hub-ad-rail{position:fixed;top:120px;width:160px;min-height:600px;display:none;z-index:5}
+.hub-ad-rail.left{left:12px}.hub-ad-rail.right{right:12px}
+@media(min-width:1620px){.hub-ad-rail{display:block}}
+</style>
 </head>
 <body>
 
@@ -1160,5 +1167,8 @@ loadCommunityStats();
 // ── Boot ──
 // init() is called via .then() chain above
 </script>
+<!-- Left/right side anchors: paste real AdSense display-unit slot IDs into data-ad-slot after approval; never invent slot IDs. Auto ads anchor format is account-side. -->
+<div class="hub-ad-rail left" id="hub-ad-left" data-ad-slot="" aria-label="Advertisement"></div>
+<div class="hub-ad-rail right" id="hub-ad-right" data-ad-slot="" aria-label="Advertisement"></div>
 </body>
 </html>
