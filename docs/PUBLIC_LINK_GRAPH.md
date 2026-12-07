@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-06
+Generated: 2026-12-07
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **255**
+- Total indexed records: **259**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -108,6 +108,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [The Ultimate Everything Laser Pack & Dynamic Generator Engine (49 Sprite Sheets)](pages/itch-the-ultimate-everything-laser-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack | laser, vfx, spritesheet, gif, json, offline-tool, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [(FREE) Pixel Paladin Hammer + Chibi](pages/itch-free-pixel-paladin-hammer-chibi.html) | Itch Asset Pack | https://garebearproductionz.itch.io/free-pixel-paladin-hammer-chibi | free, hammer, paladin, chibi, pixel-art, itch, game-assets, garebearproductionz |
 | [1,200 Animated Pixel Sigils - Magic Circles, Runes & Loading Spinners](pages/itch-1200-animated-pixel-sigils-magic-circles-runes-loading-spinners.html) | Itch Asset Pack | https://garebearproductionz.itch.io/1200-animated-pixel-sigils-magic-circles-runes-loading-spinners | itch, game-assets, garebearproductionz |
+| [1,488 Dark Fantasy Borders & Backgrounds](pages/itch-dark-fantasy-borders-backgrounds.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/dark-fantasy-borders-backgrounds | itch, game-assets, garebearproductionz |
 | [12 Sigil Color Dynamic Icon SVG Export Pack & Hover FX Engine](pages/itch-color-dynamic-sigils-svg-export-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/color-dynamic-sigils-svg-export-pack | sigil, svg, icons, live-icon, hover, export, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [120 Elemental VFX Pixel Abilities & Icons](pages/itch-120-elemental-vfx-pixel-abilities-icons.html) | Itch Asset Pack | https://garebearproductionz.itch.io/120-elemental-vfx-pixel-abilities-icons | itch, game-assets, garebearproductionz |
 | [256 pixel runes, glyphs & symbols that write themselves](pages/itch-256-pixel-runes-glyphs-symbols-that-write-themselves.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/256-pixel-runes-glyphs-symbols-that-write-themselves | itch, game-assets, garebearproductionz |
@@ -152,6 +153,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [DIVINITY — the Imperilator arms and the seven sins (FREE)](pages/itch-divinity-the-imperilator-arms-and-the-seven-sins.html) | Itch Asset Pack | https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins | itch, game-assets, garebearproductionz |
 | [Doom Style Ray Cast Engine & Asset Pack](pages/itch-doom-style-ray-trace-engine-asset-pack.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Elemental Wisp Sprite Pack](pages/itch-elemental-wisp-sprite-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elemental-wisp-sprite-pack | itch, game-assets, garebearproductionz |
+| [Ember Forge + Mirewood Swamp + Sunken Library — 3 Animated Pixel Scene Packs](pages/itch-ember-forge-mirewood-swamp-sunken-library.html) | Itch Asset Pack | https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE FX ENGINE](pages/itch-enchanted-sprite-fx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-fx-engine | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE VFX ENGINE](pages/itch-enchanted-sprite-vfx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Eternal Dungeon Card Deck — Volume I & II Part One](pages/itch-eternal-dungeon-core-deck.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/eternal-dungeon-core-deck | itch, game-assets, garebearproductionz |
@@ -216,6 +218,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Pyro-Maniac Chibi Sprite Pack (FREE)](pages/itch-pyromancy-chibi-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/pyromancy-chibi-pack | free, pyro, chibi, sprite, pixel-art, itch, game-assets, garebearproductionz |
 | [Reward Pocket Generator Formula](pages/itch-reward-pocket-generator-formula.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/reward-pocket-generator-formula | reward, generator, formula, items, game-dev, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Rift Edge - Laser Sword & Glow Slash Pack](pages/itch-rift-edge-laser-sword-glow-slash-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack | itch, game-assets, garebearproductionz |
+| [Rift Forever](pages/itch-rift-forever.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/rift-forever | itch, game-assets, garebearproductionz |
 | [Riftedge - 1001 Slash FX Pack](pages/itch-riftedge-1001-slash-fx.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/riftedge-1001-slash-fx | itch, game-assets, garebearproductionz |
 | [Santa's Steampunk Workshop & Cursed Toys Bundle](pages/itch-santas-steampunk-workshop-cursed-toys-bundle.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/santas-steampunk-workshop-cursed-toys-bundle | itch, game-assets, garebearproductionz |
 | [Scarlet Witch DarkHold Sprite (FREE)](pages/itch-scarlette-witchs-darkhold-sprite-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free | free, sprite, darkhold, pixel-art, itch, game-assets, garebearproductionz |
@@ -250,6 +253,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Wraith Necropolis Gate Backdrop & Layers FREE](pages/itch-wraith-necropolis-gate-backdrop.html) | Itch Asset Pack | https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop | free, wraith, necropolis, backdrop, layers, itch, game-assets, garebearproductionz |
 | [Yurei - Echo Shadow Character Pack](pages/itch-yurei-echo-shadow-character-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack | itch, game-assets, garebearproductionz |
 | [Yurei Shadow Fighters - Three Silhouette Characters](pages/itch-yurei-shadow-fighters-three-silhouette-characters.html) | Itch Asset Pack | https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters | itch, game-assets, garebearproductionz |
+| [∞SNIP3 — Infinity Snipe](pages/itch-infinity-snipe.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/infinity-snipe | itch, game-assets, garebearproductionz |
 
 ### Games and Interactive Demos
 

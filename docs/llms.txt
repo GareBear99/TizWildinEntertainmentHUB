@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-06
+Generated: 2026-12-07
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -385,6 +385,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- 1,488 Dark Fantasy Borders & Backgrounds: 1,488 PNG borders & backgrounds for dark fantasy games and UI Official GareBearProductionz itch product ($0.75 -25%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-dark-fantasy-borders-backgrounds.html
+  Public URL: https://garebearproductionz.itch.io/dark-fantasy-borders-backgrounds
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - 12 Sigil Color Dynamic Icon SVG Export Pack & Hover FX Engine: 12 animated color-dynamic sigil icons with hover lift, glow and SVG export tooling. Official GareBearProductionz itch product ($2.23 -33%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-color-dynamic-sigils-svg-export-pack.html
   Public URL: https://garebearproductionz.itch.io/color-dynamic-sigils-svg-export-pack
@@ -646,6 +652,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Elemental Wisp Sprite Pack: 8 elemental wisps, Graveglow, Nightveil, Bloodwick and more - 96 animation sets, 832 frames, 48 abilities, Wisp Studio. Official GareBearProductionz itch product ($2.16 -35%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elemental-wisp-sprite-pack.html
   Public URL: https://garebearproductionz.itch.io/elemental-wisp-sprite-pack
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Ember Forge + Mirewood Swamp + Sunken Library — 3 Animated Pixel Scene Packs: Three animated 480×270 parallax pixel-art scene packs with floors, fences, FX and props. Official GareBearProductionz itch product ($2.50) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-ember-forge-mirewood-swamp-sunken-library.html
+  Public URL: https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -1033,6 +1045,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- Rift Forever: A seeded generative-music engine — endless dark electronic riffs, yours to keep. Rhythm Play in browser Official GareBearProductionz itch product ($1.50) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-rift-forever.html
+  Public URL: https://garebearproductionz.itch.io/rift-forever
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Riftedge - 1001 Slash FX Pack: The full Riftedge set: 1,001 slash VFX animations for combat, dashes, finishers - free Slash FX 101 is just a tenth. Official GareBearProductionz itch product ($2.22 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-riftedge-1001-slash-fx.html
   Public URL: https://garebearproductionz.itch.io/riftedge-1001-slash-fx
@@ -1234,6 +1252,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Yurei Shadow Fighters - Three Silhouette Characters: Yurei Shadow Fighters Character Pack - 38 animations, 119 frames Official GareBearProductionz itch product ($2.34 -33%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-yurei-shadow-fighters-three-silhouette-characters.html
   Public URL: https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- ∞SNIP3 — Infinity Snipe: Neon pie-slice arena combat. Bank ricochet lasers, clear enemy tanks, survive the Royale — and don't shoot yourself. Shooter Play in browser Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-infinity-snipe.html
+  Public URL: https://garebearproductionz.itch.io/infinity-snipe
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 

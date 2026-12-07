@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-06T17:54:26Z",
+  "generatedAt": "2026-12-07T22:54:34Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 146,
-  "itemsWritten": 146,
-  "mediaReadyItems": 146,
+  "itemsParsed": 150,
+  "itemsWritten": 150,
+  "mediaReadyItems": 150,
   "detailStatus": [
+    {
+      "slug": "infinity-snipe",
+      "status": "ok"
+    },
+    {
+      "slug": "rift-forever",
+      "status": "ok"
+    },
     {
       "slug": "generator-rift-ascent-infinite-heat",
       "status": "ok"
@@ -19,6 +27,10 @@
     },
     {
       "slug": "floating-platform-cyberpunk-hover-deck",
+      "status": "ok"
+    },
+    {
+      "slug": "ember-forge-mirewood-swamp-sunken-library",
       "status": "ok"
     },
     {
@@ -67,6 +79,10 @@
     },
     {
       "slug": "mode-7",
+      "status": "ok"
+    },
+    {
+      "slug": "dark-fantasy-borders-backgrounds",
       "status": "ok"
     },
     {
@@ -119,7 +135,7 @@
     },
     {
       "slug": "pharaohs-sands-desert-sun-court-arena-kit",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "pharaohs-sands-warriors",
@@ -231,7 +247,7 @@
     },
     {
       "slug": "halloween-asset-audio-sfx-pack-free",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/halloween-asset-audio-sfx-pack-free: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "boss-backgrounds-free-pack",
@@ -419,7 +435,7 @@
     },
     {
       "slug": "wraith-necropolis-gate-backdrop",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "vfx-test-room-elemental-frequency-arena-engine",
@@ -591,10 +607,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 264,
-    "liveUrls": 264,
+    "checkedUrls": 270,
+    "liveUrls": 270,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 369,
+    "deadCandidatesSkippedDuringEnrich": 398,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
