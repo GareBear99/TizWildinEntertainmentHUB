@@ -1,12 +1,24 @@
 {
-  "generatedAt": "2026-12-07T22:54:34Z",
+  "generatedAt": "2026-12-08T21:25:00Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 150,
-  "itemsWritten": 150,
-  "mediaReadyItems": 150,
+  "itemsParsed": 153,
+  "itemsWritten": 153,
+  "mediaReadyItems": 153,
   "detailStatus": [
     {
+      "slug": "distant-lands-marker-pack-4",
+      "status": "ok"
+    },
+    {
+      "slug": "distant-lands-portal-gate-assets",
+      "status": "ok"
+    },
+    {
       "slug": "infinity-snipe",
+      "status": "ok"
+    },
+    {
+      "slug": "generator-rift-ascent-infinite-heat",
       "status": "ok"
     },
     {
@@ -14,7 +26,7 @@
       "status": "ok"
     },
     {
-      "slug": "generator-rift-ascent-infinite-heat",
+      "slug": "text-typing-sfx-pack-free",
       "status": "ok"
     },
     {
@@ -247,7 +259,7 @@
     },
     {
       "slug": "halloween-asset-audio-sfx-pack-free",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/halloween-asset-audio-sfx-pack-free: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "boss-backgrounds-free-pack",
@@ -607,10 +619,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 270,
-    "liveUrls": 270,
+    "checkedUrls": 276,
+    "liveUrls": 276,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 398,
+    "deadCandidatesSkippedDuringEnrich": 407,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

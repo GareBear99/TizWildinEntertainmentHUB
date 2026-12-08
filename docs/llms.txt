@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-07
+Generated: 2026-12-08
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -637,6 +637,18 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- Distant Lands Marker Pack: Animated coin, exclamation, skull and stress markers for your game Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-marker-pack-4.html
+  Public URL: https://garebearproductionz.itch.io/distant-lands-marker-pack-4
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Distant Lands Portal Gate Assets: Dark-fantasy pixel-art portal gate, sigils, glyphs, cracks and UI gauge for RPGs. Official GareBearProductionz itch product (paid) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-portal-gate-assets.html
+  Public URL: https://garebearproductionz.itch.io/distant-lands-portal-gate-assets
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - DIVINITY — the Imperilator arms and the seven sins (FREE): 13 animated holy weapons, 416 frames: 5 holy arms, their infernal counterpart, one weapon per deadly sin. 96px, looping. Official GareBearProductionz itch product (FREE) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-divinity-the-imperilator-arms-and-the-seven-sins.html
   Public URL: https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins
@@ -1170,6 +1182,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://garebearproductionz.itch.io/infernal-hell-icons-free-basic-fx
   GitHub: N/A
   Tags: icons, hell, svg, fx, pipeline, itch, game-assets, garebearproductionz, live-svg-fx-bundle
+
+- Text Typing SFX Pack (FREE): Free dialogue typing sound effects for games, visual novels, and interactive stories. Official GareBearProductionz itch product (FREE) in the Audio, Music & DSP line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-text-typing-sfx-pack-free.html
+  Public URL: https://garebearproductionz.itch.io/text-typing-sfx-pack-free
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
 
 - The Cathedral of Madness - Concept Pixel Art: Concept pixel-art cathedral piece for the dark fantasy/Wraith visual line. Official GareBearProductionz itch product (paid) in the Wraith Lore & Story Assets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-the-cathedral-of-madness-concept-pixel-art.html

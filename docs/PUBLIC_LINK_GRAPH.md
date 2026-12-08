@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-07
+Generated: 2026-12-08
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **259**
+- Total indexed records: **262**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -150,6 +150,8 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Dark Fantasy Dungeon Builder - Free Four-Realm Tileset](pages/itch-dark-fantasy-dungeon-builder-free-four-realm-tileset.html) | Itch Asset Pack | https://garebearproductionz.itch.io/dark-fantasy-dungeon-builder-free-four-realm-tileset | itch, game-assets, garebearproductionz |
 | [Dark Fantasy Modular GUI Pack - 704 UI Assets + 160 Icons](pages/itch-dark-fantasy-modular-gui-pack-704-ui-assets-160-icons.html) | Itch Asset Pack | https://garebearproductionz.itch.io/dark-fantasy-modular-gui-pack-704-ui-assets-160-icons | itch, game-assets, garebearproductionz |
 | [Dark Fantasy Modular GUI Pack - 704 UI Assets + 160 Icons + 64 Glyphs](pages/itch-dark-fantasy-modular-gui-pack-704-ui-assets-160-icons-64-glyphs.html) | Itch Asset Pack | https://garebearproductionz.itch.io/dark-fantasy-modular-gui-pack-704-ui-assets-160-icons-64-glyphs | itch, game-assets, garebearproductionz |
+| [Distant Lands Marker Pack](pages/itch-distant-lands-marker-pack-4.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/distant-lands-marker-pack-4 | itch, game-assets, garebearproductionz |
+| [Distant Lands Portal Gate Assets](pages/itch-distant-lands-portal-gate-assets.html) | Itch Asset Pack | https://garebearproductionz.itch.io/distant-lands-portal-gate-assets | itch, game-assets, garebearproductionz |
 | [DIVINITY — the Imperilator arms and the seven sins (FREE)](pages/itch-divinity-the-imperilator-arms-and-the-seven-sins.html) | Itch Asset Pack | https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins | itch, game-assets, garebearproductionz |
 | [Doom Style Ray Cast Engine & Asset Pack](pages/itch-doom-style-ray-trace-engine-asset-pack.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Elemental Wisp Sprite Pack](pages/itch-elemental-wisp-sprite-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elemental-wisp-sprite-pack | itch, game-assets, garebearproductionz |
@@ -239,6 +241,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [SUGARFALL — the pink party pack (FREE)](pages/itch-sugarfall-the-pink-party-pack-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/sugarfall-the-pink-party-pack-free | itch, game-assets, garebearproductionz |
 | [Summoner's Delight](pages/itch-summoners-delights.html) | Itch Asset Pack | https://garebearproductionz.itch.io/summoners-delights | summoner, gif, assets, pixel-art, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [SVG Hell Fiery Icon Pipelines + Basic Live FX](pages/itch-infernal-hell-icons-free-basic-fx.html) | Itch Asset Pack | https://garebearproductionz.itch.io/infernal-hell-icons-free-basic-fx | icons, hell, svg, fx, pipeline, itch, game-assets, garebearproductionz, live-svg-fx-bundle |
+| [Text Typing SFX Pack (FREE)](pages/itch-text-typing-sfx-pack-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/text-typing-sfx-pack-free | itch, game-assets, garebearproductionz |
 | [The Cathedral of Madness - Concept Pixel Art](pages/itch-the-cathedral-of-madness-concept-pixel-art.html) | Itch Asset Pack | https://garebearproductionz.itch.io/the-cathedral-of-madness-concept-pixel-art | cathedral, concept, pixel-art, dark-fantasy, itch, game-assets, garebearproductionz |
 | [The Infina Dix Engine (Ultimate Free Dice Pack)](pages/itch-infina-dix-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/infina-dix-engine | itch, game-assets, garebearproductionz |
 | [THE KING'S GAMBIT - GOTHIC ARENA KIT v1.0.0](pages/itch-the-kings-gambit-gothic-arena-kit-v100.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100 | itch, game-assets, garebearproductionz |
