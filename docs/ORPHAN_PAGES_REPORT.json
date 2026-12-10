@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08",
-  "orphanCount": 54,
+  "generatedAt": "2026-12-10",
+  "orphanCount": 55,
   "note": "Pages present in docs/pages but not referenced by public-index.json or sitemap.xml. Safe to prune or convert to meta-refresh redirects once confirmed nothing external links to them.",
   "orphans": [
     "arc-source-spine-arc-core.html",
@@ -27,6 +27,7 @@
     "itch-arcanum-iii-vanta-abilities.html",
     "itch-coin-physics-pack-engine-kit-tripple-buffer-atomic-swap-hash-receipts.html",
     "itch-cool-backdrop-layers-engine.html",
+    "itch-multi-layered-epic-free-svg-backdrop-static-scene.html",
     "tizwildin-audio-plugins-aether.html",
     "tizwildin-audio-plugins-bassmaid.html",
     "tizwildin-audio-plugins-chainmaid.html",

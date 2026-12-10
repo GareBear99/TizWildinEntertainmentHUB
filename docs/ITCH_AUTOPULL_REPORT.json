@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-08T21:25:00Z",
+  "generatedAt": "2026-12-10T00:08:42Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 153,
-  "itemsWritten": 153,
-  "mediaReadyItems": 153,
+  "itemsParsed": 158,
+  "itemsWritten": 158,
+  "mediaReadyItems": 158,
   "detailStatus": [
+    {
+      "slug": "anime-uwu-marker-8-pack",
+      "status": "ok"
+    },
+    {
+      "slug": "colon3-marker-6-pack",
+      "status": "ok"
+    },
+    {
+      "slug": "crypto-coins",
+      "status": "ok"
+    },
+    {
+      "slug": "distant-lands-devil-marker-pack",
+      "status": "ok"
+    },
+    {
+      "slug": "distant-lands-face-marker-pack-6",
+      "status": "ok"
+    },
+    {
+      "slug": "distant-lands-marker-emotes-6",
+      "status": "ok"
+    },
     {
       "slug": "distant-lands-marker-pack-4",
       "status": "ok"
@@ -323,7 +347,7 @@
     },
     {
       "slug": "ichor-glyph",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/ichor-glyph: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "40-animated-pixel-fx-pack-dash-land-impact",
@@ -431,10 +455,6 @@
     },
     {
       "slug": "celestial-event-moons",
-      "status": "ok"
-    },
-    {
-      "slug": "multi-layered-epic-free-svg-backdrop-static-scene",
       "status": "ok"
     },
     {
@@ -619,10 +639,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 276,
-    "liveUrls": 276,
+    "checkedUrls": 287,
+    "liveUrls": 287,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 407,
+    "deadCandidatesSkippedDuringEnrich": 409,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-08
+Generated: 2026-12-10
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -439,6 +439,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- :3 Marker 6-Pack: Six animated face markers, led by a pink :3 cat, for your game UI. Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-colon3-marker-6-pack.html
+  Public URL: https://garebearproductionz.itch.io/colon3-marker-6-pack
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - A Devil's Game - Hellfire Arena Kit: Build your own devil's court - a complete side-view hell arena kit. Tileset, parallax backdrop, demon crowds, two empty thrones, full UI kit. Official GareBearProductionz itch product ($2.10 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-a-devils-game-hellfire-arena-kit.html
   Public URL: https://garebearproductionz.itch.io/a-devils-game-hellfire-arena-kit
@@ -472,6 +478,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Animated VFX UI Pack - 80+ Assets: 80 animated UI effects, 4-theme, Spectral, Blood, Bone, Holy Void, panels, buttons, bars, overlays, offline Asset Studio Official GareBearProductionz itch product ($3.75 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-animated-vfx-ui-pack-80-assets.html
   Public URL: https://garebearproductionz.itch.io/animated-vfx-ui-pack-80-assets
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Anime + UwU Marker 8-Pack: 8 animated anime & UwU marker emotes for streams, chats and Discord Official GareBearProductionz itch product ($3.50) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-anime-uwu-marker-8-pack.html
+  Public URL: https://garebearproductionz.itch.io/anime-uwu-marker-8-pack
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -613,6 +625,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- Crypto Coins 48-Pack + 6 Canadian Bonus Coins: 48 crypto coin icons plus a 6-coin Canadian bonus pack for games and creative projects. Official GareBearProductionz itch product ($5) in the Weapons, Props & Devices line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-crypto-coins.html
+  Public URL: https://garebearproductionz.itch.io/crypto-coins
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Dark City - Rainy Industrial Night City Backdrop: Rainy industrial night-city backdrop: 3 fences, wet streets, rain, embers. 282 files. Official GareBearProductionz itch product ($5.69 -33%) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-dark-city-rainy-industrial-night-city-backdrop.html
   Public URL: https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop
@@ -637,15 +655,15 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Distant Lands Marker Pack: Animated coin, exclamation, skull and stress markers for your game Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-marker-pack-4.html
-  Public URL: https://garebearproductionz.itch.io/distant-lands-marker-pack-4
+- Devil Marker Pack (FREE): 7 animated devil face markers for NPC reactions, dialogue and emotes Official GareBearProductionz itch product (FREE) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-devil-marker-pack.html
+  Public URL: https://garebearproductionz.itch.io/distant-lands-devil-marker-pack
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Distant Lands Portal Gate Assets: Dark-fantasy pixel-art portal gate, sigils, glyphs, cracks and UI gauge for RPGs. Official GareBearProductionz itch product (paid) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-portal-gate-assets.html
-  Public URL: https://garebearproductionz.itch.io/distant-lands-portal-gate-assets
+- Distant Lands Marker 4-Pack: Animated coin, exclamation, skull and stress markers for your game Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-marker-pack-4.html
+  Public URL: https://garebearproductionz.itch.io/distant-lands-marker-pack-4
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -712,6 +730,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - EZ GUI Menu Panels: EZ GUI Menu Panels Official GareBearProductionz itch product ($2.50) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-menu-panels.html
   Public URL: https://garebearproductionz.itch.io/menu-panels
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Face Marker Emoji Emotes 6-Pack: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games. Official GareBearProductionz itch product ($1.20) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-face-marker-pack-6.html
+  Public URL: https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -895,6 +919,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: icons, svg, hell, starter-kit, live-fx, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle
 
+- Marker Emotes 6-Pack: Six animated emote markers for RPGs and adventure games Official GareBearProductionz itch product ($1.50) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-marker-emotes-6.html
+  Public URL: https://garebearproductionz.itch.io/distant-lands-marker-emotes-6
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Minds Eye — Free Pack: 5 Eye Temple tracks — temple atmospheres, jungle pulse, aurora drift. Free music for games, streams, production. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-minds-eye-free-pack.html
   Public URL: https://garebearproductionz.itch.io/minds-eye-free-pack
@@ -906,12 +936,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://garebearproductionz.itch.io/mode-7
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
-
-- Multi Layered Epic Free SVG Backdrop Static Scene (Free): Free multi-layered SVG backdrop static scene for sampling the visual direction. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-multi-layered-epic-free-svg-backdrop-static-scene.html
-  Public URL: https://garebearproductionz.itch.io/multi-layered-epic-free-svg-backdrop-static-scene
-  GitHub: N/A
-  Tags: free, svg, backdrop, scene, layers, itch, game-assets, garebearproductionz
 
 - NECROMANCER'S TOOLKIT - EXPANDED RITUAL WORLD BUNDLE EDITION: Fatty Bundle Including All Icons Developed! Official GareBearProductionz itch product ($12 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-bundle.html
@@ -1014,6 +1038,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://garebearproductionz.itch.io/megabot-rigging-concept-free
   GitHub: N/A
   Tags: free, megabot, rigging, svg, robot, itch, game-assets, garebearproductionz
+
+- Portal Gate Assets: Dark-fantasy pixel-art portal gate, sigils, glyphs, cracks and UI gauge for RPGs. Official GareBearProductionz itch product (paid) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-portal-gate-assets.html
+  Public URL: https://garebearproductionz.itch.io/distant-lands-portal-gate-assets
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
 
 - Pride Crown Concept Sprite Art (Free): Free 7 Deadly Sins pride crown concept sprite art. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-pride-crown-concept-art.html
