@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T00:08:42Z",
+  "generatedAt": "2026-12-11T02:38:44Z",
   "owner": "GareBearProductionz",
   "accountUrl": "https://garebearproductionz.itch.io/",
   "summary": {
-    "totalPublicProfileItems": 158,
+    "totalPublicProfileItems": 160,
     "formulaA1ItemsInManifest": 28,
     "liveSvgFxItemsInManifest": 18,
     "freeItems": 44,
-    "paidItems": 114,
-    "mediaReadyItems": 158,
+    "paidItems": 116,
+    "mediaReadyItems": 160,
     "autopullReady": true,
-    "totalItems": 158
+    "totalItems": 160
   },
   "sales": [
     {
@@ -100,8 +100,72 @@
   ],
   "items": [
     {
-      "id": "anime-uwu-marker-8-pack",
+      "id": "doge-shiba-marker-4-pack",
       "rank": 1,
+      "name": "Doge Shiba Marker 4-Pack",
+      "url": "https://garebearproductionz.itch.io/doge-shiba-marker-4-pack",
+      "priceType": "paid",
+      "status": "released",
+      "accountOwner": "GareBearProductionz",
+      "source": "https://garebearproductionz.itch.io/",
+      "category": "game_tools",
+      "kind": "tool",
+      "description": "Animated Doge Shiba markers for your game",
+      "tags": [],
+      "featured": false,
+      "saleMemberships": [],
+      "media": {
+        "cover": "https://img.itch.zone/aW1hZ2UvNTU3MDEyMi8zMzYyOTQ4My5naWY=/original/Mf6IE3.gif",
+        "animated": "https://img.itch.zone/aW1nLzMzNjI5NDgyLmdpZg==/original/6m%2F21b.gif",
+        "type": "gif",
+        "alt": "Doge Shiba Marker 4-Pack",
+        "source": "itch-detail",
+        "updatedAt": "2026-12-11T02:35:14Z"
+      },
+      "itch": {
+        "slug": "doge-shiba-marker-4-pack",
+        "priceLabel": "$2.01 -33%",
+        "creator": "GareBearProductionz",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "12 hours ago",
+        "updated": "12 hours ago Game assets › $5 or less"
+      }
+    },
+    {
+      "id": "glasses-marker-12-pack",
+      "rank": 2,
+      "name": "Glasses Marker 12-Pack",
+      "url": "https://garebearproductionz.itch.io/glasses-marker-12-pack",
+      "priceType": "paid",
+      "status": "released",
+      "accountOwner": "GareBearProductionz",
+      "source": "https://garebearproductionz.itch.io/",
+      "category": "game_tools",
+      "kind": "tool",
+      "description": "Animated glasses markers for your game",
+      "tags": [],
+      "featured": false,
+      "saleMemberships": [],
+      "media": {
+        "cover": "https://img.itch.zone/aW1hZ2UvNTU3MDExNC8zMzYyOTQ5NS5naWY=/original/OxvEYh.gif",
+        "animated": "https://img.itch.zone/aW1nLzMzNjI5NDkzLmdpZg==/original/94UbZy.gif",
+        "type": "gif",
+        "alt": "Glasses Marker 12-Pack",
+        "source": "itch-detail",
+        "updatedAt": "2026-12-11T02:35:15Z"
+      },
+      "itch": {
+        "slug": "glasses-marker-12-pack",
+        "priceLabel": "$2.81 -33%",
+        "creator": "GareBearProductionz",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "12 hours ago",
+        "updated": "11 hours ago Game assets › $5 or less"
+      }
+    },
+    {
+      "id": "anime-uwu-marker-8-pack",
+      "rank": 3,
       "name": "Anime + UwU Marker 8-Pack",
       "url": "https://garebearproductionz.itch.io/anime-uwu-marker-8-pack",
       "priceType": "paid",
@@ -120,20 +184,20 @@
         "type": "gif",
         "alt": "Anime + UwU Marker 8-Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:51Z"
+        "updatedAt": "2026-12-11T02:35:16Z"
       },
       "itch": {
         "slug": "anime-uwu-marker-8-pack",
-        "priceLabel": "$3.50",
+        "priceLabel": "$2.34 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "23 hours ago",
-        "updated": "23 hours ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "colon3-marker-6-pack",
-      "rank": 2,
+      "rank": 4,
       "name": ":3 Marker 6-Pack",
       "url": "https://garebearproductionz.itch.io/colon3-marker-6-pack",
       "priceType": "paid",
@@ -152,20 +216,20 @@
         "type": "gif",
         "alt": ":3 Marker 6-Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:52Z"
+        "updatedAt": "2026-12-11T02:35:17Z"
       },
       "itch": {
         "slug": "colon3-marker-6-pack",
-        "priceLabel": "$1",
+        "priceLabel": "$0.67 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "1 day ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "crypto-coins",
-      "rank": 3,
+      "rank": 5,
       "name": "Crypto Coins 48-Pack + 6 Canadian Bonus Coins",
       "url": "https://garebearproductionz.itch.io/crypto-coins",
       "priceType": "paid",
@@ -184,20 +248,20 @@
         "type": "gif",
         "alt": "Crypto Coins 48-Pack + 6 Canadian Bonus Coins",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:53Z"
+        "updatedAt": "2026-12-11T02:35:18Z"
       },
       "itch": {
         "slug": "crypto-coins",
-        "priceLabel": "$5",
+        "priceLabel": "$3.35 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "23 hours ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "distant-lands-devil-marker-pack",
-      "rank": 4,
+      "rank": 6,
       "name": "Devil Marker Pack (FREE)",
       "url": "https://garebearproductionz.itch.io/distant-lands-devil-marker-pack",
       "priceType": "free",
@@ -216,20 +280,20 @@
         "type": "gif",
         "alt": "Devil Marker Pack (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:54Z"
+        "updatedAt": "2026-12-11T02:35:18Z"
       },
       "itch": {
         "slug": "distant-lands-devil-marker-pack",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "1 day ago Game assets › Free"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › Free"
       }
     },
     {
       "id": "distant-lands-face-marker-pack-6",
-      "rank": 5,
+      "rank": 7,
       "name": "Face Marker Emoji Emotes 6-Pack",
       "url": "https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6",
       "priceType": "paid",
@@ -248,20 +312,20 @@
         "type": "gif",
         "alt": "Face Marker Emoji Emotes 6-Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:54Z"
+        "updatedAt": "2026-12-11T02:35:19Z"
       },
       "itch": {
         "slug": "distant-lands-face-marker-pack-6",
-        "priceLabel": "$1.20",
+        "priceLabel": "$0.80 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "19 hours ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "1 day ago Game assets › $5 or less"
       }
     },
     {
       "id": "distant-lands-marker-emotes-6",
-      "rank": 6,
+      "rank": 8,
       "name": "Marker Emotes 6-Pack",
       "url": "https://garebearproductionz.itch.io/distant-lands-marker-emotes-6",
       "priceType": "paid",
@@ -280,20 +344,20 @@
         "type": "gif",
         "alt": "Marker Emotes 6-Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:55Z"
+        "updatedAt": "2026-12-11T02:35:20Z"
       },
       "itch": {
         "slug": "distant-lands-marker-emotes-6",
-        "priceLabel": "$1.50",
+        "priceLabel": "$1 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "1 day ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "distant-lands-marker-pack-4",
-      "rank": 7,
+      "rank": 9,
       "name": "Distant Lands Marker 4-Pack",
       "url": "https://garebearproductionz.itch.io/distant-lands-marker-pack-4",
       "priceType": "paid",
@@ -312,20 +376,20 @@
         "type": "gif",
         "alt": "Distant Lands Marker 4-Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:56Z"
+        "updatedAt": "2026-12-11T02:35:21Z"
       },
       "itch": {
         "slug": "distant-lands-marker-pack-4",
-        "priceLabel": "$1",
+        "priceLabel": "$0.67 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "1 day ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "distant-lands-portal-gate-assets",
-      "rank": 8,
+      "rank": 10,
       "name": "Portal Gate Assets",
       "url": "https://garebearproductionz.itch.io/distant-lands-portal-gate-assets",
       "priceType": "paid",
@@ -344,20 +408,20 @@
         "type": "gif",
         "alt": "Portal Gate Assets",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:03:59Z"
+        "updatedAt": "2026-12-11T02:35:22Z"
       },
       "itch": {
         "slug": "distant-lands-portal-gate-assets",
         "priceLabel": "",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "1 day ago Game assets › Free"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › Free"
       }
     },
     {
       "id": "infinity-snipe",
-      "rank": 9,
+      "rank": 11,
       "name": "∞SNIP3 — Infinity Snipe",
       "url": "https://garebearproductionz.itch.io/infinity-snipe",
       "priceType": "paid",
@@ -376,20 +440,20 @@
         "type": "gif",
         "alt": "∞SNIP3 — Infinity Snipe",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:01Z"
+        "updatedAt": "2026-12-11T02:35:24Z"
       },
       "itch": {
         "slug": "infinity-snipe",
         "priceLabel": "$1",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "2 days ago",
-        "updated": "2 days ago Games › Shooter › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "3 days ago",
+        "updated": "3 days ago Games › Shooter › $5 or less"
       }
     },
     {
       "id": "generator-rift-ascent-infinite-heat",
-      "rank": 10,
+      "rank": 12,
       "name": "GENERATOR: RIFT ASCENT — Infinite Heat",
       "url": "https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat",
       "priceType": "free",
@@ -408,20 +472,20 @@
         "type": "image",
         "alt": "GENERATOR: RIFT ASCENT — Infinite Heat",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:03Z"
+        "updatedAt": "2026-12-11T02:35:24Z"
       },
       "itch": {
         "slug": "generator-rift-ascent-infinite-heat",
         "priceLabel": "$1.99",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "5 days ago",
-        "updated": "2 days ago Published 5 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "7 days ago",
+        "updated": "3 days ago Published 7 days ago"
       }
     },
     {
       "id": "rift-forever",
-      "rank": 11,
+      "rank": 13,
       "name": "Rift Forever",
       "url": "https://garebearproductionz.itch.io/rift-forever",
       "priceType": "paid",
@@ -440,20 +504,20 @@
         "type": "image",
         "alt": "Rift Forever",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:04Z"
+        "updatedAt": "2026-12-11T02:35:25Z"
       },
       "itch": {
         "slug": "rift-forever",
         "priceLabel": "$1.50",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Games › Rhythm › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Games › Rhythm › $5 or less"
       }
     },
     {
       "id": "text-typing-sfx-pack-free",
-      "rank": 12,
+      "rank": 14,
       "name": "Text Typing SFX Pack (FREE)",
       "url": "https://garebearproductionz.itch.io/text-typing-sfx-pack-free",
       "priceType": "free",
@@ -472,20 +536,20 @@
         "type": "gif",
         "alt": "Text Typing SFX Pack (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:05Z"
+        "updatedAt": "2026-12-11T02:35:26Z"
       },
       "itch": {
         "slug": "text-typing-sfx-pack-free",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "1 day ago",
-        "updated": "1 day ago Game assets › Free"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "2 days ago",
+        "updated": "2 days ago Game assets › Free"
       }
     },
     {
       "id": "flags-and-banners-collection-vol-3-country-flags",
-      "rank": 13,
+      "rank": 15,
       "name": "Flags and Banners Collection — Vol. 3: 197 Country Flags",
       "url": "https://garebearproductionz.itch.io/flags-and-banners-collection-vol-3-country-flags",
       "priceType": "paid",
@@ -504,20 +568,20 @@
         "type": "gif",
         "alt": "Flags and Banners Collection — Vol. 3: 197 Country Flags",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:06Z"
+        "updatedAt": "2026-12-11T02:35:27Z"
       },
       "itch": {
         "slug": "flags-and-banners-collection-vol-3-country-flags",
         "priceLabel": "$4 -60%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "7 days ago",
-        "updated": "3 days ago Published 7 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "8 days ago",
+        "updated": "4 days ago Published 8 days ago"
       }
     },
     {
       "id": "flags-and-banners-collection-vol-2-banner-themes",
-      "rank": 14,
+      "rank": 16,
       "name": "Flags and Banners Collection — Vol. 2: Banner Themes",
       "url": "https://garebearproductionz.itch.io/flags-and-banners-collection-vol-2-banner-themes",
       "priceType": "paid",
@@ -536,20 +600,20 @@
         "type": "gif",
         "alt": "Flags and Banners Collection — Vol. 2: Banner Themes",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:07Z"
+        "updatedAt": "2026-12-11T02:35:28Z"
       },
       "itch": {
         "slug": "flags-and-banners-collection-vol-2-banner-themes",
         "priceLabel": "$2.40 -60%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "7 days ago",
-        "updated": "3 days ago Published 7 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "8 days ago",
+        "updated": "4 days ago Published 8 days ago"
       }
     },
     {
       "id": "floating-platform-cyberpunk-hover-deck",
-      "rank": 15,
+      "rank": 17,
       "name": "Floating Platform — Cyberpunk Hover Deck",
       "url": "https://garebearproductionz.itch.io/floating-platform-cyberpunk-hover-deck",
       "priceType": "free",
@@ -568,21 +632,21 @@
         "type": "gif",
         "alt": "Floating Platform — Cyberpunk Hover Deck",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:08Z"
+        "updatedAt": "2026-12-11T02:35:29Z"
       },
       "itch": {
         "slug": "floating-platform-cyberpunk-hover-deck",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "7 days ago",
-        "updated": "7 days ago Game assets › Free"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "9 days ago",
+        "updated": "8 days ago Game assets › Free"
       }
     },
     {
       "id": "ember-forge-mirewood-swamp-sunken-library",
-      "rank": 16,
-      "name": "Ember Forge + Mirewood Swamp + Sunken Library — 3 Animated Pixel Scene Packs",
+      "rank": 18,
+      "name": "HollowRealms Bundle — Ember Forge + Mirewood Swamp + Sunken Library + Sunken Despair — 4 Animated Pixel Scene Packs",
       "url": "https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library",
       "priceType": "paid",
       "status": "released",
@@ -595,25 +659,25 @@
       "featured": false,
       "saleMemberships": [],
       "media": {
-        "cover": "https://img.itch.zone/aW1nLzMzNDM4NDQ4LnBuZw==/original/Eta4ap.png",
-        "animated": "https://img.itch.zone/aW1hZ2UvNTUzOTgyNy8zMzQzODU3Ny5naWY=/original/nLxrfO.gif",
+        "cover": "https://img.itch.zone/aW1hZ2UvNTUzOTgyNy8zMzQzODQ1MC5wbmc=/original/hoDHt9.png",
+        "animated": "https://img.itch.zone/aW1nLzMzNjYyMzMyLmdpZg==/original/4znnyI.gif",
         "type": "gif",
-        "alt": "Ember Forge + Mirewood Swamp + Sunken Library — 3 Animated Pixel Scene Packs",
+        "alt": "HollowRealms Bundle — Ember Forge + Mirewood Swamp + Sunken Library + Sunken Despair — 4 Animated Pixel Scene Packs",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:10Z"
+        "updatedAt": "2026-12-11T02:35:29Z"
       },
       "itch": {
         "slug": "ember-forge-mirewood-swamp-sunken-library",
         "priceLabel": "$2.50",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "2 days ago",
-        "updated": "2 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "3 days ago",
+        "updated": "3 minutes ago Published 3 days ago"
       }
     },
     {
       "id": "tidewreck-harbor-blossom-shrine",
-      "rank": 17,
+      "rank": 19,
       "name": "TideWreck Harbor + Blossom Shrine",
       "url": "https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine",
       "priceType": "paid",
@@ -631,21 +695,21 @@
         "animated": "https://img.itch.zone/aW1nLzMzMDYxMTUxLmdpZg==/original/ovw4h3.gif",
         "type": "gif",
         "alt": "TideWreck Harbor + Blossom Shrine",
-        "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:11Z"
+        "source": "itch-profile",
+        "updatedAt": "2026-12-11T02:35:30Z"
       },
       "itch": {
         "slug": "tidewreck-harbor-blossom-shrine",
         "priceLabel": "$12.50 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "9 days ago",
         "updated": "5 days ago Published 9 days ago"
       }
     },
     {
       "id": "dark-city-rainy-industrial-night-city-backdrop",
-      "rank": 18,
+      "rank": 20,
       "name": "Dark City - Rainy Industrial Night City Backdrop",
       "url": "https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop",
       "priceType": "paid",
@@ -664,20 +728,20 @@
         "type": "gif",
         "alt": "Dark City - Rainy Industrial Night City Backdrop",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:12Z"
+        "updatedAt": "2026-12-11T02:35:30Z"
       },
       "itch": {
         "slug": "dark-city-rainy-industrial-night-city-backdrop",
         "priceLabel": "$5.69 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "12 days ago",
-        "updated": "3 days ago Published 12 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "13 days ago",
+        "updated": "4 days ago Published 13 days ago"
       }
     },
     {
       "id": "frostfall-christmas-elves",
-      "rank": 19,
+      "rank": 21,
       "name": "FrostFall - Christmas Elves",
       "url": "https://garebearproductionz.itch.io/frostfall-christmas-elves",
       "priceType": "paid",
@@ -696,20 +760,20 @@
         "type": "gif",
         "alt": "FrostFall - Christmas Elves",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:13Z"
+        "updatedAt": "2026-12-11T02:35:31Z"
       },
       "itch": {
         "slug": "frostfall-christmas-elves",
         "priceLabel": "$4.50 -55%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "12 days ago",
-        "updated": "12 days ago Game assets › $15 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "13 days ago",
+        "updated": "13 days ago Game assets › $15 or less"
       }
     },
     {
       "id": "santas-steampunk-workshop-cursed-toys-bundle",
-      "rank": 20,
+      "rank": 22,
       "name": "Santa's Steampunk Workshop & Cursed Toys Bundle",
       "url": "https://garebearproductionz.itch.io/santas-steampunk-workshop-cursed-toys-bundle",
       "priceType": "paid",
@@ -728,20 +792,20 @@
         "type": "gif",
         "alt": "Santa's Steampunk Workshop & Cursed Toys Bundle",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:15Z"
+        "updatedAt": "2026-12-11T02:35:32Z"
       },
       "itch": {
         "slug": "santas-steampunk-workshop-cursed-toys-bundle",
         "priceLabel": "$9 -55%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "12 days ago",
-        "updated": "3 days ago Published 12 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "14 days ago",
+        "updated": "4 days ago Published 14 days ago"
       }
     },
     {
       "id": "the-machine-steampunk-boss-clockwork-minions",
-      "rank": 21,
+      "rank": 23,
       "name": "The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle)",
       "url": "https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions",
       "priceType": "paid",
@@ -760,20 +824,20 @@
         "type": "gif",
         "alt": "The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:16Z"
+        "updatedAt": "2026-12-11T02:35:33Z"
       },
       "itch": {
         "slug": "the-machine-steampunk-boss-clockwork-minions",
         "priceLabel": "$3.99 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › $15 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › $15 or less"
       }
     },
     {
       "id": "brick-room-vol-5",
-      "rank": 22,
+      "rank": 24,
       "name": "Brick Room Vol 5",
       "url": "https://garebearproductionz.itch.io/brick-room-vol-5",
       "priceType": "paid",
@@ -792,20 +856,20 @@
         "type": "gif",
         "alt": "Brick Room Vol 5",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:17Z"
+        "updatedAt": "2026-12-11T02:35:34Z"
       },
       "itch": {
         "slug": "brick-room-vol-5",
         "priceLabel": "$2.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "brick-floors-vol-4",
-      "rank": 23,
+      "rank": 25,
       "name": "Brick Floors Vol 4",
       "url": "https://garebearproductionz.itch.io/brick-floors-vol-4",
       "priceType": "paid",
@@ -824,20 +888,20 @@
         "type": "gif",
         "alt": "Brick Floors Vol 4",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:18Z"
+        "updatedAt": "2026-12-11T02:35:35Z"
       },
       "itch": {
         "slug": "brick-floors-vol-4",
         "priceLabel": "$1.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "brick-wall-pack-vol-3",
-      "rank": 24,
+      "rank": 26,
       "name": "Brick Wall Pack Vol 3",
       "url": "https://garebearproductionz.itch.io/brick-wall-pack-vol-3",
       "priceType": "paid",
@@ -856,20 +920,20 @@
         "type": "gif",
         "alt": "Brick Wall Pack Vol 3",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:19Z"
+        "updatedAt": "2026-12-11T02:35:36Z"
       },
       "itch": {
         "slug": "brick-wall-pack-vol-3",
         "priceLabel": "$1.99 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "brick-wall-pack-vol-2",
-      "rank": 25,
+      "rank": 27,
       "name": "Brick Wall Pack Vol 2",
       "url": "https://garebearproductionz.itch.io/brick-wall-pack-vol-2",
       "priceType": "paid",
@@ -888,20 +952,20 @@
         "type": "gif",
         "alt": "Brick Wall Pack Vol 2",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:21Z"
+        "updatedAt": "2026-12-11T02:35:37Z"
       },
       "itch": {
         "slug": "brick-wall-pack-vol-2",
         "priceLabel": "$1.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "brick-wall-pack-vol-1",
-      "rank": 26,
+      "rank": 28,
       "name": "Brick Wall Pack Vol 1",
       "url": "https://garebearproductionz.itch.io/brick-wall-pack-vol-1",
       "priceType": "paid",
@@ -920,20 +984,20 @@
         "type": "gif",
         "alt": "Brick Wall Pack Vol 1",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:22Z"
+        "updatedAt": "2026-12-11T02:35:38Z"
       },
       "itch": {
         "slug": "brick-wall-pack-vol-1",
         "priceLabel": "$1.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "brick-wall-border",
-      "rank": 27,
+      "rank": 29,
       "name": "Brick Wall Border - Free Pixel Art Wall and Border",
       "url": "https://garebearproductionz.itch.io/brick-wall-border",
       "priceType": "free",
@@ -952,20 +1016,20 @@
         "type": "gif",
         "alt": "Brick Wall Border - Free Pixel Art Wall and Border",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:23Z"
+        "updatedAt": "2026-12-11T02:35:39Z"
       },
       "itch": {
         "slug": "brick-wall-border",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › Free"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › Free"
       }
     },
     {
       "id": "mode-7",
-      "rank": 28,
+      "rank": 30,
       "name": "MODE-7 FLOORCAST ENGINE",
       "url": "https://garebearproductionz.itch.io/mode-7",
       "priceType": "paid",
@@ -984,20 +1048,20 @@
         "type": "gif",
         "alt": "MODE-7 FLOORCAST ENGINE",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:24Z"
+        "updatedAt": "2026-12-11T02:35:39Z"
       },
       "itch": {
         "slug": "mode-7",
         "priceLabel": "$5.50 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "dark-fantasy-borders-backgrounds",
-      "rank": 29,
+      "rank": 31,
       "name": "1,488 Dark Fantasy Borders & Backgrounds",
       "url": "https://garebearproductionz.itch.io/dark-fantasy-borders-backgrounds",
       "priceType": "paid",
@@ -1016,20 +1080,20 @@
         "type": "image",
         "alt": "1,488 Dark Fantasy Borders & Backgrounds",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:26Z"
+        "updatedAt": "2026-12-11T02:35:41Z"
       },
       "itch": {
         "slug": "dark-fantasy-borders-backgrounds",
         "priceLabel": "$0.75 -25%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "3 days ago",
-        "updated": "3 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "4 days ago",
+        "updated": "4 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "jungle-eye-temple-aurora-fire-synth-engine",
-      "rank": 30,
+      "rank": 32,
       "name": "Jungle Eye Temple — Aurora Fire Synth Engine",
       "url": "https://garebearproductionz.itch.io/jungle-eye-temple-aurora-fire-synth-engine",
       "priceType": "paid",
@@ -1048,20 +1112,20 @@
         "type": "image",
         "alt": "Jungle Eye Temple — Aurora Fire Synth Engine",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:27Z"
+        "updatedAt": "2026-12-11T02:35:42Z"
       },
       "itch": {
         "slug": "jungle-eye-temple-aurora-fire-synth-engine",
         "priceLabel": "",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "5 days ago",
-        "updated": "4 days ago Published 5 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "6 days ago",
+        "updated": "5 days ago Published 6 days ago"
       }
     },
     {
       "id": "eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors",
-      "rank": 31,
+      "rank": 33,
       "name": "Eternal Dungeon Card Matrix: P97 Runes, Tree of Life, 291 Doors",
       "url": "https://garebearproductionz.itch.io/eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors",
       "priceType": "paid",
@@ -1080,20 +1144,20 @@
         "type": "image",
         "alt": "Eternal Dungeon Card Matrix: P97 Runes, Tree of Life, 291 Doors",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:32Z"
+        "updatedAt": "2026-12-11T02:35:45Z"
       },
       "itch": {
         "slug": "eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors",
         "priceLabel": "$6.69 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "12 days ago",
-        "updated": "12 days ago Game assets › $15 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "14 days ago",
+        "updated": "14 days ago Game assets › $15 or less"
       }
     },
     {
       "id": "eternal-dungeon-volume-ii-part-two-system-cards",
-      "rank": 32,
+      "rank": 34,
       "name": "Eternal Dungeon — Volume II Part Two: System Cards (FREE)",
       "url": "https://garebearproductionz.itch.io/eternal-dungeon-volume-ii-part-two-system-cards",
       "priceType": "free",
@@ -1112,20 +1176,20 @@
         "type": "gif",
         "alt": "Eternal Dungeon — Volume II Part Two: System Cards (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:33Z"
+        "updatedAt": "2026-12-11T02:35:46Z"
       },
       "itch": {
         "slug": "eternal-dungeon-volume-ii-part-two-system-cards",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "18 days ago",
-        "updated": "18 days ago Game assets › Free"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "19 days ago",
+        "updated": "19 days ago Game assets › Free"
       }
     },
     {
       "id": "eternal-dungeon-core-deck",
-      "rank": 33,
+      "rank": 35,
       "name": "Eternal Dungeon Card Deck — Volume I & II Part One",
       "url": "https://garebearproductionz.itch.io/eternal-dungeon-core-deck",
       "priceType": "paid",
@@ -1144,20 +1208,20 @@
         "type": "gif",
         "alt": "Eternal Dungeon Card Deck — Volume I & II Part One",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:34Z"
+        "updatedAt": "2026-12-11T02:35:47Z"
       },
       "itch": {
         "slug": "eternal-dungeon-core-deck",
         "priceLabel": "$5.02 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "18 days ago",
-        "updated": "16 days ago Published 18 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "19 days ago",
+        "updated": "17 days ago Published 19 days ago"
       }
     },
     {
       "id": "dark-fantasy-dungeon-builder-free-four-realm-tileset",
-      "rank": 34,
+      "rank": 36,
       "name": "Dark Fantasy Dungeon Builder - Free Four-Realm Tileset",
       "url": "https://garebearproductionz.itch.io/dark-fantasy-dungeon-builder-free-four-realm-tileset",
       "priceType": "free",
@@ -1176,20 +1240,20 @@
         "type": "gif",
         "alt": "Dark Fantasy Dungeon Builder - Free Four-Realm Tileset",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:35Z"
+        "updatedAt": "2026-12-11T02:35:48Z"
       },
       "itch": {
         "slug": "dark-fantasy-dungeon-builder-free-four-realm-tileset",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "spectral-carnage-sewers-free-tileset-map",
-      "rank": 35,
+      "rank": 37,
       "name": "SLAGWORKS: Spectral Carnage Sewer Deck (FREE)",
       "url": "https://garebearproductionz.itch.io/spectral-carnage-sewers-free-tileset-map",
       "priceType": "free",
@@ -1208,20 +1272,20 @@
         "type": "gif",
         "alt": "SLAGWORKS: Spectral Carnage Sewer Deck (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:37Z"
+        "updatedAt": "2026-12-11T02:35:49Z"
       },
       "itch": {
         "slug": "spectral-carnage-sewers-free-tileset-map",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "slagworks-cinderhaul-6-map-animated-tileset",
-      "rank": 36,
+      "rank": 38,
       "name": "SLAGWORKS: CinderHaul - 6 Map Animated Tileset 1,910 Sprites",
       "url": "https://garebearproductionz.itch.io/slagworks-cinderhaul-6-map-animated-tileset",
       "priceType": "paid",
@@ -1240,20 +1304,20 @@
         "type": "gif",
         "alt": "SLAGWORKS: CinderHaul - 6 Map Animated Tileset 1,910 Sprites",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:37Z"
+        "updatedAt": "2026-12-11T02:35:49Z"
       },
       "itch": {
         "slug": "slagworks-cinderhaul-6-map-animated-tileset",
         "priceLabel": "$2.22 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art",
-      "rank": 37,
+      "rank": 39,
       "name": "Crimson Gothic Bundle",
       "url": "https://garebearproductionz.itch.io/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art",
       "priceType": "paid",
@@ -1272,20 +1336,20 @@
         "type": "gif",
         "alt": "Crimson Gothic Bundle",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:39Z"
+        "updatedAt": "2026-12-11T02:35:50Z"
       },
       "itch": {
         "slug": "crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art",
         "priceLabel": "$4.68 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "11 days ago",
-        "updated": "11 days ago Game assets › $15 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "12 days ago",
+        "updated": "12 days ago Game assets › $15 or less"
       }
     },
     {
       "id": "static-sprawl",
-      "rank": 38,
+      "rank": 40,
       "name": "Static Sprawl - 184 Assets",
       "url": "https://garebearproductionz.itch.io/static-sprawl",
       "priceType": "paid",
@@ -1304,20 +1368,20 @@
         "type": "gif",
         "alt": "Static Sprawl - 184 Assets",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:40Z"
+        "updatedAt": "2026-12-11T02:35:51Z"
       },
       "itch": {
         "slug": "static-sprawl",
         "priceLabel": "$3.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "19 days ago",
-        "updated": "18 days ago Published 19 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "20 days ago",
+        "updated": "19 days ago Published 20 days ago"
       }
     },
     {
       "id": "cinder-wastes",
-      "rank": 39,
+      "rank": 41,
       "name": "Cinder Wastes - 283 Assets",
       "url": "https://garebearproductionz.itch.io/cinder-wastes",
       "priceType": "paid",
@@ -1336,20 +1400,20 @@
         "type": "gif",
         "alt": "Cinder Wastes - 283 Assets",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:41Z"
+        "updatedAt": "2026-12-11T02:35:52Z"
       },
       "itch": {
         "slug": "cinder-wastes",
         "priceLabel": "$2.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "19 days ago",
-        "updated": "19 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "20 days ago",
+        "updated": "20 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "palm-primal-pygmy-tribes-arena-kit",
-      "rank": 40,
+      "rank": 42,
       "name": "Palm Primal — Pygmy Tribes Arena Kit",
       "url": "https://garebearproductionz.itch.io/palm-primal-pygmy-tribes-arena-kit",
       "priceType": "paid",
@@ -1368,20 +1432,20 @@
         "type": "gif",
         "alt": "Palm Primal — Pygmy Tribes Arena Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:42Z"
+        "updatedAt": "2026-12-11T02:35:53Z"
       },
       "itch": {
         "slug": "palm-primal-pygmy-tribes-arena-kit",
         "priceLabel": "$4.20 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "26 days ago",
-        "updated": "3 days ago Published 26 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "27 days ago",
+        "updated": "4 days ago Published 27 days ago"
       }
     },
     {
       "id": "flags-banners-collection-vol-1",
-      "rank": 41,
+      "rank": 43,
       "name": "Flags & Banners Collection — Vol 1",
       "url": "https://garebearproductionz.itch.io/flags-banners-collection-vol-1",
       "priceType": "paid",
@@ -1400,20 +1464,20 @@
         "type": "gif",
         "alt": "Flags & Banners Collection — Vol 1",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:44Z"
+        "updatedAt": "2026-12-11T02:35:54Z"
       },
       "itch": {
         "slug": "flags-banners-collection-vol-1",
         "priceLabel": "$1.33 -60%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago Published 29 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "pharaohs-sands-desert-sun-court-arena-kit",
-      "rank": 42,
+      "rank": 44,
       "name": "Pharaoh's Sands — Desert Sun Court Arena Kit",
       "url": "https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit",
       "priceType": "paid",
@@ -1432,20 +1496,20 @@
         "type": "gif",
         "alt": "Pharaoh's Sands — Desert Sun Court Arena Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:46Z"
+        "updatedAt": "2026-12-11T02:35:55Z"
       },
       "itch": {
         "slug": "pharaohs-sands-desert-sun-court-arena-kit",
         "priceLabel": "$4.20 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago Published 29 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "pharaohs-sands-warriors",
-      "rank": 43,
+      "rank": 45,
       "name": "Pharaoh's Sands Warriors",
       "url": "https://garebearproductionz.itch.io/pharaohs-sands-warriors",
       "priceType": "paid",
@@ -1464,20 +1528,20 @@
         "type": "gif",
         "alt": "Pharaoh's Sands Warriors",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:47Z"
+        "updatedAt": "2026-12-11T02:35:56Z"
       },
       "itch": {
         "slug": "pharaohs-sands-warriors",
         "priceLabel": "$2.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "25 days ago",
-        "updated": "3 days ago Published 25 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "26 days ago",
+        "updated": "4 days ago Published 26 days ago"
       }
     },
     {
       "id": "pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on",
-      "rank": 44,
+      "rank": 46,
       "name": "Pharaoh's Sands Bundle — Oasis Tilemap + Wasteland Add-On",
       "url": "https://garebearproductionz.itch.io/pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on",
       "priceType": "paid",
@@ -1496,20 +1560,20 @@
         "type": "gif",
         "alt": "Pharaoh's Sands Bundle — Oasis Tilemap + Wasteland Add-On",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:49Z"
+        "updatedAt": "2026-12-11T02:35:57Z"
       },
       "itch": {
         "slug": "pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on",
         "priceLabel": "$1.25 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "24 days ago",
-        "updated": "24 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "25 days ago",
+        "updated": "25 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "orc-bungalo-mystic-meadow-arena-kit",
-      "rank": 45,
+      "rank": 47,
       "name": "Orc Bungalo - Mystic Meadow Arena Kit",
       "url": "https://garebearproductionz.itch.io/orc-bungalo-mystic-meadow-arena-kit",
       "priceType": "paid",
@@ -1528,20 +1592,20 @@
         "type": "gif",
         "alt": "Orc Bungalo - Mystic Meadow Arena Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:51Z"
+        "updatedAt": "2026-12-11T02:35:57Z"
       },
       "itch": {
         "slug": "orc-bungalo-mystic-meadow-arena-kit",
         "priceLabel": "$2.75 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "a-devils-game-hellfire-arena-kit",
-      "rank": 46,
+      "rank": 48,
       "name": "A Devil's Game - Hellfire Arena Kit",
       "url": "https://garebearproductionz.itch.io/a-devils-game-hellfire-arena-kit",
       "priceType": "paid",
@@ -1560,20 +1624,20 @@
         "type": "gif",
         "alt": "A Devil's Game - Hellfire Arena Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:53Z"
+        "updatedAt": "2026-12-11T02:35:58Z"
       },
       "itch": {
         "slug": "a-devils-game-hellfire-arena-kit",
         "priceLabel": "$2.10 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "the-kings-gambit-gothic-arena-kit-v100",
-      "rank": 47,
+      "rank": 49,
       "name": "THE KING'S GAMBIT - GOTHIC ARENA KIT v1.0.0",
       "url": "https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100",
       "priceType": "paid",
@@ -1592,20 +1656,20 @@
         "type": "gif",
         "alt": "THE KING'S GAMBIT - GOTHIC ARENA KIT v1.0.0",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:54Z"
+        "updatedAt": "2026-12-11T02:35:59Z"
       },
       "itch": {
         "slug": "the-kings-gambit-gothic-arena-kit-v100",
         "priceLabel": "$2.25 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "28 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music",
-      "rank": 48,
+      "rank": 50,
       "name": "Frostbound Arena - Winter Pixel Arena Kit (Tileset, Heroes, Enemies, Boss, UI, SFX + Music)",
       "url": "https://garebearproductionz.itch.io/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music",
       "priceType": "paid",
@@ -1624,20 +1688,20 @@
         "type": "gif",
         "alt": "Frostbound Arena - Winter Pixel Arena Kit (Tileset, Heroes, Enemies, Boss, UI, SFX + Music)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:55Z"
+        "updatedAt": "2026-12-11T02:36:00Z"
       },
       "itch": {
         "slug": "frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music",
         "priceLabel": "",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "the-ultimate-everything-laser-pack",
-      "rank": 49,
+      "rank": 51,
       "name": "The Ultimate Everything Laser Pack & Dynamic Generator Engine (49 Sprite Sheets)",
       "url": "https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack",
       "category": "hero_generators",
@@ -1666,20 +1730,20 @@
         "type": "gif",
         "alt": "The Ultimate Everything Laser Pack & Dynamic Generator Engine (49 Sprite Sheets)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:56Z"
+        "updatedAt": "2026-12-11T02:36:01Z"
       },
       "itch": {
         "slug": "the-ultimate-everything-laser-pack",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$6.50 -50%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "19 days ago"
+        "updated": "20 days ago"
       }
     },
     {
       "id": "animated-vfx-ui-pack-80-assets",
-      "rank": 50,
+      "rank": 52,
       "name": "Animated VFX UI Pack - 80+ Assets",
       "url": "https://garebearproductionz.itch.io/animated-vfx-ui-pack-80-assets",
       "priceType": "paid",
@@ -1698,20 +1762,20 @@
         "type": "gif",
         "alt": "Animated VFX UI Pack - 80+ Assets",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:57Z"
+        "updatedAt": "2026-12-11T02:36:01Z"
       },
       "itch": {
         "slug": "animated-vfx-ui-pack-80-assets",
         "priceLabel": "$3.75 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "dark-fantasy-modular-gui-pack-704-ui-assets-160-icons",
-      "rank": 51,
+      "rank": 53,
       "name": "Dark Fantasy Modular GUI Pack - 704 UI Assets + 160 Icons",
       "url": "https://garebearproductionz.itch.io/dark-fantasy-modular-gui-pack-704-ui-assets-160-icons",
       "priceType": "paid",
@@ -1730,20 +1794,20 @@
         "type": "gif",
         "alt": "Dark Fantasy Modular GUI Pack - 704 UI Assets + 160 Icons",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:04:58Z"
+        "updatedAt": "2026-12-11T02:36:02Z"
       },
       "itch": {
         "slug": "dark-fantasy-modular-gui-pack-704-ui-assets-160-icons",
         "priceLabel": "$5.22 -45%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "19 hours ago"
+        "updated": "1 day ago"
       }
     },
     {
       "id": "elemental-wisp-sprite-pack",
-      "rank": 52,
+      "rank": 54,
       "name": "Elemental Wisp Sprite Pack",
       "url": "https://garebearproductionz.itch.io/elemental-wisp-sprite-pack",
       "priceType": "paid",
@@ -1762,20 +1826,20 @@
         "type": "gif",
         "alt": "Elemental Wisp Sprite Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:00Z"
+        "updatedAt": "2026-12-11T02:36:04Z"
       },
       "itch": {
         "slug": "elemental-wisp-sprite-pack",
         "priceLabel": "$2.16 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames",
-      "rank": 53,
+      "rank": 55,
       "name": "Arcanum I - Part 2 — Animated Pixel Spell Abilities (23 spells, 752 frames)",
       "url": "https://garebearproductionz.itch.io/arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames",
       "priceType": "paid",
@@ -1794,20 +1858,20 @@
         "type": "gif",
         "alt": "Arcanum I - Part 2 — Animated Pixel Spell Abilities (23 spells, 752 frames)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:01Z"
+        "updatedAt": "2026-12-11T02:36:05Z"
       },
       "itch": {
         "slug": "arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames",
         "priceLabel": "$2.88 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames",
-      "rank": 54,
+      "rank": 56,
       "name": "Arcanum I - Part 1— Animated Pixel Spell Effects (75 effects, 1,200 frames)",
       "url": "https://garebearproductionz.itch.io/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames",
       "priceType": "paid",
@@ -1826,20 +1890,20 @@
         "type": "gif",
         "alt": "Arcanum I - Part 1— Animated Pixel Spell Effects (75 effects, 1,200 frames)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:02Z"
+        "updatedAt": "2026-12-11T02:36:05Z"
       },
       "itch": {
         "slug": "arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames",
         "priceLabel": "$1.78 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "1200-animated-pixel-sigils-magic-circles-runes-loading-spinners",
-      "rank": 55,
+      "rank": 57,
       "name": "1,200 Animated Pixel Sigils - Magic Circles, Runes & Loading Spinners",
       "url": "https://garebearproductionz.itch.io/1200-animated-pixel-sigils-magic-circles-runes-loading-spinners",
       "priceType": "paid",
@@ -1858,20 +1922,20 @@
         "type": "gif",
         "alt": "1,200 Animated Pixel Sigils - Magic Circles, Runes & Loading Spinners",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:02Z"
+        "updatedAt": "2026-12-11T02:36:06Z"
       },
       "itch": {
         "slug": "1200-animated-pixel-sigils-magic-circles-runes-loading-spinners",
         "priceLabel": "$2.88 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "256-pixel-runes-glyphs-symbols-that-write-themselves",
-      "rank": 56,
+      "rank": 58,
       "name": "256 pixel runes, glyphs & symbols that write themselves",
       "url": "https://garebearproductionz.itch.io/256-pixel-runes-glyphs-symbols-that-write-themselves",
       "priceType": "paid",
@@ -1890,20 +1954,20 @@
         "type": "gif",
         "alt": "256 pixel runes, glyphs & symbols that write themselves",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:03Z"
+        "updatedAt": "2026-12-11T02:36:07Z"
       },
       "itch": {
         "slug": "256-pixel-runes-glyphs-symbols-that-write-themselves",
         "priceLabel": "$2.16 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "120-elemental-vfx-pixel-abilities-icons",
-      "rank": 57,
+      "rank": 59,
       "name": "120 Elemental VFX Pixel Abilities & Icons",
       "url": "https://garebearproductionz.itch.io/120-elemental-vfx-pixel-abilities-icons",
       "priceType": "paid",
@@ -1922,20 +1986,20 @@
         "type": "gif",
         "alt": "120 Elemental VFX Pixel Abilities & Icons",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:05Z"
+        "updatedAt": "2026-12-11T02:36:08Z"
       },
       "itch": {
         "slug": "120-elemental-vfx-pixel-abilities-icons",
         "priceLabel": "$2.16 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts",
-      "rank": 58,
+      "rank": 60,
       "name": "Coin Physics & Triple Buffer Atomic Swap Pack & Engine Kit",
       "url": "https://garebearproductionz.itch.io/coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts",
       "priceType": "paid",
@@ -1956,19 +2020,19 @@
         "type": "gif",
         "alt": "Coin Physics & Triple Buffer Atomic Swap Pack & Engine Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:06Z"
+        "updatedAt": "2026-12-11T02:36:08Z"
       },
       "itch": {
         "slug": "coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts",
         "priceLabel": "$7.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "updated": "5 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "updated": "6 days ago"
       }
     },
     {
       "id": "orerry-solar-system-pack",
-      "rank": 59,
+      "rank": 61,
       "name": "Orerry Solar System Pack - Live VFX Animations + Scale Accuracy & Tilt",
       "url": "https://garebearproductionz.itch.io/orerry-solar-system-pack",
       "priceType": "paid",
@@ -1987,20 +2051,20 @@
         "type": "gif",
         "alt": "Orerry Solar System Pack - Live VFX Animations + Scale Accuracy & Tilt",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:10Z"
+        "updatedAt": "2026-12-11T02:36:11Z"
       },
       "itch": {
         "slug": "orerry-solar-system-pack",
         "priceLabel": "",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "cosmic-disruption-free-fast-paced-game-music-pack",
-      "rank": 60,
+      "rank": 62,
       "name": "COSMIC DISRUPTION – Free Fast-Paced Game Music Pack",
       "url": "https://garebearproductionz.itch.io/cosmic-disruption-free-fast-paced-game-music-pack",
       "priceType": "free",
@@ -2019,20 +2083,20 @@
         "type": "gif",
         "alt": "COSMIC DISRUPTION – Free Fast-Paced Game Music Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:11Z"
+        "updatedAt": "2026-12-11T02:36:12Z"
       },
       "itch": {
         "slug": "cosmic-disruption-free-fast-paced-game-music-pack",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "minds-eye-free-pack",
-      "rank": 61,
+      "rank": 63,
       "name": "Minds Eye — Free Pack",
       "url": "https://garebearproductionz.itch.io/minds-eye-free-pack",
       "priceType": "free",
@@ -2051,20 +2115,20 @@
         "type": "image",
         "alt": "Minds Eye — Free Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:12Z"
+        "updatedAt": "2026-12-11T02:36:13Z"
       },
       "itch": {
         "slug": "minds-eye-free-pack",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "28 days ago",
         "updated": "28 days ago Game assets › Free"
       }
     },
     {
       "id": "pharaohs-sands-operators",
-      "rank": 62,
+      "rank": 64,
       "name": "Pharaoh's Sands Operators",
       "url": "https://garebearproductionz.itch.io/pharaohs-sands-operators",
       "priceType": "paid",
@@ -2083,20 +2147,20 @@
         "type": "gif",
         "alt": "Pharaoh's Sands Operators",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:14Z"
+        "updatedAt": "2026-12-11T02:36:14Z"
       },
       "itch": {
         "slug": "pharaohs-sands-operators",
         "priceLabel": "$1.25 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "26 days ago",
-        "updated": "26 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "27 days ago",
+        "updated": "27 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "pharaohs-sands-crowds",
-      "rank": 63,
+      "rank": 65,
       "name": "Pharaoh’s Sands Crowds - 450 Assets",
       "url": "https://garebearproductionz.itch.io/pharaohs-sands-crowds",
       "priceType": "paid",
@@ -2115,20 +2179,20 @@
         "type": "gif",
         "alt": "Pharaoh’s Sands Crowds - 450 Assets",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:15Z"
+        "updatedAt": "2026-12-11T02:36:15Z"
       },
       "itch": {
         "slug": "pharaohs-sands-crowds",
         "priceLabel": "$2.22 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "28 days ago",
-        "updated": "3 days ago Published 28 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "29 days ago",
+        "updated": "4 days ago Published 29 days ago"
       }
     },
     {
       "id": "arena-crowds-collection",
-      "rank": 64,
+      "rank": 66,
       "name": "Arena Crowds Collection Vol 1 - 700 Assets",
       "url": "https://garebearproductionz.itch.io/arena-crowds-collection",
       "priceType": "paid",
@@ -2147,20 +2211,20 @@
         "type": "gif",
         "alt": "Arena Crowds Collection Vol 1 - 700 Assets",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:17Z"
+        "updatedAt": "2026-12-11T02:36:16Z"
       },
       "itch": {
         "slug": "arena-crowds-collection",
         "priceLabel": "$2.22 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "28 days ago",
-        "updated": "3 days ago Published 28 days ago"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "29 days ago",
+        "updated": "4 days ago Published 29 days ago"
       }
     },
     {
       "id": "impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more",
-      "rank": 65,
+      "rank": 67,
       "name": "Impact FX Advanced - 12 Hero Pixel VFX | Meteor, Black Hole, Portal, Tornado & More",
       "url": "https://garebearproductionz.itch.io/impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more",
       "priceType": "paid",
@@ -2179,20 +2243,20 @@
         "type": "gif",
         "alt": "Impact FX Advanced - 12 Hero Pixel VFX | Meteor, Black Hole, Portal, Tornado & More",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:18Z"
+        "updatedAt": "2026-12-11T02:36:17Z"
       },
       "itch": {
         "slug": "impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more",
         "priceLabel": "$3.89 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack",
-      "rank": 66,
+      "rank": 68,
       "name": "Impact FX - Christmas Edition | Pixel Winter VFX + SFX Pack",
       "url": "https://garebearproductionz.itch.io/impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack",
       "priceType": "paid",
@@ -2211,20 +2275,20 @@
         "type": "gif",
         "alt": "Impact FX - Christmas Edition | Pixel Winter VFX + SFX Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:19Z"
+        "updatedAt": "2026-12-11T02:36:18Z"
       },
       "itch": {
         "slug": "impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack",
         "priceLabel": "$0.54 -55%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "impact-fx-lite-free-pixel-vfx-sfx-sampler",
-      "rank": 67,
+      "rank": 69,
       "name": "Impact FX Lite - Free Pixel VFX + SFX Sampler",
       "url": "https://garebearproductionz.itch.io/impact-fx-lite-free-pixel-vfx-sfx-sampler",
       "priceType": "free",
@@ -2243,20 +2307,20 @@
         "type": "gif",
         "alt": "Impact FX Lite - Free Pixel VFX + SFX Sampler",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:20Z"
+        "updatedAt": "2026-12-11T02:36:19Z"
       },
       "itch": {
         "slug": "impact-fx-lite-free-pixel-vfx-sfx-sampler",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack",
-      "rank": 68,
+      "rank": 70,
       "name": "Impact FX - Halloween Edition | Pixel Spooky VFX + SFX Pack",
       "url": "https://garebearproductionz.itch.io/impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack",
       "priceType": "paid",
@@ -2275,20 +2339,20 @@
         "type": "gif",
         "alt": "Impact FX - Halloween Edition | Pixel Spooky VFX + SFX Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:22Z"
+        "updatedAt": "2026-12-11T02:36:20Z"
       },
       "itch": {
         "slug": "impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack",
         "priceLabel": "$1.62 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "impact-fx-pixel-combat-vfx-sfx-pack",
-      "rank": 69,
+      "rank": 71,
       "name": "IMPACT FX - Pixel Combat VFX + SFX Pack",
       "url": "https://garebearproductionz.itch.io/impact-fx-pixel-combat-vfx-sfx-pack",
       "priceType": "paid",
@@ -2307,20 +2371,20 @@
         "type": "gif",
         "alt": "IMPACT FX - Pixel Combat VFX + SFX Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:23Z"
+        "updatedAt": "2026-12-11T02:36:20Z"
       },
       "itch": {
         "slug": "impact-fx-pixel-combat-vfx-sfx-pack",
         "priceLabel": "$0.78 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "halloween-asset-audio-sfx-pack-free",
-      "rank": 70,
+      "rank": 72,
       "name": "Halloween Asset & Audio SFX Pack (FREE)",
       "url": "https://garebearproductionz.itch.io/halloween-asset-audio-sfx-pack-free",
       "priceType": "free",
@@ -2339,20 +2403,20 @@
         "type": "gif",
         "alt": "Halloween Asset & Audio SFX Pack (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:24Z"
+        "updatedAt": "2026-12-11T02:36:21Z"
       },
       "itch": {
         "slug": "halloween-asset-audio-sfx-pack-free",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "boss-backgrounds-free-pack",
-      "rank": 71,
+      "rank": 73,
       "name": "Boss Backgrounds — Free Pack",
       "url": "https://garebearproductionz.itch.io/boss-backgrounds-free-pack",
       "priceType": "free",
@@ -2371,20 +2435,20 @@
         "type": "gif",
         "alt": "Boss Backgrounds — Free Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:26Z"
+        "updatedAt": "2026-12-11T02:36:23Z"
       },
       "itch": {
         "slug": "boss-backgrounds-free-pack",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "subwoofer-crown-bass-pack",
-      "rank": 72,
+      "rank": 74,
       "name": "Subwoofer Crown Bass Pack",
       "url": "https://garebearproductionz.itch.io/subwoofer-crown-bass-pack",
       "priceType": "free",
@@ -2403,20 +2467,20 @@
         "type": "image",
         "alt": "Subwoofer Crown Bass Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:29Z"
+        "updatedAt": "2026-12-11T02:36:24Z"
       },
       "itch": {
         "slug": "subwoofer-crown-bass-pack",
         "priceLabel": "",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "808-producer-kit",
-      "rank": 73,
+      "rank": 75,
       "name": "808 Producer Kit",
       "url": "https://garebearproductionz.itch.io/808-producer-kit",
       "priceType": "paid",
@@ -2435,20 +2499,20 @@
         "type": "image",
         "alt": "808 Producer Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:35Z"
+        "updatedAt": "2026-12-11T02:36:25Z"
       },
       "itch": {
         "slug": "808-producer-kit",
         "priceLabel": "$0.91 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "violin-synth-sample-kit",
-      "rank": 74,
+      "rank": 76,
       "name": "Violin Synth Sample Kit",
       "url": "https://garebearproductionz.itch.io/violin-synth-sample-kit",
       "priceType": "paid",
@@ -2467,20 +2531,20 @@
         "type": "image",
         "alt": "Violin Synth Sample Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:39Z"
+        "updatedAt": "2026-12-11T02:36:26Z"
       },
       "itch": {
         "slug": "violin-synth-sample-kit",
         "priceLabel": "$1.67 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "pixel-hunnies",
-      "rank": 75,
+      "rank": 77,
       "name": "Pixel Hunnies - Succubus Siren Ghost Neko Demon Angel Pixel Sprites",
       "url": "https://garebearproductionz.itch.io/pixel-hunnies",
       "priceType": "paid",
@@ -2499,20 +2563,20 @@
         "type": "gif",
         "alt": "Pixel Hunnies - Succubus Siren Ghost Neko Demon Angel Pixel Sprites",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:41Z"
+        "updatedAt": "2026-12-11T02:36:27Z"
       },
       "itch": {
         "slug": "pixel-hunnies",
         "priceLabel": "$1",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
-        "published": "4 days ago",
-        "updated": "4 days ago Game assets › $5 or less"
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
+        "published": "5 days ago",
+        "updated": "5 days ago Game assets › $5 or less"
       }
     },
     {
       "id": "avatar-generator",
-      "rank": 76,
+      "rank": 78,
       "name": "Avatar Generator — 2.4 Billion Succubus Combinations",
       "url": "https://garebearproductionz.itch.io/avatar-generator",
       "priceType": "paid",
@@ -2531,20 +2595,20 @@
         "type": "image",
         "alt": "Avatar Generator — 2.4 Billion Succubus Combinations",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:52Z"
+        "updatedAt": "2026-12-11T02:36:35Z"
       },
       "itch": {
         "slug": "avatar-generator",
         "priceLabel": "",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago Games › Free"
       }
     },
     {
       "id": "pyre-fire-pack-generator-tools",
-      "rank": 77,
+      "rank": 79,
       "name": "Pyre Fire Pack Generator Tools - +80 fire sprites",
       "url": "https://garebearproductionz.itch.io/pyre-fire-pack-generator-tools",
       "priceType": "paid",
@@ -2563,20 +2627,20 @@
         "type": "gif",
         "alt": "Pyre Fire Pack Generator Tools - +80 fire sprites",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:53Z"
+        "updatedAt": "2026-12-11T02:36:36Z"
       },
       "itch": {
         "slug": "pyre-fire-pack-generator-tools",
         "priceLabel": "$2.50 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
-        "updated": "18 days ago"
+        "updated": "19 days ago"
       }
     },
     {
       "id": "gossamer-pixel-cobwebs-corner-webs-screen-overlays",
-      "rank": 78,
+      "rank": 80,
       "name": "Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays",
       "url": "https://garebearproductionz.itch.io/gossamer-pixel-cobwebs-corner-webs-screen-overlays",
       "priceType": "paid",
@@ -2595,20 +2659,20 @@
         "type": "gif",
         "alt": "Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:54Z"
+        "updatedAt": "2026-12-11T02:36:37Z"
       },
       "itch": {
         "slug": "gossamer-pixel-cobwebs-corner-webs-screen-overlays",
         "priceLabel": "$0.75 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "cloudworks-pixel-cloud-parallax-toolkit-trains",
-      "rank": 79,
+      "rank": 81,
       "name": "Cloudworks — Pixel Cloud & Parallax Toolkit + Trains",
       "url": "https://garebearproductionz.itch.io/cloudworks-pixel-cloud-parallax-toolkit-trains",
       "priceType": "paid",
@@ -2627,20 +2691,20 @@
         "type": "gif",
         "alt": "Cloudworks — Pixel Cloud & Parallax Toolkit + Trains",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:55Z"
+        "updatedAt": "2026-12-11T02:36:38Z"
       },
       "itch": {
         "slug": "cloudworks-pixel-cloud-parallax-toolkit-trains",
         "priceLabel": "$3.49 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "japanese-dojo-tileset-free",
-      "rank": 80,
+      "rank": 82,
       "name": "Japanese Dojo Tileset (FREE)",
       "url": "https://garebearproductionz.itch.io/japanese-dojo-tileset-free",
       "priceType": "free",
@@ -2659,20 +2723,20 @@
         "type": "gif",
         "alt": "Japanese Dojo Tileset (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:56Z"
+        "updatedAt": "2026-12-11T02:36:39Z"
       },
       "itch": {
         "slug": "japanese-dojo-tileset-free",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "riftedge-1001-slash-fx",
-      "rank": 81,
+      "rank": 83,
       "name": "Riftedge - 1001 Slash FX Pack",
       "url": "https://garebearproductionz.itch.io/riftedge-1001-slash-fx",
       "priceType": "free",
@@ -2691,20 +2755,20 @@
         "type": "gif",
         "alt": "Riftedge - 1001 Slash FX Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:58Z"
+        "updatedAt": "2026-12-11T02:36:40Z"
       },
       "itch": {
         "slug": "riftedge-1001-slash-fx",
         "priceLabel": "$2.22 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "slash-fx-101",
-      "rank": 82,
+      "rank": 84,
       "name": "Slash FX 101 (FREE)",
       "url": "https://garebearproductionz.itch.io/slash-fx-101",
       "priceType": "free",
@@ -2723,20 +2787,20 @@
         "type": "gif",
         "alt": "Slash FX 101 (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:05:59Z"
+        "updatedAt": "2026-12-11T02:36:40Z"
       },
       "itch": {
         "slug": "slash-fx-101",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "rift-edge-laser-sword-glow-slash-pack",
-      "rank": 83,
+      "rank": 85,
       "name": "Rift Edge - Laser Sword & Glow Slash Pack",
       "url": "https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack",
       "priceType": "paid",
@@ -2755,20 +2819,20 @@
         "type": "gif",
         "alt": "Rift Edge - Laser Sword & Glow Slash Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:00Z"
+        "updatedAt": "2026-12-11T02:36:41Z"
       },
       "itch": {
         "slug": "rift-edge-laser-sword-glow-slash-pack",
         "priceLabel": "$0.80 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "shoji-dojo",
-      "rank": 84,
+      "rank": 86,
       "name": "Shoji Dojo - Matrix Rooms 750+ Combinations",
       "url": "https://garebearproductionz.itch.io/shoji-dojo",
       "priceType": "paid",
@@ -2787,20 +2851,20 @@
         "type": "gif",
         "alt": "Shoji Dojo - Matrix Rooms 750+ Combinations",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:01Z"
+        "updatedAt": "2026-12-11T02:36:42Z"
       },
       "itch": {
         "slug": "shoji-dojo",
         "priceLabel": "$3.60 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "hemorrhage-blood-fx",
-      "rank": 85,
+      "rank": 87,
       "name": "HEMORRHAGE - Chaos Blood FX",
       "url": "https://garebearproductionz.itch.io/hemorrhage-blood-fx",
       "priceType": "paid",
@@ -2819,19 +2883,19 @@
         "type": "gif",
         "alt": "HEMORRHAGE - Chaos Blood FX",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:02Z"
+        "updatedAt": "2026-12-11T02:36:43Z"
       },
       "itch": {
         "slug": "hemorrhage-blood-fx",
         "priceLabel": "$0.97 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "updated": "29 days ago"
       }
     },
     {
       "id": "ichor-glyph",
-      "rank": 86,
+      "rank": 88,
       "name": "Chaos Arcanum Part 1 - Blood FX & More",
       "url": "https://garebearproductionz.itch.io/ichor-glyph",
       "priceType": "paid",
@@ -2849,21 +2913,21 @@
         "animated": "https://img.itch.zone/aW1nLzI5ODA0Mzc4LmdpZg==/original/zlOw50.gif",
         "type": "gif",
         "alt": "Chaos Arcanum Part 1 - Blood FX & More",
-        "source": "itch-profile",
-        "updatedAt": "2026-12-10T00:06:02Z"
+        "source": "itch-detail",
+        "updatedAt": "2026-12-11T02:36:43Z"
       },
       "itch": {
         "slug": "ichor-glyph",
         "priceLabel": "$1.13 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "40-animated-pixel-fx-pack-dash-land-impact",
-      "rank": 87,
+      "rank": 89,
       "name": "40 animated Pixel FX Pack - Dash, Land, Impact",
       "url": "https://garebearproductionz.itch.io/40-animated-pixel-fx-pack-dash-land-impact",
       "priceType": "paid",
@@ -2882,20 +2946,20 @@
         "type": "gif",
         "alt": "40 animated Pixel FX Pack - Dash, Land, Impact",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:03Z"
+        "updatedAt": "2026-12-11T02:36:44Z"
       },
       "itch": {
         "slug": "40-animated-pixel-fx-pack-dash-land-impact",
         "priceLabel": "$2.88 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "shadow-pixel-character-pack-copies-any-sprite",
-      "rank": 88,
+      "rank": 90,
       "name": "Shadow Pixel Character Pack - copies any sprite",
       "url": "https://garebearproductionz.itch.io/shadow-pixel-character-pack-copies-any-sprite",
       "priceType": "paid",
@@ -2914,20 +2978,20 @@
         "type": "gif",
         "alt": "Shadow Pixel Character Pack - copies any sprite",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:05Z"
+        "updatedAt": "2026-12-11T02:36:45Z"
       },
       "itch": {
         "slug": "shadow-pixel-character-pack-copies-any-sprite",
         "priceLabel": "$8.71 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "shadow-run-map-layers-live-smog-fx",
-      "rank": 89,
+      "rank": 91,
       "name": "Live Smog VFX & Shadow Run Map Layers",
       "url": "https://garebearproductionz.itch.io/shadow-run-map-layers-live-smog-fx",
       "priceType": "paid",
@@ -2946,20 +3010,20 @@
         "type": "gif",
         "alt": "Live Smog VFX & Shadow Run Map Layers",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:07Z"
+        "updatedAt": "2026-12-11T02:36:46Z"
       },
       "itch": {
         "slug": "shadow-run-map-layers-live-smog-fx",
         "priceLabel": "$1.37 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "yurei-shadow-fighters-three-silhouette-characters",
-      "rank": 90,
+      "rank": 92,
       "name": "Yurei Shadow Fighters - Three Silhouette Characters",
       "url": "https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters",
       "priceType": "paid",
@@ -2978,20 +3042,20 @@
         "type": "gif",
         "alt": "Yurei Shadow Fighters - Three Silhouette Characters",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:08Z"
+        "updatedAt": "2026-12-11T02:36:46Z"
       },
       "itch": {
         "slug": "yurei-shadow-fighters-three-silhouette-characters",
         "priceLabel": "$2.34 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "yurei-echo-shadow-character-pack",
-      "rank": 91,
+      "rank": 93,
       "name": "Yurei - Echo Shadow Character Pack",
       "url": "https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack",
       "priceType": "paid",
@@ -3010,20 +3074,20 @@
         "type": "gif",
         "alt": "Yurei - Echo Shadow Character Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:09Z"
+        "updatedAt": "2026-12-11T02:36:47Z"
       },
       "itch": {
         "slug": "yurei-echo-shadow-character-pack",
         "priceLabel": "$3.35 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor",
-      "rank": 92,
+      "rank": 94,
       "name": "Shadow Fighters — Dragon Knight, Iron Sentinel, Xeno Grunt (+ Raptor)",
       "url": "https://garebearproductionz.itch.io/shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor",
       "priceType": "paid",
@@ -3042,20 +3106,20 @@
         "type": "gif",
         "alt": "Shadow Fighters — Dragon Knight, Iron Sentinel, Xeno Grunt (+ Raptor)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:12Z"
+        "updatedAt": "2026-12-11T02:36:48Z"
       },
       "itch": {
         "slug": "shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor",
         "priceLabel": "$2.51 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "shadow-trooper-silhouette-free",
-      "rank": 93,
+      "rank": 95,
       "name": "Shadow Trooper Silhouette (FREE)",
       "url": "https://garebearproductionz.itch.io/shadow-trooper-silhouette-free",
       "priceType": "free",
@@ -3074,20 +3138,20 @@
         "type": "gif",
         "alt": "Shadow Trooper Silhouette (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:12Z"
+        "updatedAt": "2026-12-11T02:36:49Z"
       },
       "itch": {
         "slug": "shadow-trooper-silhouette-free",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "victory-wraith-free",
-      "rank": 94,
+      "rank": 96,
       "name": "Victory Wraith (FREE)",
       "url": "https://garebearproductionz.itch.io/victory-wraith-free",
       "priceType": "free",
@@ -3106,20 +3170,20 @@
         "type": "gif",
         "alt": "Victory Wraith (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:13Z"
+        "updatedAt": "2026-12-11T02:36:49Z"
       },
       "itch": {
         "slug": "victory-wraith-free",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "divinity-the-imperilator-arms-and-the-seven-sins",
-      "rank": 95,
+      "rank": 97,
       "name": "DIVINITY — the Imperilator arms and the seven sins (FREE)",
       "url": "https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins",
       "priceType": "free",
@@ -3138,20 +3202,20 @@
         "type": "gif",
         "alt": "DIVINITY — the Imperilator arms and the seven sins (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:14Z"
+        "updatedAt": "2026-12-11T02:36:50Z"
       },
       "itch": {
         "slug": "divinity-the-imperilator-arms-and-the-seven-sins",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "sugarfall-the-pink-party-pack-free",
-      "rank": 96,
+      "rank": 98,
       "name": "SUGARFALL — the pink party pack (FREE)",
       "url": "https://garebearproductionz.itch.io/sugarfall-the-pink-party-pack-free",
       "priceType": "free",
@@ -3170,20 +3234,20 @@
         "type": "gif",
         "alt": "SUGARFALL — the pink party pack (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:16Z"
+        "updatedAt": "2026-12-11T02:36:51Z"
       },
       "itch": {
         "slug": "sugarfall-the-pink-party-pack-free",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "cash-cloud",
-      "rank": 97,
+      "rank": 99,
       "name": "Cash Cloud Sprite Pack (FREE)",
       "url": "https://garebearproductionz.itch.io/cash-cloud",
       "priceType": "free",
@@ -3202,20 +3266,20 @@
         "type": "gif",
         "alt": "Cash Cloud Sprite Pack (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:16Z"
+        "updatedAt": "2026-12-11T02:36:52Z"
       },
       "itch": {
         "slug": "cash-cloud",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "bundle",
-      "rank": 98,
+      "rank": 100,
       "name": "NECROMANCER'S TOOLKIT - EXPANDED RITUAL WORLD BUNDLE EDITION",
       "url": "https://garebearproductionz.itch.io/bundle",
       "priceType": "paid",
@@ -3236,20 +3300,20 @@
         "type": "gif",
         "alt": "NECROMANCER'S TOOLKIT - EXPANDED RITUAL WORLD BUNDLE EDITION",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:25Z"
+        "updatedAt": "2026-12-11T02:36:59Z"
       },
       "itch": {
         "slug": "bundle",
         "priceLabel": "$12 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "enchanted-sprite-vfx-engine",
-      "rank": 99,
+      "rank": 101,
       "name": "ENCHANTED SPRITE VFX ENGINE",
       "url": "https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine",
       "priceType": "paid",
@@ -3270,19 +3334,19 @@
         "type": "gif",
         "alt": "ENCHANTED SPRITE VFX ENGINE",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:26Z"
+        "updatedAt": "2026-12-11T02:37:00Z"
       },
       "itch": {
         "slug": "enchanted-sprite-vfx-engine",
         "priceLabel": "$8.45 -35%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "updated": "29 days ago"
       }
     },
     {
       "id": "holo-sprite-overlay-engine",
-      "rank": 100,
+      "rank": 102,
       "name": "HOLO SPRITE OVERLAY EXPORT ENGINE",
       "url": "https://garebearproductionz.itch.io/holo-sprite-overlay-engine",
       "priceType": "paid",
@@ -3303,20 +3367,20 @@
         "type": "gif",
         "alt": "HOLO SPRITE OVERLAY EXPORT ENGINE",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:27Z"
+        "updatedAt": "2026-12-11T02:37:00Z"
       },
       "itch": {
         "slug": "holo-sprite-overlay-engine",
         "priceLabel": "$7.37 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "necrommancers-audio-toolkit",
-      "rank": 101,
+      "rank": 103,
       "name": "Necrommancers Sacred Geometry Audio ToolKit",
       "url": "https://garebearproductionz.itch.io/necrommancers-audio-toolkit",
       "priceType": "paid",
@@ -3337,20 +3401,20 @@
         "type": "gif",
         "alt": "Necrommancers Sacred Geometry Audio ToolKit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:29Z"
+        "updatedAt": "2026-12-11T02:37:01Z"
       },
       "itch": {
         "slug": "necrommancers-audio-toolkit",
         "priceLabel": "$2.97 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "doom-style-ray-trace-engine-asset-pack",
-      "rank": 102,
+      "rank": 104,
       "name": "Doom Style Ray Cast Engine & Asset Pack",
       "url": "https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack",
       "priceType": "paid",
@@ -3371,20 +3435,20 @@
         "type": "gif",
         "alt": "Doom Style Ray Cast Engine & Asset Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:30Z"
+        "updatedAt": "2026-12-11T02:37:08Z"
       },
       "itch": {
         "slug": "doom-style-ray-trace-engine-asset-pack",
         "priceLabel": "$2.50 -50%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "d20-dice-color-3d-obj-pack",
-      "rank": 103,
+      "rank": 105,
       "name": "Transparent D20 Dice Color 3D OBJ Pack",
       "url": "https://garebearproductionz.itch.io/d20-dice-color-3d-obj-pack",
       "priceType": "paid",
@@ -3405,20 +3469,20 @@
         "type": "gif",
         "alt": "Transparent D20 Dice Color 3D OBJ Pack",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:31Z"
+        "updatedAt": "2026-12-11T02:37:09Z"
       },
       "itch": {
         "slug": "d20-dice-color-3d-obj-pack",
         "priceLabel": "$8.71 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "black-red-dice-svg-png-export-engine",
-      "rank": 104,
+      "rank": 106,
       "name": "Black & Red Dice SVG & PNG 2D-3D Export Engine",
       "url": "https://garebearproductionz.itch.io/black-red-dice-svg-png-export-engine",
       "priceType": "paid",
@@ -3440,20 +3504,20 @@
         "type": "image",
         "alt": "Black & Red Dice SVG & PNG 2D-3D Export Engine",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:35Z"
+        "updatedAt": "2026-12-11T02:37:13Z"
       },
       "itch": {
         "slug": "black-red-dice-svg-png-export-engine",
         "priceLabel": "$4.69 -33%",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "29 days ago"
       }
     },
     {
       "id": "infina-dix-engine",
-      "rank": 105,
+      "rank": 107,
       "name": "The Infina Dix Engine (Ultimate Free Dice Pack)",
       "url": "https://garebearproductionz.itch.io/infina-dix-engine",
       "priceType": "free",
@@ -3472,20 +3536,20 @@
         "type": "image",
         "alt": "The Infina Dix Engine (Ultimate Free Dice Pack)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:40Z"
+        "updatedAt": "2026-12-11T02:37:15Z"
       },
       "itch": {
         "slug": "infina-dix-engine",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "published": "29 days ago",
         "updated": "28 days ago"
       }
     },
     {
       "id": "color-dynamic-sigils-svg-export-pack",
-      "rank": 106,
+      "rank": 108,
       "name": "12 Sigil Color Dynamic Icon SVG Export Pack & Hover FX Engine",
       "url": "https://garebearproductionz.itch.io/color-dynamic-sigils-svg-export-pack",
       "category": "icons_sigils",
@@ -3514,11 +3578,11 @@
         "type": "gif",
         "alt": "12 Sigil Color Dynamic Icon SVG Export Pack & Hover FX Engine",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:42Z"
+        "updatedAt": "2026-12-11T02:37:16Z"
       },
       "itch": {
         "slug": "color-dynamic-sigils-svg-export-pack",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$2.23 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3527,7 +3591,7 @@
     },
     {
       "id": "sphinx-activation-layered-live-map",
-      "rank": 107,
+      "rank": 109,
       "name": "Sphinx Pyramid Activation Layered Live Animated Map Backdrop",
       "url": "https://garebearproductionz.itch.io/sphinx-activation-layered-live-map",
       "category": "live_backdrops",
@@ -3556,11 +3620,11 @@
         "type": "gif",
         "alt": "Sphinx Pyramid Activation Layered Live Animated Map Backdrop",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:42Z"
+        "updatedAt": "2026-12-11T02:37:17Z"
       },
       "itch": {
         "slug": "sphinx-activation-layered-live-map",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$3.50 -50%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3569,7 +3633,7 @@
     },
     {
       "id": "10-svg-programmable-live-backdrop-pipelines",
-      "rank": 108,
+      "rank": 110,
       "name": "20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1",
       "url": "https://garebearproductionz.itch.io/10-svg-programmable-live-backdrop-pipelines",
       "category": "live_backdrops",
@@ -3597,11 +3661,11 @@
         "type": "image",
         "alt": "20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:55Z"
+        "updatedAt": "2026-12-11T02:37:26Z"
       },
       "itch": {
         "slug": "10-svg-programmable-live-backdrop-pipelines",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$3.35 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3610,7 +3674,7 @@
     },
     {
       "id": "aaaa-layered-mountain-dynamic-sky-live-backdrop-engine",
-      "rank": 109,
+      "rank": 111,
       "name": "AAAA Layered Mountain Dynamic Sky Live Backdrop Engine",
       "url": "https://garebearproductionz.itch.io/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine",
       "category": "live_backdrops",
@@ -3638,11 +3702,11 @@
         "type": "gif",
         "alt": "AAAA Layered Mountain Dynamic Sky Live Backdrop Engine",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:06:57Z"
+        "updatedAt": "2026-12-11T02:37:27Z"
       },
       "itch": {
         "slug": "aaaa-layered-mountain-dynamic-sky-live-backdrop-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$1 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3651,7 +3715,7 @@
     },
     {
       "id": "aaaa-pixel-combat-timeline-engine",
-      "rank": 110,
+      "rank": 112,
       "name": "AAAA Pixel Combat Timeline Engine",
       "url": "https://garebearproductionz.itch.io/aaaa-pixel-combat-timeline-engine",
       "category": "game_tools",
@@ -3679,11 +3743,11 @@
         "type": "image",
         "alt": "AAAA Pixel Combat Timeline Engine",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:00Z"
+        "updatedAt": "2026-12-11T02:37:29Z"
       },
       "itch": {
         "slug": "aaaa-pixel-combat-timeline-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$10.05 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3692,7 +3756,7 @@
     },
     {
       "id": "aaaa-sprite-fusion-metamorphosis-equation-spine-engine",
-      "rank": 111,
+      "rank": 113,
       "name": "AAAA Sprite Fusion, Metamorphosis & Equation Spine Engine",
       "url": "https://garebearproductionz.itch.io/aaaa-sprite-fusion-metamorphosis-equation-spine-engine",
       "category": "game_tools",
@@ -3720,11 +3784,11 @@
         "type": "gif",
         "alt": "AAAA Sprite Fusion, Metamorphosis & Equation Spine Engine",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:01Z"
+        "updatedAt": "2026-12-11T02:37:30Z"
       },
       "itch": {
         "slug": "aaaa-sprite-fusion-metamorphosis-equation-spine-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$16.75 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3733,7 +3797,7 @@
     },
     {
       "id": "sprite-color-effect-mutator-engine",
-      "rank": 112,
+      "rank": 114,
       "name": "AAAA Sprite Mutation & Continuity Engine & Exporter",
       "url": "https://garebearproductionz.itch.io/sprite-color-effect-mutator-engine",
       "category": "game_tools",
@@ -3761,11 +3825,11 @@
         "type": "gif",
         "alt": "AAAA Sprite Mutation & Continuity Engine & Exporter",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:02Z"
+        "updatedAt": "2026-12-11T02:37:31Z"
       },
       "itch": {
         "slug": "sprite-color-effect-mutator-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$7.37 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3774,7 +3838,7 @@
     },
     {
       "id": "celestial-event-moons",
-      "rank": 113,
+      "rank": 115,
       "name": "Celestial Event Moons + Dynamic Generator Engine",
       "url": "https://garebearproductionz.itch.io/celestial-event-moons",
       "category": "hero_generators",
@@ -3801,11 +3865,11 @@
         "type": "gif",
         "alt": "Celestial Event Moons + Dynamic Generator Engine",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:03Z"
+        "updatedAt": "2026-12-11T02:37:32Z"
       },
       "itch": {
         "slug": "celestial-event-moons",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$1.62 -35%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3814,7 +3878,7 @@
     },
     {
       "id": "evil-eye-four-pack",
-      "rank": 114,
+      "rank": 116,
       "name": "Evil Eye Four Pack & Live SVG Animations",
       "url": "https://garebearproductionz.itch.io/evil-eye-four-pack",
       "category": "icons_sigils",
@@ -3841,12 +3905,12 @@
         "animated": "",
         "type": "image",
         "alt": "Evil Eye Four Pack & Live SVG Animations",
-        "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:06Z"
+        "source": "itch-profile",
+        "updatedAt": "2026-12-11T02:37:32Z"
       },
       "itch": {
         "slug": "evil-eye-four-pack",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$0.67 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3855,7 +3919,7 @@
     },
     {
       "id": "alien-invasion-live-animated-backdrop-layers",
-      "rank": 115,
+      "rank": 117,
       "name": "ALIEN INVASION!!! 2D UFO Live Pixel Animated Backdrop & Layers",
       "url": "https://garebearproductionz.itch.io/alien-invasion-live-animated-backdrop-layers",
       "category": "live_backdrops",
@@ -3884,11 +3948,11 @@
         "type": "image",
         "alt": "ALIEN INVASION!!! 2D UFO Live Pixel Animated Backdrop & Layers",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:15Z"
+        "updatedAt": "2026-12-11T02:37:38Z"
       },
       "itch": {
         "slug": "alien-invasion-live-animated-backdrop-layers",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$3.50 -50%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3897,7 +3961,7 @@
     },
     {
       "id": "wraith-necropolis-gate-backdrop",
-      "rank": 116,
+      "rank": 118,
       "name": "Wraith Necropolis Gate Backdrop & Layers FREE",
       "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
       "category": "free_samples",
@@ -3922,11 +3986,11 @@
         "type": "image",
         "alt": "Wraith Necropolis Gate Backdrop & Layers FREE",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:22Z"
+        "updatedAt": "2026-12-11T02:37:44Z"
       },
       "itch": {
         "slug": "wraith-necropolis-gate-backdrop",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -3935,7 +3999,7 @@
     },
     {
       "id": "vfx-test-room-elemental-frequency-arena-engine",
-      "rank": 117,
+      "rank": 119,
       "name": "VFX Test Rooms & Elemental Frequency Arena Engines (FREE 2D-3D)",
       "url": "https://garebearproductionz.itch.io/vfx-test-room-elemental-frequency-arena-engine",
       "category": "free_samples",
@@ -3960,20 +4024,20 @@
         "type": "gif",
         "alt": "VFX Test Rooms & Elemental Frequency Arena Engines (FREE 2D-3D)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:34Z"
+        "updatedAt": "2026-12-11T02:37:54Z"
       },
       "itch": {
         "slug": "vfx-test-room-elemental-frequency-arena-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "the-cathedral-of-madness-concept-pixel-art",
-      "rank": 118,
+      "rank": 120,
       "name": "The Cathedral of Madness - Concept Pixel Art",
       "url": "https://garebearproductionz.itch.io/the-cathedral-of-madness-concept-pixel-art",
       "category": "wraith_lore",
@@ -3997,11 +4061,11 @@
         "type": "gif",
         "alt": "The Cathedral of Madness - Concept Pixel Art",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:38Z"
+        "updatedAt": "2026-12-11T02:37:58Z"
       },
       "itch": {
         "slug": "the-cathedral-of-madness-concept-pixel-art",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4010,7 +4074,7 @@
     },
     {
       "id": "pride-crown-concept-art",
-      "rank": 119,
+      "rank": 121,
       "name": "Pride Crown Concept Sprite Art (Free)",
       "url": "https://garebearproductionz.itch.io/pride-crown-concept-art",
       "category": "free_samples",
@@ -4035,20 +4099,20 @@
         "type": "image",
         "alt": "Pride Crown Concept Sprite Art (Free)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:41Z"
+        "updatedAt": "2026-12-11T02:38:01Z"
       },
       "itch": {
         "slug": "pride-crown-concept-art",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "11 days ago"
+        "updated": "13 days ago"
       }
     },
     {
       "id": "scarlette-witchs-darkhold-sprite-free",
-      "rank": 120,
+      "rank": 122,
       "name": "Scarlet Witch DarkHold Sprite (FREE)",
       "url": "https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free",
       "category": "free_samples",
@@ -4072,11 +4136,11 @@
         "type": "gif",
         "alt": "Scarlet Witch DarkHold Sprite (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:43Z"
+        "updatedAt": "2026-12-11T02:38:02Z"
       },
       "itch": {
         "slug": "scarlette-witchs-darkhold-sprite-free",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4085,7 +4149,7 @@
     },
     {
       "id": "hells-jukebox-nekranomicon-author-cthulu",
-      "rank": 121,
+      "rank": 123,
       "name": "Hell's Jukebox Demo & NEKRANOMICON - Author: Cthulu",
       "url": "https://garebearproductionz.itch.io/hells-jukebox-nekranomicon-author-cthulu",
       "category": "wraith_lore",
@@ -4109,11 +4173,11 @@
         "type": "image",
         "alt": "Hell's Jukebox Demo & NEKRANOMICON - Author: Cthulu",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:44Z"
+        "updatedAt": "2026-12-11T02:38:03Z"
       },
       "itch": {
         "slug": "hells-jukebox-nekranomicon-author-cthulu",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4122,7 +4186,7 @@
     },
     {
       "id": "the-widowmaker-live-vanta-black-svg-3-phase-boss",
-      "rank": 122,
+      "rank": 124,
       "name": "The WidowMaker: Live HD Vanta Black SVG 3 Phase Boss + GIF Exporter (Free)",
       "url": "https://garebearproductionz.itch.io/the-widowmaker-live-vanta-black-svg-3-phase-boss",
       "category": "free_samples",
@@ -4147,11 +4211,11 @@
         "type": "gif",
         "alt": "The WidowMaker: Live HD Vanta Black SVG 3 Phase Boss + GIF Exporter (Free)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:45Z"
+        "updatedAt": "2026-12-11T02:38:04Z"
       },
       "itch": {
         "slug": "the-widowmaker-live-vanta-black-svg-3-phase-boss",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4160,7 +4224,7 @@
     },
     {
       "id": "cool-pixel-portraits",
-      "rank": 123,
+      "rank": 125,
       "name": "Free Pixel SVG Portrait Asset Builder Kit (Generator & Pack)",
       "url": "https://garebearproductionz.itch.io/cool-pixel-portraits",
       "category": "free_samples",
@@ -4185,11 +4249,11 @@
         "type": "image",
         "alt": "Free Pixel SVG Portrait Asset Builder Kit (Generator & Pack)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:46Z"
+        "updatedAt": "2026-12-11T02:38:05Z"
       },
       "itch": {
         "slug": "cool-pixel-portraits",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4198,7 +4262,7 @@
     },
     {
       "id": "megabot-rigging-concept-free",
-      "rank": 124,
+      "rank": 126,
       "name": "Pixel MegaBot Rigging Concept + SVG (Free)",
       "url": "https://garebearproductionz.itch.io/megabot-rigging-concept-free",
       "category": "free_samples",
@@ -4223,11 +4287,11 @@
         "type": "gif",
         "alt": "Pixel MegaBot Rigging Concept + SVG (Free)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:47Z"
+        "updatedAt": "2026-12-11T02:38:06Z"
       },
       "itch": {
         "slug": "megabot-rigging-concept-free",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4236,7 +4300,7 @@
     },
     {
       "id": "2d-chibi-pixel-elemental-rigging-concept",
-      "rank": 125,
+      "rank": 127,
       "name": "2D Chibi-Pixel Elemental Rigging Concept (FREE)",
       "url": "https://garebearproductionz.itch.io/2d-chibi-pixel-elemental-rigging-concept",
       "category": "free_samples",
@@ -4261,11 +4325,11 @@
         "type": "gif",
         "alt": "2D Chibi-Pixel Elemental Rigging Concept (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:48Z"
+        "updatedAt": "2026-12-11T02:38:07Z"
       },
       "itch": {
         "slug": "2d-chibi-pixel-elemental-rigging-concept",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "27 days ago",
@@ -4274,7 +4338,7 @@
     },
     {
       "id": "hd-cinematic-audio-sfx-pack-free",
-      "rank": 126,
+      "rank": 128,
       "name": "HD Cinematic Audio SFX Pack (FREE)",
       "url": "https://garebearproductionz.itch.io/hd-cinematic-audio-sfx-pack-free",
       "category": "audio_music",
@@ -4299,20 +4363,20 @@
         "type": "image",
         "alt": "HD Cinematic Audio SFX Pack (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:50Z"
+        "updatedAt": "2026-12-11T02:38:08Z"
       },
       "itch": {
         "slug": "hd-cinematic-audio-sfx-pack-free",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "professional-grade-studio-violin-audio-synth-formula",
-      "rank": 127,
+      "rank": 129,
       "name": "Professional Grade Studio Violin Audio Synth Formula",
       "url": "https://garebearproductionz.itch.io/professional-grade-studio-violin-audio-synth-formula",
       "category": "audio_music",
@@ -4337,20 +4401,20 @@
         "type": "image",
         "alt": "Professional Grade Studio Violin Audio Synth Formula",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:51Z"
+        "updatedAt": "2026-12-11T02:38:09Z"
       },
       "itch": {
         "slug": "professional-grade-studio-violin-audio-synth-formula",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "ultimate-free-hd-laser-pack",
-      "rank": 128,
+      "rank": 130,
       "name": "HD Pixel Laser Beam Pulse Glow FX Pack & Audio SFX (FREE)",
       "url": "https://garebearproductionz.itch.io/ultimate-free-hd-laser-pack",
       "category": "free_samples",
@@ -4375,20 +4439,20 @@
         "type": "gif",
         "alt": "HD Pixel Laser Beam Pulse Glow FX Pack & Audio SFX (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:52Z"
+        "updatedAt": "2026-12-11T02:38:10Z"
       },
       "itch": {
         "slug": "ultimate-free-hd-laser-pack",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "pixel-velocity-weight-physics-quake-hammer",
-      "rank": 129,
+      "rank": 131,
       "name": "Pixel Elemental Velocity Weight Physics 2.5D Quake Hammer (FREE Thor Engine)",
       "url": "https://garebearproductionz.itch.io/pixel-velocity-weight-physics-quake-hammer",
       "category": "free_samples",
@@ -4413,11 +4477,11 @@
         "type": "gif",
         "alt": "Pixel Elemental Velocity Weight Physics 2.5D Quake Hammer (FREE Thor Engine)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:53Z"
+        "updatedAt": "2026-12-11T02:38:10Z"
       },
       "itch": {
         "slug": "pixel-velocity-weight-physics-quake-hammer",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4426,7 +4490,7 @@
     },
     {
       "id": "blood-bound-scythe-svg-free",
-      "rank": 130,
+      "rank": 132,
       "name": "Blood Bound by Pixel Scythe & SVG (FREE)",
       "url": "https://garebearproductionz.itch.io/blood-bound-scythe-svg-free",
       "category": "weapons_props",
@@ -4451,11 +4515,11 @@
         "type": "gif",
         "alt": "Blood Bound by Pixel Scythe & SVG (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:55Z"
+        "updatedAt": "2026-12-11T02:38:11Z"
       },
       "itch": {
         "slug": "blood-bound-scythe-svg-free",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "28 days ago",
@@ -4464,7 +4528,7 @@
     },
     {
       "id": "gw3-style-2d-projected-3d-grid-world-engine",
-      "rank": 131,
+      "rank": 133,
       "name": "GW3 Style 2D Projected 3D Grid World Synth Engine (Free)",
       "url": "https://garebearproductionz.itch.io/gw3-style-2d-projected-3d-grid-world-engine",
       "category": "games_engines",
@@ -4489,11 +4553,11 @@
         "type": "image",
         "alt": "GW3 Style 2D Projected 3D Grid World Synth Engine (Free)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:07:59Z"
+        "updatedAt": "2026-12-11T02:38:14Z"
       },
       "itch": {
         "slug": "gw3-style-2d-projected-3d-grid-world-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4502,7 +4566,7 @@
     },
     {
       "id": "freeeq8-most-advanced-free-eq-opensource",
-      "rank": 132,
+      "rank": 134,
       "name": "FreeEQ8 (Most Advanced EQ OpenSource)",
       "url": "https://garebearproductionz.itch.io/freeeq8-most-advanced-free-eq-opensource",
       "category": "audio_music",
@@ -4527,11 +4591,11 @@
         "type": "image",
         "alt": "FreeEQ8 (Most Advanced EQ OpenSource)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:00Z"
+        "updatedAt": "2026-12-11T02:38:15Z"
       },
       "itch": {
         "slug": "freeeq8-most-advanced-free-eq-opensource",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "Free",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4540,7 +4604,7 @@
     },
     {
       "id": "any-image-to-pixel-svg-converter",
-      "rank": 133,
+      "rank": 135,
       "name": "Any Image to Pixel SVG Converter (Only 1 FREE)",
       "url": "https://garebearproductionz.itch.io/any-image-to-pixel-svg-converter",
       "category": "game_tools",
@@ -4564,12 +4628,12 @@
         "animated": "https://img.itch.zone/aW1nLzI4MTY0ODk4LmdpZg==/original/jNyEL2.gif",
         "type": "gif",
         "alt": "Any Image to Pixel SVG Converter (Only 1 FREE)",
-        "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:01Z"
+        "source": "itch-profile",
+        "updatedAt": "2026-12-11T02:38:16Z"
       },
       "itch": {
         "slug": "any-image-to-pixel-svg-converter",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4578,7 +4642,7 @@
     },
     {
       "id": "infernal-hell-icons-free-basic-fx",
-      "rank": 134,
+      "rank": 136,
       "name": "SVG Hell Fiery Icon Pipelines + Basic Live FX",
       "url": "https://garebearproductionz.itch.io/infernal-hell-icons-free-basic-fx",
       "category": "icons_sigils",
@@ -4605,11 +4669,11 @@
         "type": "gif",
         "alt": "SVG Hell Fiery Icon Pipelines + Basic Live FX",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:05Z"
+        "updatedAt": "2026-12-11T02:38:17Z"
       },
       "itch": {
         "slug": "infernal-hell-icons-free-basic-fx",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4618,7 +4682,7 @@
     },
     {
       "id": "svg-icon-starter-kit-pipeline",
-      "rank": 135,
+      "rank": 137,
       "name": "Live SVG Icon Starter Kit Pipeline + 4 Live Hell FX Icons",
       "url": "https://garebearproductionz.itch.io/svg-icon-starter-kit-pipeline",
       "category": "icons_sigils",
@@ -4646,11 +4710,11 @@
         "type": "gif",
         "alt": "Live SVG Icon Starter Kit Pipeline + 4 Live Hell FX Icons",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:08Z"
+        "updatedAt": "2026-12-11T02:38:18Z"
       },
       "itch": {
         "slug": "svg-icon-starter-kit-pipeline",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$1 -33%",
         "creator": "GareBearProductionz",
         "published": "28 days ago",
@@ -4659,7 +4723,7 @@
     },
     {
       "id": "holy-svg-png-icon-set",
-      "rank": 136,
+      "rank": 138,
       "name": "Holy Live FX SVG & PNG Icon 8-Set Pipeline Kit",
       "url": "https://garebearproductionz.itch.io/holy-svg-png-icon-set",
       "category": "icons_sigils",
@@ -4687,11 +4751,11 @@
         "type": "gif",
         "alt": "Holy Live FX SVG & PNG Icon 8-Set Pipeline Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:10Z"
+        "updatedAt": "2026-12-11T02:38:20Z"
       },
       "itch": {
         "slug": "holy-svg-png-icon-set",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$2.68 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4700,7 +4764,7 @@
     },
     {
       "id": "spectral-icon-svg-pipeline-kit",
-      "rank": 137,
+      "rank": 139,
       "name": "Spectral Icon SVG Pipeline Kit",
       "url": "https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit",
       "category": "icons_sigils",
@@ -4728,11 +4792,11 @@
         "type": "gif",
         "alt": "Spectral Icon SVG Pipeline Kit",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:11Z"
+        "updatedAt": "2026-12-11T02:38:20Z"
       },
       "itch": {
         "slug": "spectral-icon-svg-pipeline-kit",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$2.23 -33%",
         "creator": "GareBearProductionz",
         "published": "28 days ago",
@@ -4741,7 +4805,7 @@
     },
     {
       "id": "thor-mjolnir-svg-physics-engine",
-      "rank": 138,
+      "rank": 140,
       "name": "Thor Mjölnir 4 Set + SVG Physics Velocity Engine + Bonus Quake Hammer Set",
       "url": "https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine",
       "category": "weapons_props",
@@ -4769,11 +4833,11 @@
         "type": "gif",
         "alt": "Thor Mjölnir 4 Set + SVG Physics Velocity Engine + Bonus Quake Hammer Set",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:12Z"
+        "updatedAt": "2026-12-11T02:38:21Z"
       },
       "itch": {
         "slug": "thor-mjolnir-svg-physics-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$1.34 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4782,7 +4846,7 @@
     },
     {
       "id": "blood-bone-scythe",
-      "rank": 139,
+      "rank": 141,
       "name": "Pixel Blood & Bone Demon Scythe + SVG (FREE)",
       "url": "https://garebearproductionz.itch.io/blood-bone-scythe",
       "category": "weapons_props",
@@ -4807,20 +4871,20 @@
         "type": "gif",
         "alt": "Pixel Blood & Bone Demon Scythe + SVG (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:13Z"
+        "updatedAt": "2026-12-11T02:38:22Z"
       },
       "itch": {
         "slug": "blood-bone-scythe",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "free-pixel-paladin-hammer-chibi",
-      "rank": 140,
+      "rank": 142,
       "name": "(FREE) Pixel Paladin Hammer + Chibi",
       "url": "https://garebearproductionz.itch.io/free-pixel-paladin-hammer-chibi",
       "category": "weapons_props",
@@ -4845,20 +4909,20 @@
         "type": "gif",
         "alt": "(FREE) Pixel Paladin Hammer + Chibi",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:15Z"
+        "updatedAt": "2026-12-11T02:38:23Z"
       },
       "itch": {
         "slug": "free-pixel-paladin-hammer-chibi",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "3 days ago"
+        "updated": "4 days ago"
       }
     },
     {
       "id": "professional-occult-covenant-icon-kit",
-      "rank": 141,
+      "rank": 143,
       "name": "Professional Occult Covenant Icon Kit & FX Formula",
       "url": "https://garebearproductionz.itch.io/professional-occult-covenant-icon-kit",
       "category": "icons_sigils",
@@ -4886,11 +4950,11 @@
         "type": "gif",
         "alt": "Professional Occult Covenant Icon Kit & FX Formula",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:16Z"
+        "updatedAt": "2026-12-11T02:38:25Z"
       },
       "itch": {
         "slug": "professional-occult-covenant-icon-kit",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$4.46 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4899,7 +4963,7 @@
     },
     {
       "id": "indie-dynamic-merchant-cart",
-      "rank": 142,
+      "rank": 144,
       "name": "AAAA Indie Dynamic Merchant Cart",
       "url": "https://garebearproductionz.itch.io/indie-dynamic-merchant-cart",
       "category": "hero_generators",
@@ -4928,11 +4992,11 @@
         "type": "gif",
         "alt": "AAAA Indie Dynamic Merchant Cart",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:18Z"
+        "updatedAt": "2026-12-11T02:38:26Z"
       },
       "itch": {
         "slug": "indie-dynamic-merchant-cart",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$13.40 -33%",
         "creator": "GareBearProductionz",
         "published": "28 days ago",
@@ -4941,7 +5005,7 @@
     },
     {
       "id": "pixel-abyssal-teleporter",
-      "rank": 143,
+      "rank": 145,
       "name": "Pixel Abyssal Teleportation Device",
       "url": "https://garebearproductionz.itch.io/pixel-abyssal-teleporter",
       "category": "weapons_props",
@@ -4969,11 +5033,11 @@
         "type": "image",
         "alt": "Pixel Abyssal Teleportation Device",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:19Z"
+        "updatedAt": "2026-12-11T02:38:27Z"
       },
       "itch": {
         "slug": "pixel-abyssal-teleporter",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$0.67 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -4982,7 +5046,7 @@
     },
     {
       "id": "static-atmos",
-      "rank": 144,
+      "rank": 146,
       "name": "Static Atmos - PDF Demo 'Wraith Eternal' Comic",
       "url": "https://garebearproductionz.itch.io/static-atmos",
       "category": "wraith_lore",
@@ -5007,11 +5071,11 @@
         "type": "gif",
         "alt": "Static Atmos - PDF Demo 'Wraith Eternal' Comic",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:20Z"
+        "updatedAt": "2026-12-11T02:38:28Z"
       },
       "itch": {
         "slug": "static-atmos",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "",
         "creator": "GareBearProductionz",
         "published": "28 days ago",
@@ -5020,7 +5084,7 @@
     },
     {
       "id": "demon-sprite-sheet-generator",
-      "rank": 145,
+      "rank": 147,
       "name": "AA Indie Demon Sprite Sheet Generator Formula V1",
       "url": "https://garebearproductionz.itch.io/demon-sprite-sheet-generator",
       "category": "sprite_characters",
@@ -5048,11 +5112,11 @@
         "type": "image",
         "alt": "AA Indie Demon Sprite Sheet Generator Formula V1",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:22Z"
+        "updatedAt": "2026-12-11T02:38:29Z"
       },
       "itch": {
         "slug": "demon-sprite-sheet-generator",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$2.23 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5061,7 +5125,7 @@
     },
     {
       "id": "fireball-generator-formula",
-      "rank": 146,
+      "rank": 148,
       "name": "FireBall Generator & Formula/Sprite Exporter",
       "url": "https://garebearproductionz.itch.io/fireball-generator-formula",
       "category": "hero_generators",
@@ -5090,11 +5154,11 @@
         "type": "gif",
         "alt": "FireBall Generator & Formula/Sprite Exporter",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:24Z"
+        "updatedAt": "2026-12-11T02:38:30Z"
       },
       "itch": {
         "slug": "fireball-generator-formula",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$10.05 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5103,7 +5167,7 @@
     },
     {
       "id": "pyromancy-chibi-pack",
-      "rank": 147,
+      "rank": 149,
       "name": "Pyro-Maniac Chibi Sprite Pack (FREE)",
       "url": "https://garebearproductionz.itch.io/pyromancy-chibi-pack",
       "category": "sprite_characters",
@@ -5128,11 +5192,11 @@
         "type": "gif",
         "alt": "Pyro-Maniac Chibi Sprite Pack (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:26Z"
+        "updatedAt": "2026-12-11T02:38:31Z"
       },
       "itch": {
         "slug": "pyromancy-chibi-pack",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5141,7 +5205,7 @@
     },
     {
       "id": "infernal-archetypes",
-      "rank": 148,
+      "rank": 150,
       "name": "Infernal Archetype Sprites (FREE)",
       "url": "https://garebearproductionz.itch.io/infernal-archetypes",
       "category": "sprite_characters",
@@ -5166,11 +5230,11 @@
         "type": "gif",
         "alt": "Infernal Archetype Sprites (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:27Z"
+        "updatedAt": "2026-12-11T02:38:31Z"
       },
       "itch": {
         "slug": "infernal-archetypes",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5179,7 +5243,7 @@
     },
     {
       "id": "free-haunter-sprites",
-      "rank": 149,
+      "rank": 151,
       "name": "FREE Haunter Sprites",
       "url": "https://garebearproductionz.itch.io/free-haunter-sprites",
       "category": "sprite_characters",
@@ -5203,11 +5267,11 @@
         "type": "gif",
         "alt": "FREE Haunter Sprites",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:28Z"
+        "updatedAt": "2026-12-11T02:38:32Z"
       },
       "itch": {
         "slug": "free-haunter-sprites",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5216,7 +5280,7 @@
     },
     {
       "id": "action-command-charge-formula",
-      "rank": 150,
+      "rank": 152,
       "name": "Action Command Charge Formula",
       "url": "https://garebearproductionz.itch.io/action-command-charge-formula",
       "category": "game_tools",
@@ -5242,11 +5306,11 @@
         "type": "gif",
         "alt": "Action Command Charge Formula",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:29Z"
+        "updatedAt": "2026-12-11T02:38:33Z"
       },
       "itch": {
         "slug": "action-command-charge-formula",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$0.67 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5255,7 +5319,7 @@
     },
     {
       "id": "reward-pocket-generator-formula",
-      "rank": 151,
+      "rank": 153,
       "name": "Reward Pocket Generator Formula",
       "url": "https://garebearproductionz.itch.io/reward-pocket-generator-formula",
       "category": "game_tools",
@@ -5283,20 +5347,20 @@
         "type": "gif",
         "alt": "Reward Pocket Generator Formula",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:30Z"
+        "updatedAt": "2026-12-11T02:38:35Z"
       },
       "itch": {
         "slug": "reward-pocket-generator-formula",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$0.50 -50%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
-        "updated": "5 days ago"
+        "updated": "6 days ago"
       }
     },
     {
       "id": "neolution-grid-engine",
-      "rank": 152,
+      "rank": 154,
       "name": "Neolution & Grid Engine (Controller Support)",
       "url": "https://garebearproductionz.itch.io/neolution-grid-engine",
       "category": "games_engines",
@@ -5323,11 +5387,11 @@
         "type": "image",
         "alt": "Neolution & Grid Engine (Controller Support)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:32Z"
+        "updatedAt": "2026-12-11T02:38:36Z"
       },
       "itch": {
         "slug": "neolution-grid-engine",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$3.35 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5336,7 +5400,7 @@
     },
     {
       "id": "skully-asset-pack-lightweight-canvas-engine-demo",
-      "rank": 153,
+      "rank": 155,
       "name": "Skully Asset Pack & Lightweight Canvas Engine Demo",
       "url": "https://garebearproductionz.itch.io/skully-asset-pack-lightweight-canvas-engine-demo",
       "category": "games_engines",
@@ -5361,11 +5425,11 @@
         "type": "gif",
         "alt": "Skully Asset Pack & Lightweight Canvas Engine Demo",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:33Z"
+        "updatedAt": "2026-12-11T02:38:37Z"
       },
       "itch": {
         "slug": "skully-asset-pack-lightweight-canvas-engine-demo",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5374,7 +5438,7 @@
     },
     {
       "id": "gravity-projectile-generator-formula",
-      "rank": 154,
+      "rank": 156,
       "name": "2D-2.5D Gravity Projectile Generator/Formula",
       "url": "https://garebearproductionz.itch.io/gravity-projectile-generator-formula",
       "category": "game_tools",
@@ -5399,11 +5463,11 @@
         "type": "image",
         "alt": "2D-2.5D Gravity Projectile Generator/Formula",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:34Z"
+        "updatedAt": "2026-12-11T02:38:38Z"
       },
       "itch": {
         "slug": "gravity-projectile-generator-formula",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5412,7 +5476,7 @@
     },
     {
       "id": "2d-sunset-generation-formula",
-      "rank": 155,
+      "rank": 157,
       "name": "2D Sunset Generator & Formula + Sprites (FREE)",
       "url": "https://garebearproductionz.itch.io/2d-sunset-generation-formula",
       "category": "free_samples",
@@ -5437,11 +5501,11 @@
         "type": "image",
         "alt": "2D Sunset Generator & Formula + Sprites (FREE)",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:38Z"
+        "updatedAt": "2026-12-11T02:38:41Z"
       },
       "itch": {
         "slug": "2d-sunset-generation-formula",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "FREE",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5450,7 +5514,7 @@
     },
     {
       "id": "live-pentagram-formula-2d-3d",
-      "rank": 156,
+      "rank": 158,
       "name": "Live Pentagram Formula 2D-2.5D",
       "url": "https://garebearproductionz.itch.io/live-pentagram-formula-2d-3d",
       "category": "game_tools",
@@ -5477,11 +5541,11 @@
         "type": "gif",
         "alt": "Live Pentagram Formula 2D-2.5D",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:39Z"
+        "updatedAt": "2026-12-11T02:38:42Z"
       },
       "itch": {
         "slug": "live-pentagram-formula-2d-3d",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$4.46 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5490,7 +5554,7 @@
     },
     {
       "id": "npc-theme-of-sacrifice",
-      "rank": 157,
+      "rank": 159,
       "name": "NPC Theme of Sacrifice",
       "url": "https://garebearproductionz.itch.io/npc-theme-of-sacrifice",
       "category": "audio_music",
@@ -5518,11 +5582,11 @@
         "type": "gif",
         "alt": "NPC Theme of Sacrifice",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:40Z"
+        "updatedAt": "2026-12-11T02:38:42Z"
       },
       "itch": {
         "slug": "npc-theme-of-sacrifice",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$1.67 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5531,7 +5595,7 @@
     },
     {
       "id": "summoners-delights",
-      "rank": 158,
+      "rank": 160,
       "name": "Summoner's Delight",
       "url": "https://garebearproductionz.itch.io/summoners-delights",
       "category": "sprite_characters",
@@ -5558,11 +5622,11 @@
         "type": "gif",
         "alt": "Summoner's Delight",
         "source": "itch-detail",
-        "updatedAt": "2026-12-10T00:08:41Z"
+        "updatedAt": "2026-12-11T02:38:43Z"
       },
       "itch": {
         "slug": "summoners-delights",
-        "lastSeenOnProfile": "2026-12-10T00:03:49Z",
+        "lastSeenOnProfile": "2026-12-11T02:35:14Z",
         "priceLabel": "$0.67 -33%",
         "creator": "GareBearProductionz",
         "published": "29 days ago",
@@ -5578,10 +5642,10 @@
       "notes": "GitHub Pages cannot reliably fetch/scrape itch.io pages client-side because of CORS, so live account refresh happens at build time and writes all_items.json/docs/data/all_items.json. The browser then no-cache fetches the JSON like the rest of the HUB manifests.",
       "mediaPolicy": "Prefer animated GIF/media when itch exposes it; otherwise use cover image; otherwise render a deterministic SVG fallback."
     },
-    "generatedAt": "2026-12-10T00:08:42Z",
-    "autopullLastRun": "2026-12-10T00:08:42Z",
+    "generatedAt": "2026-12-11T02:38:44Z",
+    "autopullLastRun": "2026-12-11T02:38:44Z",
     "autopullSource": "https://garebearproductionz.itch.io/",
-    "autopullItemCount": 158,
+    "autopullItemCount": 160,
     "autopullDetailEnriched": true,
     "manualAdditions": {
       "addedAt": "2026-11-05T16:33:48Z",

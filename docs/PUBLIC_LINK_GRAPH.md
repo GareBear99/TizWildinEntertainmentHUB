@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-10
+Generated: 2026-12-11
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **267**
+- Total indexed records: **269**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -156,9 +156,9 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Devil Marker Pack (FREE)](pages/itch-distant-lands-devil-marker-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/distant-lands-devil-marker-pack | itch, game-assets, garebearproductionz |
 | [Distant Lands Marker 4-Pack](pages/itch-distant-lands-marker-pack-4.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/distant-lands-marker-pack-4 | itch, game-assets, garebearproductionz |
 | [DIVINITY — the Imperilator arms and the seven sins (FREE)](pages/itch-divinity-the-imperilator-arms-and-the-seven-sins.html) | Itch Asset Pack | https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins | itch, game-assets, garebearproductionz |
+| [Doge Shiba Marker 4-Pack](pages/itch-doge-shiba-marker-4-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/doge-shiba-marker-4-pack | itch, game-assets, garebearproductionz |
 | [Doom Style Ray Cast Engine & Asset Pack](pages/itch-doom-style-ray-trace-engine-asset-pack.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Elemental Wisp Sprite Pack](pages/itch-elemental-wisp-sprite-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elemental-wisp-sprite-pack | itch, game-assets, garebearproductionz |
-| [Ember Forge + Mirewood Swamp + Sunken Library — 3 Animated Pixel Scene Packs](pages/itch-ember-forge-mirewood-swamp-sunken-library.html) | Itch Asset Pack | https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE FX ENGINE](pages/itch-enchanted-sprite-fx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-fx-engine | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE VFX ENGINE](pages/itch-enchanted-sprite-vfx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Eternal Dungeon Card Deck — Volume I & II Part One](pages/itch-eternal-dungeon-core-deck.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/eternal-dungeon-core-deck | itch, game-assets, garebearproductionz |
@@ -177,6 +177,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Frostbound Arena - Winter Pixel Arena Kit (Tileset, Heroes, Enemies, Boss, UI, SFX + Music)](pages/itch-frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music.html) | Itch Asset Pack | https://garebearproductionz.itch.io/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music | itch, game-assets, garebearproductionz |
 | [FrostFall - Christmas Elves](pages/itch-frostfall-christmas-elves.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/frostfall-christmas-elves | itch, game-assets, garebearproductionz |
 | [GENERATOR: RIFT ASCENT — Infinite Heat](pages/itch-generator-rift-ascent-infinite-heat.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat | itch, game-assets, garebearproductionz |
+| [Glasses Marker 12-Pack](pages/itch-glasses-marker-12-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/glasses-marker-12-pack | itch, game-assets, garebearproductionz |
 | [Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays](pages/itch-gossamer-pixel-cobwebs-corner-webs-screen-overlays.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/gossamer-pixel-cobwebs-corner-webs-screen-overlays | itch, game-assets, garebearproductionz |
 | [GW3 Style 2D Projected 3D Grid World Synth Engine (Free)](pages/itch-gw3-style-2d-projected-3d-grid-world-engine.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/gw3-style-2d-projected-3d-grid-world-engine | free, grid, engine, 2d, 3d, itch, game-assets, garebearproductionz |
 | [Halloween Asset & Audio SFX Pack (FREE)](pages/itch-halloween-asset-audio-sfx-pack-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/halloween-asset-audio-sfx-pack-free | itch, game-assets, garebearproductionz |
@@ -184,6 +185,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [HD Pixel Laser Beam Pulse Glow FX Pack & Audio SFX (FREE)](pages/itch-ultimate-free-hd-laser-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/ultimate-free-hd-laser-pack | free, laser, vfx, audio, sprites, itch, game-assets, garebearproductionz |
 | [Hell's Jukebox Demo & NEKRANOMICON - Author: Cthulu](pages/itch-hells-jukebox-nekranomicon-author-cthulu.html) | Itch Asset Pack | https://garebearproductionz.itch.io/hells-jukebox-nekranomicon-author-cthulu | wraith, lore, jukebox, nekranomicon, itch, game-assets, garebearproductionz |
 | [HEMORRHAGE - Chaos Blood FX](pages/itch-hemorrhage-blood-fx.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/hemorrhage-blood-fx | itch, game-assets, garebearproductionz |
+| [HollowRealms Bundle — Ember Forge + Mirewood Swamp + Sunken Library + Sunken Despair — 4 Animated Pixel Scene Packs](pages/itch-ember-forge-mirewood-swamp-sunken-library.html) | Itch Asset Pack | https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library | itch, game-assets, garebearproductionz |
 | [HOLO SPRITE OVERLAY EXPORT ENGINE](pages/itch-holo-sprite-overlay-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/holo-sprite-overlay-engine | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Holy Live FX SVG & PNG Icon 8-Set Pipeline Kit](pages/itch-holy-svg-png-icon-set.html) | Itch Asset Pack | https://garebearproductionz.itch.io/holy-svg-png-icon-set | icons, holy, svg, png, live-fx, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Impact FX - Christmas Edition | Pixel Winter VFX + SFX Pack](pages/itch-impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack | itch, game-assets, garebearproductionz |

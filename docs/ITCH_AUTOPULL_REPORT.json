@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-10T00:08:42Z",
+  "generatedAt": "2026-12-11T02:38:44Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 158,
-  "itemsWritten": 158,
-  "mediaReadyItems": 158,
+  "itemsParsed": 160,
+  "itemsWritten": 160,
+  "mediaReadyItems": 160,
   "detailStatus": [
+    {
+      "slug": "doge-shiba-marker-4-pack",
+      "status": "ok"
+    },
+    {
+      "slug": "glasses-marker-12-pack",
+      "status": "ok"
+    },
     {
       "slug": "anime-uwu-marker-8-pack",
       "status": "ok"
@@ -71,7 +79,7 @@
     },
     {
       "slug": "tidewreck-harbor-blossom-shrine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "dark-city-rainy-industrial-night-city-backdrop",
@@ -347,7 +355,7 @@
     },
     {
       "slug": "ichor-glyph",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/ichor-glyph: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "40-animated-pixel-fx-pack-dash-land-impact",
@@ -459,7 +467,7 @@
     },
     {
       "slug": "evil-eye-four-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/evil-eye-four-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "alien-invasion-live-animated-backdrop-layers",
@@ -535,7 +543,7 @@
     },
     {
       "slug": "any-image-to-pixel-svg-converter",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/any-image-to-pixel-svg-converter: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "infernal-hell-icons-free-basic-fx",
@@ -639,10 +647,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 287,
-    "liveUrls": 287,
+    "checkedUrls": 291,
+    "liveUrls": 291,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 409,
+    "deadCandidatesSkippedDuringEnrich": 404,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

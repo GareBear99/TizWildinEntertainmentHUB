@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10",
-  "items": 267,
+  "generatedAt": "2026-12-11",
+  "items": 269,
   "clusters": {
     "AI and Automation Tools": 1,
     "ARC Source Spine": 17,
@@ -8,14 +8,14 @@
     "Creator and Audio Tools": 6,
     "Credibility and Submission Tracking": 1,
     "Discovery Lists and Public Routes": 16,
-    "Game Asset Store / Itch Inventory": 165,
+    "Game Asset Store / Itch Inventory": 167,
     "Games and Interactive Demos": 6,
     "HUB Site Pages": 6,
     "Promotionals and Community": 7,
     "TizWildin Audio Plugins": 19,
     "TizWildin Sample Packs": 14
   },
-  "sitemapUrls": 510,
-  "routePages": 377,
+  "sitemapUrls": 512,
+  "routePages": 379,
   "socialCards": 175
 }
