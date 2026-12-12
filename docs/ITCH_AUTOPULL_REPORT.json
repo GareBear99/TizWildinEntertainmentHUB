@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:38:44Z",
+  "generatedAt": "2026-12-12T02:30:18Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
   "itemsParsed": 160,
   "itemsWritten": 160,
@@ -79,7 +79,7 @@
     },
     {
       "slug": "tidewreck-harbor-blossom-shrine",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "dark-city-rainy-industrial-night-city-backdrop",
@@ -467,7 +467,7 @@
     },
     {
       "slug": "evil-eye-four-pack",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/evil-eye-four-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "alien-invasion-live-animated-backdrop-layers",
@@ -543,7 +543,7 @@
     },
     {
       "slug": "any-image-to-pixel-svg-converter",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/any-image-to-pixel-svg-converter: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "infernal-hell-icons-free-basic-fx",
@@ -650,7 +650,7 @@
     "checkedUrls": 291,
     "liveUrls": 291,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 404,
+    "deadCandidatesSkippedDuringEnrich": 410,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
