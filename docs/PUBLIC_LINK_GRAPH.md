@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-12
+Generated: 2026-12-13
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **269**
+- Total indexed records: **273**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -163,6 +163,8 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [ENCHANTED SPRITE VFX ENGINE](pages/itch-enchanted-sprite-vfx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Eternal Dungeon Card Deck — Volume I & II Part One](pages/itch-eternal-dungeon-core-deck.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/eternal-dungeon-core-deck | itch, game-assets, garebearproductionz |
 | [Eternal Dungeon Card Matrix: P97 Runes, Tree of Life, 291 Doors](pages/itch-eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors | itch, game-assets, garebearproductionz |
+| [Eternal Dungeon — Vol. III: The Eighth Element + Holy Imperilators](pages/itch-eternal-dungeon-vol-iii-the-eighth-element-holy-imperilators.html) | Itch Asset Pack | https://garebearproductionz.itch.io/eternal-dungeon-vol-iii-the-eighth-element-holy-imperilators | itch, game-assets, garebearproductionz |
+| [Eternal Dungeon — Vol. IV: Seven Sins](pages/itch-eternal-dungeon-vol-iv-seven-sins.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/eternal-dungeon-vol-iv-seven-sins | itch, game-assets, garebearproductionz |
 | [Eternal Dungeon — Volume II Part Two: System Cards (FREE)](pages/itch-eternal-dungeon-volume-ii-part-two-system-cards.html) | Itch Asset Pack | https://garebearproductionz.itch.io/eternal-dungeon-volume-ii-part-two-system-cards | itch, game-assets, garebearproductionz |
 | [Evil Eye Four Pack & Live SVG Animations](pages/itch-evil-eye-four-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/evil-eye-four-pack | evil-eye, svg, animation, icons, pixel-art, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [EZ GUI Menu Panels](pages/itch-menu-panels.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/menu-panels | itch, game-assets, garebearproductionz |
@@ -188,6 +190,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [HollowRealms Bundle — Ember Forge + Mirewood Swamp + Sunken Library + Sunken Despair — 4 Animated Pixel Scene Packs](pages/itch-ember-forge-mirewood-swamp-sunken-library.html) | Itch Asset Pack | https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library | itch, game-assets, garebearproductionz |
 | [HOLO SPRITE OVERLAY EXPORT ENGINE](pages/itch-holo-sprite-overlay-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/holo-sprite-overlay-engine | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Holy Live FX SVG & PNG Icon 8-Set Pipeline Kit](pages/itch-holy-svg-png-icon-set.html) | Itch Asset Pack | https://garebearproductionz.itch.io/holy-svg-png-icon-set | icons, holy, svg, png, live-fx, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
+| [Icon Markers 120-Pack](pages/itch-icon-markers-120-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/icon-markers-120-pack | itch, game-assets, garebearproductionz |
 | [Impact FX - Christmas Edition | Pixel Winter VFX + SFX Pack](pages/itch-impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack | itch, game-assets, garebearproductionz |
 | [Impact FX - Halloween Edition | Pixel Spooky VFX + SFX Pack](pages/itch-impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack | itch, game-assets, garebearproductionz |
 | [IMPACT FX - Pixel Combat VFX + SFX Pack](pages/itch-impact-fx-pixel-combat-vfx-sfx-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/impact-fx-pixel-combat-vfx-sfx-pack | itch, game-assets, garebearproductionz |
@@ -253,6 +256,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [The Infina Dix Engine (Ultimate Free Dice Pack)](pages/itch-infina-dix-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/infina-dix-engine | itch, game-assets, garebearproductionz |
 | [THE KING'S GAMBIT - GOTHIC ARENA KIT v1.0.0](pages/itch-the-kings-gambit-gothic-arena-kit-v100.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100 | itch, game-assets, garebearproductionz |
 | [The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle)](pages/itch-the-machine-steampunk-boss-clockwork-minions.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions | itch, game-assets, garebearproductionz |
+| [The Reef Code](pages/itch-the-reef-code.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/the-reef-code | itch, game-assets, garebearproductionz |
 | [The WidowMaker: Live HD Vanta Black SVG 3 Phase Boss + GIF Exporter (Free)](pages/itch-the-widowmaker-live-vanta-black-svg-3-phase-boss.html) | Itch Asset Pack | https://garebearproductionz.itch.io/the-widowmaker-live-vanta-black-svg-3-phase-boss | free, boss, svg, gif, vanta-black, itch, game-assets, garebearproductionz |
 | [Thor Mjölnir 4 Set + SVG Physics Velocity Engine + Bonus Quake Hammer Set](pages/itch-thor-mjolnir-svg-physics-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine | mjolnir, hammer, physics, svg, weapon, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [TideWreck Harbor + Blossom Shrine](pages/itch-tidewreck-harbor-blossom-shrine.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine | itch, game-assets, garebearproductionz |

@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-12T02:30:18Z",
+  "generatedAt": "2026-12-13T01:11:51Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 160,
-  "itemsWritten": 160,
-  "mediaReadyItems": 160,
+  "itemsParsed": 164,
+  "itemsWritten": 164,
+  "mediaReadyItems": 164,
   "detailStatus": [
+    {
+      "slug": "eternal-dungeon-vol-iii-the-eighth-element-holy-imperilators",
+      "status": "ok"
+    },
+    {
+      "slug": "the-reef-code",
+      "status": "ok"
+    },
     {
       "slug": "doge-shiba-marker-4-pack",
       "status": "ok"
@@ -14,19 +22,11 @@
       "status": "ok"
     },
     {
-      "slug": "anime-uwu-marker-8-pack",
-      "status": "ok"
-    },
-    {
       "slug": "colon3-marker-6-pack",
       "status": "ok"
     },
     {
       "slug": "crypto-coins",
-      "status": "ok"
-    },
-    {
-      "slug": "distant-lands-devil-marker-pack",
       "status": "ok"
     },
     {
@@ -135,6 +135,10 @@
     },
     {
       "slug": "eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors",
+      "status": "ok"
+    },
+    {
+      "slug": "eternal-dungeon-vol-iv-seven-sins",
       "status": "ok"
     },
     {
@@ -315,6 +319,18 @@
     },
     {
       "slug": "avatar-generator",
+      "status": "ok"
+    },
+    {
+      "slug": "anime-uwu-marker-8-pack",
+      "status": "ok"
+    },
+    {
+      "slug": "distant-lands-devil-marker-pack",
+      "status": "ok"
+    },
+    {
+      "slug": "icon-markers-120-pack",
       "status": "ok"
     },
     {
@@ -647,10 +663,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 291,
-    "liveUrls": 291,
+    "checkedUrls": 300,
+    "liveUrls": 300,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 410,
+    "deadCandidatesSkippedDuringEnrich": 409,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

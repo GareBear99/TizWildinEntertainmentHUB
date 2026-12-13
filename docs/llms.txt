@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-12
+Generated: 2026-12-13
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -703,15 +703,27 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz, formula-a1-bundle
 
-- Eternal Dungeon Card Deck — Volume I & II Part One: 12 animated occult cards: 9 Volume I + 3 Cardinals, dual V1/V2 backs, 112 animations, viewer included. Official GareBearProductionz itch product ($5.02 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Eternal Dungeon Card Deck — Volume I & II Part One: 12 animated occult cards: 9 Volume I + 3 Cardinals, dual V1/V2 backs, 112 animations, viewer included. Official GareBearProductionz itch product ($4.12 -45%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-eternal-dungeon-core-deck.html
   Public URL: https://garebearproductionz.itch.io/eternal-dungeon-core-deck
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Eternal Dungeon Card Matrix: P97 Runes, Tree of Life, 291 Doors: 420 cards: 97 P97 runes, 32 Tree of Life routes, 291 closed doors. The full Eternal Dungeon matrix. Official GareBearProductionz itch product ($6.69 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Eternal Dungeon Card Matrix: P97 Runes, Tree of Life, 291 Doors: 420 cards: 97 P97 runes, 32 Tree of Life routes, 291 closed doors. The full Eternal Dungeon matrix. Official GareBearProductionz itch product ($5.49 -45%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors.html
   Public URL: https://garebearproductionz.itch.io/eternal-dungeon-matrix-p97-runes-tree-of-life-291-doors
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Eternal Dungeon — Vol. III: The Eighth Element + Holy Imperilators: 6 cards: the Eighth Element in 3 phases + 5 Holy Imperilators with weapon draw, glitch and V1/V2 backs. Official GareBearProductionz itch product ($2.06 -45%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-eternal-dungeon-vol-iii-the-eighth-element-holy-imperilators.html
+  Public URL: https://garebearproductionz.itch.io/eternal-dungeon-vol-iii-the-eighth-element-holy-imperilators
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Eternal Dungeon — Vol. IV: Seven Sins: 7 sin cards — Pride, Greed, Lust, Envy, Gluttony, Wrath, Sloth — plus the Element Conversion system. Official GareBearProductionz itch product ($0.96 -45%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-eternal-dungeon-vol-iv-seven-sins.html
+  Public URL: https://garebearproductionz.itch.io/eternal-dungeon-vol-iv-seven-sins
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -864,6 +876,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://garebearproductionz.itch.io/holy-svg-png-icon-set
   GitHub: N/A
   Tags: icons, holy, svg, png, live-fx, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle
+
+- Icon Markers 120-Pack: 120 icon markers — caution, dungeon, status and banners in static, glow, backlight and animated VFX versions. Official GareBearProductionz itch product ($0.80 -33%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-icon-markers-120-pack.html
+  Public URL: https://garebearproductionz.itch.io/icon-markers-120-pack
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
 
 - Impact FX - Christmas Edition | Pixel Winter VFX + SFX Pack: 10 animated winter VFX in 4 colourways, shattering ornaments, blooming snowflakes, crashing icicles, 36 SFX, 336 frames Official GareBearProductionz itch product ($0.54 -55%) in the Audio, Music & DSP line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack.html
@@ -1249,9 +1267,15 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle): An animated brass boss machine-face with a full fight kit, plus 24 clockwork minions. One palette. Official GareBearProductionz itch product ($3.99 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle): An animated brass boss machine-face with a full fight kit, plus 24 clockwork minions. One palette. Official GareBearProductionz itch product ($3.59 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-the-machine-steampunk-boss-clockwork-minions.html
   Public URL: https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- The Reef Code: ASCII reef aquarium with a clownfish, sentinel minnows, Carlos the crab, the starfish, and a sea serpent ritual clock. Play in browser Official GareBearProductionz itch product (paid) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-the-reef-code.html
+  Public URL: https://garebearproductionz.itch.io/the-reef-code
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
