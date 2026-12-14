@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-13T01:11:52Z",
+  "generatedAt": "2026-12-14T00:56:16Z",
   "qualityGrade": "B+",
   "qualityScore": 80,
   "metrics": {
@@ -8,9 +8,9 @@
     "sitemapUrls": 516,
     "sourceRepos": 56,
     "indexedFiles": 1153,
-    "extractedLinks": 6367,
-    "searchRecords": 7849,
-    "searchTokens": 9923,
+    "extractedLinks": 6435,
+    "searchRecords": 7917,
+    "searchTokens": 9921,
     "readinessAverage": 74.4,
     "pendingHydration": 40,
     "linkIssues": 19,
