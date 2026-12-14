@@ -544,3 +544,16 @@ at `docs/api-routes-daily.md` for promotional continuity (same content, no secre
 - **New routes used/found:** none today.
 - **Revenue:** $0 new verified today.
 - **Could not verify:** any sales or revenue today (no source shows any). When Hive RC mana recovers enough for the FrostFall draft. Whether the Mac screen lock recurs and blocks future Bluesky morning slots.
+
+## 2026-12-13 (Sun)
+
+- **API routes work:** none today — no new routes researched or used, no poster changes. Operational notes: Bluesky posted 1 (AM blocked by Mac screen lock; the same draft posted early afternoon once unlocked; PM held on the 6h interval). Threads posted 1/3 (morning publish timed out and nothing posted; midday posted after reconciliation; evening held on the 6h interval). Hive posted 0/2 (both slots failed RC mana). No Nostr post verified from run history today.
+- **Bluesky posts:** AM 07:42 slot: FAILED — Mac mini screen-locked, poster could not run; due draft `234-cash-cloud.json` (Cash Cloud Sprite Pack, FREE) did not post in this slot, no caps consumed. `234-cash-cloud.json` — Cash Cloud Sprite Pack (FREE) — POSTED 13:14 MST once the Mac was unlocked, verified live/public with exact text and correct link target. PM 13:42 slot: held correctly by the 6-hour interval cap, nothing further posted. 1 post today.
+- **Threads posts:** Morning 06:42 run: FAILED — `234-cash-cloud.json` (Cash Cloud Sprite Pack, FREE) publish timed out after 300s; read-back confirms nothing posted, draft remained queued, no retry. Midday 12:42 run: `234-cash-cloud.json` — Cash Cloud Sprite Pack (FREE) — POSTED 13:11 MST, verified live (text, image, and itch link match draft; publish timed out awaiting approval, then reconciled as live — no duplicate retry). Evening 18:42 run: no post — global 6-hour interval not yet met (5.5h since last post), all approved drafts held. 1 post today.
+- **Hive posts:** AM 10:42 run: FAILED — `15g-frostfall-christmas-elves-round2.json` (FrostFall - Christmas Elves, $4.50) failed RC mana (1,018,075,308 RC available, 1,301,771,315 needed); nothing posted, draft remains queued, no retry. PM 16:42 run: FAILED — same draft failed RC mana (1,258,743,321 RC available, 1,319,062,948 needed); nothing posted, draft remains queued, no retry. 0/2 posts today.
+- **Nostr posts:** no post verified from run history today.
+- **Paying assets promoted:** none posted today — the only post that went out was Cash Cloud Sprite Pack (FREE, Bluesky + Threads). FrostFall - Christmas Elves ($4.50) was attempted on Hive AM and PM and did not post.
+- **Acquired today:** nothing verified today. HUB autopull (17:56 MST): inventory unchanged at 164 — no listings added or removed, no price-label changes. No itch-seo autopull commit today (last on origin Dec 8). No sales verified today; no sales-audit work today (last files Nov 7).
+- **New routes used/found:** none today.
+- **Revenue:** $0 new verified today.
+- **Could not verify:** any sales or revenue today (no source shows any). When Hive RC mana recovers enough for the FrostFall draft. Whether the Mac screen lock recurs and blocks future Bluesky morning slots.
