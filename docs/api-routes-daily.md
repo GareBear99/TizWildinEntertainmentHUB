@@ -557,3 +557,16 @@ at `docs/api-routes-daily.md` for promotional continuity (same content, no secre
 - **New routes used/found:** none today.
 - **Revenue:** $0 new verified today.
 - **Could not verify:** any sales or revenue today (no source shows any). When Hive RC mana recovers enough for the FrostFall draft. Whether the Mac screen lock recurs and blocks future Bluesky morning slots.
+
+## 2026-12-14 (Mon)
+
+- **API routes work:** none today — no new routes researched or used, no poster changes. Operational notes: Bluesky posted 0/2 (both slots blocked by Mac screen lock). Threads posted 2/3 (morning and evening posted; midday publish timed out and nothing posted in that slot). Hive posted 1/2 (PM failed RC mana). No Nostr post verified from run history today.
+- **Bluesky posts:** AM 07:42 slot: FAILED — Mac mini screen-locked, poster could not run; due draft `235-mode-7.json` (MODE-7 FLOORCAST ENGINE, $5.50 CAD) did not post, no caps consumed. PM 13:42 slot: FAILED — Mac still screen-locked, same draft `235-mode-7.json` did not post. 0/2 posts today.
+- **Threads posts:** Morning 06:42 run: `235-mode-7.json` — MODE-7 FLOORCAST ENGINE ($5.50 CAD) — POSTED 06:44 MST, verified live (text, cover image, and itch link match draft). Midday 12:42 run: FAILED — `236-enchanted-sprite-vfx-engine.json` (ENCHANTED SPRITE VFX ENGINE, $8.45 CAD) publish timed out after 300s awaiting approval; read-back confirms nothing posted in that slot, draft remained queued, no retry. Evening 18:42 run: `236-enchanted-sprite-vfx-engine.json` — ENCHANTED SPRITE VFX ENGINE ($8.45 CAD) — POSTED 18:45 MST, verified live (text, image, and itch link match draft). 2 posts today.
+- **Hive posts:** AM 10:42 run: `15g-frostfall-christmas-elves-round2.json` — FrostFall - Christmas Elves ($4.50, Christmas Sale ends Dec 30) — POSTED live, verified. PM 16:42 run: FAILED — `15h-impact-fx-christmas-edition-round2.json` (Impact FX - Christmas Edition, $0.54) failed RC mana (867,748,198 RC available, 1,325,579,343 needed); nothing posted, draft remains queued, no retry. 1/2 posts today.
+- **Nostr posts:** no post verified from run history today.
+- **Paying assets promoted:** MODE-7 FLOORCAST ENGINE ($5.50 CAD — Threads morning; Bluesky AM and PM attempted, did not post); ENCHANTED SPRITE VFX ENGINE ($8.45 CAD — Threads evening; Threads midday attempted, did not post); FrostFall - Christmas Elves ($4.50 — Hive AM). Impact FX - Christmas Edition ($0.54) was attempted on Hive PM and did not post.
+- **Acquired today:** nothing verified today. No HUB autopull dated today (latest Dec 13 17:56 MST, inventory unchanged at 164 — no listings added or removed, no price-label changes). No itch-seo autopull commit today (last on origin Dec 8). No sales verified today; no sales-audit work today (last files Nov 7).
+- **New routes used/found:** none today.
+- **Revenue:** $0 new verified today.
+- **Could not verify:** any sales or revenue today (no source shows any). When Hive RC mana recovers enough for the Impact FX draft. Whether the Mac screen lock recurs and blocks future Bluesky slots — it blocked both slots today, and draft `235-mode-7.json` remains queued for Bluesky.
