@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:56:14Z",
+  "generatedAt": "2026-12-15T06:38:55Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
   "itemsParsed": 164,
   "itemsWritten": 164,
@@ -15,27 +15,27 @@
     },
     {
       "slug": "doge-shiba-marker-4-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/doge-shiba-marker-4-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "glasses-marker-12-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/glasses-marker-12-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "colon3-marker-6-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/colon3-marker-6-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "crypto-coins",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/crypto-coins: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "distant-lands-face-marker-pack-6",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "distant-lands-marker-emotes-6",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/distant-lands-marker-emotes-6: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "distant-lands-marker-pack-4",
@@ -43,43 +43,43 @@
     },
     {
       "slug": "distant-lands-portal-gate-assets",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/distant-lands-portal-gate-assets: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "infinity-snipe",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/infinity-snipe: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "generator-rift-ascent-infinite-heat",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "rift-forever",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/rift-forever: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "text-typing-sfx-pack-free",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/text-typing-sfx-pack-free: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "flags-and-banners-collection-vol-3-country-flags",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/flags-and-banners-collection-vol-3-country-flags: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "flags-and-banners-collection-vol-2-banner-themes",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/flags-and-banners-collection-vol-2-banner-themes: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "floating-platform-cyberpunk-hover-deck",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/floating-platform-cyberpunk-hover-deck: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "ember-forge-mirewood-swamp-sunken-library",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "tidewreck-harbor-blossom-shrine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "dark-city-rainy-industrial-night-city-backdrop",
@@ -91,11 +91,11 @@
     },
     {
       "slug": "santas-steampunk-workshop-cursed-toys-bundle",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/santas-steampunk-workshop-cursed-toys-bundle: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "the-machine-steampunk-boss-clockwork-minions",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "brick-room-vol-5",
@@ -103,11 +103,11 @@
     },
     {
       "slug": "brick-floors-vol-4",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/brick-floors-vol-4: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "brick-wall-pack-vol-3",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/brick-wall-pack-vol-3: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "brick-wall-pack-vol-2",
@@ -127,7 +127,7 @@
     },
     {
       "slug": "dark-fantasy-borders-backgrounds",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/dark-fantasy-borders-backgrounds: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "jungle-eye-temple-aurora-fire-synth-engine",
@@ -143,23 +143,23 @@
     },
     {
       "slug": "eternal-dungeon-volume-ii-part-two-system-cards",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/eternal-dungeon-volume-ii-part-two-system-cards: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "eternal-dungeon-core-deck",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/eternal-dungeon-core-deck: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "dark-fantasy-dungeon-builder-free-four-realm-tileset",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/dark-fantasy-dungeon-builder-free-four-realm-tileset: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "spectral-carnage-sewers-free-tileset-map",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/spectral-carnage-sewers-free-tileset-map: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "slagworks-cinderhaul-6-map-animated-tileset",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/slagworks-cinderhaul-6-map-animated-tileset: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art",
@@ -167,19 +167,19 @@
     },
     {
       "slug": "static-sprawl",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/static-sprawl: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "cinder-wastes",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/cinder-wastes: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "palm-primal-pygmy-tribes-arena-kit",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/palm-primal-pygmy-tribes-arena-kit: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "flags-banners-collection-vol-1",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/flags-banners-collection-vol-1: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "pharaohs-sands-desert-sun-court-arena-kit",
@@ -187,7 +187,7 @@
     },
     {
       "slug": "pharaohs-sands-warriors",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pharaohs-sands-warriors: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on",
@@ -207,7 +207,7 @@
     },
     {
       "slug": "frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "the-ultimate-everything-laser-pack",
@@ -215,7 +215,7 @@
     },
     {
       "slug": "animated-vfx-ui-pack-80-assets",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/animated-vfx-ui-pack-80-assets: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "dark-fantasy-modular-gui-pack-704-ui-assets-160-icons",
@@ -223,7 +223,7 @@
     },
     {
       "slug": "elemental-wisp-sprite-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/elemental-wisp-sprite-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames",
@@ -231,7 +231,7 @@
     },
     {
       "slug": "arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "1200-animated-pixel-sigils-magic-circles-runes-loading-spinners",
@@ -239,7 +239,7 @@
     },
     {
       "slug": "256-pixel-runes-glyphs-symbols-that-write-themselves",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/256-pixel-runes-glyphs-symbols-that-write-themselves: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "120-elemental-vfx-pixel-abilities-icons",
@@ -267,15 +267,15 @@
     },
     {
       "slug": "pharaohs-sands-crowds",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pharaohs-sands-crowds: curl failed (22): curl: (22) The requested URL returned error: 429"
-    },
-    {
-      "slug": "arena-crowds-collection",
       "status": "ok"
     },
     {
+      "slug": "arena-crowds-collection",
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/arena-crowds-collection: curl failed (22): curl: (22) The requested URL returned error: 429"
+    },
+    {
       "slug": "impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "impact-fx-christmas-edition-pixel-winter-vfx-sfx-pack",
@@ -283,11 +283,11 @@
     },
     {
       "slug": "impact-fx-lite-free-pixel-vfx-sfx-sampler",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/impact-fx-lite-free-pixel-vfx-sfx-sampler: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "impact-fx-pixel-combat-vfx-sfx-pack",
@@ -299,11 +299,11 @@
     },
     {
       "slug": "boss-backgrounds-free-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/boss-backgrounds-free-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "subwoofer-crown-bass-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/subwoofer-crown-bass-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "808-producer-kit",
@@ -311,11 +311,11 @@
     },
     {
       "slug": "violin-synth-sample-kit",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/violin-synth-sample-kit: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "pixel-hunnies",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pixel-hunnies: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "avatar-generator",
@@ -323,11 +323,11 @@
     },
     {
       "slug": "anime-uwu-marker-8-pack",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/anime-uwu-marker-8-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "distant-lands-devil-marker-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/distant-lands-devil-marker-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "icon-markers-120-pack",
@@ -347,7 +347,7 @@
     },
     {
       "slug": "japanese-dojo-tileset-free",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/japanese-dojo-tileset-free: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "riftedge-1001-slash-fx",
@@ -355,11 +355,11 @@
     },
     {
       "slug": "slash-fx-101",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/slash-fx-101: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "rift-edge-laser-sword-glow-slash-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "shoji-dojo",
@@ -371,11 +371,11 @@
     },
     {
       "slug": "ichor-glyph",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/ichor-glyph: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "40-animated-pixel-fx-pack-dash-land-impact",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/40-animated-pixel-fx-pack-dash-land-impact: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "shadow-pixel-character-pack-copies-any-sprite",
@@ -395,11 +395,11 @@
     },
     {
       "slug": "shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "shadow-trooper-silhouette-free",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/shadow-trooper-silhouette-free: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "victory-wraith-free",
@@ -407,7 +407,7 @@
     },
     {
       "slug": "divinity-the-imperilator-arms-and-the-seven-sins",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "sugarfall-the-pink-party-pack-free",
@@ -423,7 +423,7 @@
     },
     {
       "slug": "enchanted-sprite-vfx-engine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "holo-sprite-overlay-engine",
@@ -431,7 +431,7 @@
     },
     {
       "slug": "necrommancers-audio-toolkit",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/necrommancers-audio-toolkit: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "doom-style-ray-trace-engine-asset-pack",
@@ -443,7 +443,7 @@
     },
     {
       "slug": "black-red-dice-svg-png-export-engine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/black-red-dice-svg-png-export-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "infina-dix-engine",
@@ -455,7 +455,7 @@
     },
     {
       "slug": "sphinx-activation-layered-live-map",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/sphinx-activation-layered-live-map: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "10-svg-programmable-live-backdrop-pipelines",
@@ -467,11 +467,11 @@
     },
     {
       "slug": "aaaa-pixel-combat-timeline-engine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/aaaa-pixel-combat-timeline-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "aaaa-sprite-fusion-metamorphosis-equation-spine-engine",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/aaaa-sprite-fusion-metamorphosis-equation-spine-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "sprite-color-effect-mutator-engine",
@@ -479,15 +479,15 @@
     },
     {
       "slug": "celestial-event-moons",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/celestial-event-moons: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "evil-eye-four-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/evil-eye-four-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "alien-invasion-live-animated-backdrop-layers",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/alien-invasion-live-animated-backdrop-layers: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "wraith-necropolis-gate-backdrop",
@@ -499,7 +499,7 @@
     },
     {
       "slug": "the-cathedral-of-madness-concept-pixel-art",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/the-cathedral-of-madness-concept-pixel-art: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "pride-crown-concept-art",
@@ -507,15 +507,15 @@
     },
     {
       "slug": "scarlette-witchs-darkhold-sprite-free",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "hells-jukebox-nekranomicon-author-cthulu",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/hells-jukebox-nekranomicon-author-cthulu: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "the-widowmaker-live-vanta-black-svg-3-phase-boss",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/the-widowmaker-live-vanta-black-svg-3-phase-boss: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "cool-pixel-portraits",
@@ -527,7 +527,7 @@
     },
     {
       "slug": "2d-chibi-pixel-elemental-rigging-concept",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/2d-chibi-pixel-elemental-rigging-concept: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "hd-cinematic-audio-sfx-pack-free",
@@ -543,11 +543,11 @@
     },
     {
       "slug": "pixel-velocity-weight-physics-quake-hammer",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pixel-velocity-weight-physics-quake-hammer: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "blood-bound-scythe-svg-free",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/blood-bound-scythe-svg-free: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "gw3-style-2d-projected-3d-grid-world-engine",
@@ -563,7 +563,7 @@
     },
     {
       "slug": "infernal-hell-icons-free-basic-fx",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/infernal-hell-icons-free-basic-fx: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "svg-icon-starter-kit-pipeline",
@@ -575,7 +575,7 @@
     },
     {
       "slug": "spectral-icon-svg-pipeline-kit",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "thor-mjolnir-svg-physics-engine",
@@ -595,19 +595,19 @@
     },
     {
       "slug": "indie-dynamic-merchant-cart",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/indie-dynamic-merchant-cart: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "pixel-abyssal-teleporter",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pixel-abyssal-teleporter: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "static-atmos",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/static-atmos: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "demon-sprite-sheet-generator",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/demon-sprite-sheet-generator: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "fireball-generator-formula",
@@ -615,35 +615,35 @@
     },
     {
       "slug": "pyromancy-chibi-pack",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/pyromancy-chibi-pack: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "infernal-archetypes",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/infernal-archetypes: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "free-haunter-sprites",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/free-haunter-sprites: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "action-command-charge-formula",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/action-command-charge-formula: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "reward-pocket-generator-formula",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/reward-pocket-generator-formula: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "neolution-grid-engine",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/neolution-grid-engine: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "skully-asset-pack-lightweight-canvas-engine-demo",
-      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/skully-asset-pack-lightweight-canvas-engine-demo: curl failed (22): curl: (22) The requested URL returned error: 429"
+      "status": "ok"
     },
     {
       "slug": "gravity-projectile-generator-formula",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/gravity-projectile-generator-formula: curl failed (22): curl: (22) The requested URL returned error: 429"
     },
     {
       "slug": "2d-sunset-generation-formula",
@@ -659,14 +659,14 @@
     },
     {
       "slug": "summoners-delights",
-      "status": "ok"
+      "status": "detail-fetch-failed:failed to fetch https://garebearproductionz.itch.io/summoners-delights: curl failed (22): curl: (22) The requested URL returned error: 429"
     }
   ],
   "mediaVerification": {
     "checkedUrls": 300,
     "liveUrls": 300,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 244,
+    "deadCandidatesSkippedDuringEnrich": 210,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
