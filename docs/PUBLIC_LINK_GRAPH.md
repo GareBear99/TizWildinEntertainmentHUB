@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-16
+Generated: 2026-12-17
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **273**
+- Total indexed records: **274**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -159,6 +159,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Doge Shiba Marker 4-Pack](pages/itch-doge-shiba-marker-4-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/doge-shiba-marker-4-pack | itch, game-assets, garebearproductionz |
 | [Doom Style Ray Cast Engine & Asset Pack](pages/itch-doom-style-ray-trace-engine-asset-pack.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Elemental Wisp Sprite Pack](pages/itch-elemental-wisp-sprite-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elemental-wisp-sprite-pack | itch, game-assets, garebearproductionz |
+| [Elven Fantasy Gate + Two Doors — 3-Pack — Animated Flush-Frame Fantasy Doors](pages/itch-elven-fantasy-gate-two-doors-3-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE FX ENGINE](pages/itch-enchanted-sprite-fx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-fx-engine | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE VFX ENGINE](pages/itch-enchanted-sprite-vfx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Eternal Dungeon Card Deck — Volume I & II Part One](pages/itch-eternal-dungeon-core-deck.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/eternal-dungeon-core-deck | itch, game-assets, garebearproductionz |

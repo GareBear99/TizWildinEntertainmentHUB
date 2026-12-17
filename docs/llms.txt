@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-16
+Generated: 2026-12-17
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -688,6 +688,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Elemental Wisp Sprite Pack: 8 elemental wisps, Graveglow, Nightveil, Bloodwick and more - 96 animation sets, 832 frames, 48 abilities, Wisp Studio. Official GareBearProductionz itch product ($2.16 -35%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elemental-wisp-sprite-pack.html
   Public URL: https://garebearproductionz.itch.io/elemental-wisp-sprite-pack
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Elven Fantasy Gate + Two Doors — 3-Pack — Animated Flush-Frame Fantasy Doors: Three animated flush-frame fantasy double doors for dungeons and temples — .blend, .fbx, .glb, .obj Official GareBearProductionz itch product ($1.50) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elven-fantasy-gate-two-doors-3-pack.html
+  Public URL: https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 

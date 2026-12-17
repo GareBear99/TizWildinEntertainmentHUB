@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "name": "TizWildin Entertainment HUB Public Link Index",
   "description": "Static crawler-friendly index of TizWildin audio, producer, public list, credibility, and ARC source-spine routes.",
   "owner": "GareBear99",
   "baseUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB",
-  "itemCount": 273,
+  "itemCount": 274,
   "items": [
     {
       "cluster": "AI and Automation Tools",
@@ -3557,6 +3557,35 @@
       "page": "pages/itch-elemental-wisp-sprite-pack.html",
       "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elemental-wisp-sprite-pack.html",
       "canonicalUrl": "https://garebearproductionz.itch.io/elemental-wisp-sprite-pack",
+      "repoUrl": "",
+      "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
+    },
+    {
+      "cluster": "Game Asset Store / Itch Inventory",
+      "kind": "Itch Asset Pack",
+      "name": "Elven Fantasy Gate + Two Doors — 3-Pack — Animated Flush-Frame Fantasy Doors",
+      "description": "Three animated flush-frame fantasy double doors for dungeons and temples — .blend, .fbx, .glb, .obj Official GareBearProductionz itch product ($1.50) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.",
+      "repo": "",
+      "url": "https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack",
+      "docs": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html",
+      "status": "released",
+      "tags": [
+        "itch",
+        "game-assets",
+        "garebearproductionz"
+      ],
+      "priority": 42,
+      "license": "See individual itch page",
+      "language": "HTML / JavaScript / Assets",
+      "source_manifest": "all_items.json",
+      "page_slug": "itch-elven-fantasy-gate-two-doors-3-pack",
+      "render_page": true,
+      "cover": "",
+      "animated": "",
+      "id": "itch-elven-fantasy-gate-two-doors-3-pack",
+      "page": "pages/itch-elven-fantasy-gate-two-doors-3-pack.html",
+      "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elven-fantasy-gate-two-doors-3-pack.html",
+      "canonicalUrl": "https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack",
       "repoUrl": "",
       "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
     },
