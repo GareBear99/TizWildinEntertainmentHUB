@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-17
+Generated: 2026-12-18
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **274**
+- Total indexed records: **277**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -159,7 +159,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Doge Shiba Marker 4-Pack](pages/itch-doge-shiba-marker-4-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/doge-shiba-marker-4-pack | itch, game-assets, garebearproductionz |
 | [Doom Style Ray Cast Engine & Asset Pack](pages/itch-doom-style-ray-trace-engine-asset-pack.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Elemental Wisp Sprite Pack](pages/itch-elemental-wisp-sprite-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elemental-wisp-sprite-pack | itch, game-assets, garebearproductionz |
-| [Elven Fantasy Gate + Two Doors — 3-Pack — Animated Flush-Frame Fantasy Doors](pages/itch-elven-fantasy-gate-two-doors-3-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack | itch, game-assets, garebearproductionz |
+| [Elven Fantasy Gate 3-Pack](pages/itch-elven-fantasy-gate-3-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elven-fantasy-gate-3-pack | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE FX ENGINE](pages/itch-enchanted-sprite-fx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-fx-engine | itch, game-assets, garebearproductionz |
 | [ENCHANTED SPRITE VFX ENGINE](pages/itch-enchanted-sprite-vfx-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Eternal Dungeon Card Deck — Volume I & II Part One](pages/itch-eternal-dungeon-core-deck.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/eternal-dungeon-core-deck | itch, game-assets, garebearproductionz |
@@ -180,6 +180,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Frostbound Arena - Winter Pixel Arena Kit (Tileset, Heroes, Enemies, Boss, UI, SFX + Music)](pages/itch-frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music.html) | Itch Asset Pack | https://garebearproductionz.itch.io/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music | itch, game-assets, garebearproductionz |
 | [FrostFall - Christmas Elves](pages/itch-frostfall-christmas-elves.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/frostfall-christmas-elves | itch, game-assets, garebearproductionz |
 | [GENERATOR: RIFT ASCENT — Infinite Heat](pages/itch-generator-rift-ascent-infinite-heat.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat | itch, game-assets, garebearproductionz |
+| [Geometric Relic Ciphers](pages/itch-geometric-relic-ciphers.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/geometric-relic-ciphers | itch, game-assets, garebearproductionz |
 | [Glasses Marker 12-Pack](pages/itch-glasses-marker-12-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/glasses-marker-12-pack | itch, game-assets, garebearproductionz |
 | [Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays](pages/itch-gossamer-pixel-cobwebs-corner-webs-screen-overlays.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/gossamer-pixel-cobwebs-corner-webs-screen-overlays | itch, game-assets, garebearproductionz |
 | [GW3 Style 2D Projected 3D Grid World Synth Engine (Free)](pages/itch-gw3-style-2d-projected-3d-grid-world-engine.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/gw3-style-2d-projected-3d-grid-world-engine | free, grid, engine, 2d, 3d, itch, game-assets, garebearproductionz |
@@ -233,6 +234,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Rift Edge - Laser Sword & Glow Slash Pack](pages/itch-rift-edge-laser-sword-glow-slash-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack | itch, game-assets, garebearproductionz |
 | [Rift Forever](pages/itch-rift-forever.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/rift-forever | itch, game-assets, garebearproductionz |
 | [Riftedge - 1001 Slash FX Pack](pages/itch-riftedge-1001-slash-fx.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/riftedge-1001-slash-fx | itch, game-assets, garebearproductionz |
+| [Sandstone Walls - Lite (FREE)](pages/itch-sandstone-walls-lite.html) | Itch Asset Pack | https://garebearproductionz.itch.io/sandstone-walls-lite | itch, game-assets, garebearproductionz |
 | [Santa's Steampunk Workshop & Cursed Toys Bundle](pages/itch-santas-steampunk-workshop-cursed-toys-bundle.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/santas-steampunk-workshop-cursed-toys-bundle | itch, game-assets, garebearproductionz |
 | [Scarlet Witch DarkHold Sprite (FREE)](pages/itch-scarlette-witchs-darkhold-sprite-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free | free, sprite, darkhold, pixel-art, itch, game-assets, garebearproductionz |
 | [Shadow Fighters — Dragon Knight, Iron Sentinel, Xeno Grunt (+ Raptor)](pages/itch-shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor | itch, game-assets, garebearproductionz |
@@ -248,6 +250,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Sphinx Pyramid Activation Layered Live Animated Map Backdrop](pages/itch-sphinx-activation-layered-live-map.html) | Itch Asset Pack | https://garebearproductionz.itch.io/sphinx-activation-layered-live-map | sphinx, pyramid, backdrop, svg, ritual, tilemap, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Static Atmos - PDF Demo 'Wraith Eternal' Comic](pages/itch-static-atmos.html) | Itch Asset Pack | https://garebearproductionz.itch.io/static-atmos | wraith, comic, pdf, atmos, music, itch, game-assets, garebearproductionz |
 | [Static Sprawl - 184 Assets](pages/itch-static-sprawl.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/static-sprawl | itch, game-assets, garebearproductionz |
+| [Stone Throne - (FREE)](pages/itch-stone-throne.html) | Itch Asset Pack | https://garebearproductionz.itch.io/stone-throne | itch, game-assets, garebearproductionz |
 | [Subwoofer Crown Bass Pack](pages/itch-subwoofer-crown-bass-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/subwoofer-crown-bass-pack | itch, game-assets, garebearproductionz |
 | [SUGARFALL — the pink party pack (FREE)](pages/itch-sugarfall-the-pink-party-pack-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/sugarfall-the-pink-party-pack-free | itch, game-assets, garebearproductionz |
 | [Summoner's Delight](pages/itch-summoners-delights.html) | Itch Asset Pack | https://garebearproductionz.itch.io/summoners-delights | summoner, gif, assets, pixel-art, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |

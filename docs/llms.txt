@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-17
+Generated: 2026-12-18
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -379,7 +379,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: free, hammer, paladin, chibi, pixel-art, itch, game-assets, garebearproductionz
 
-- 1,200 Animated Pixel Sigils - Magic Circles, Runes & Loading Spinners: Arcanum II - Part 1: 1200 VFX Sigils Official GareBearProductionz itch product ($2.88 -35%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
+- 1,200 Animated Pixel Sigils - Magic Circles, Runes & Loading Spinners: Arcanum II - Part 1: 1200 VFX Sigils Official GareBearProductionz itch product ($1.99 -55%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-1200-animated-pixel-sigils-magic-circles-runes-loading-spinners.html
   Public URL: https://garebearproductionz.itch.io/1200-animated-pixel-sigils-magic-circles-runes-loading-spinners
   GitHub: N/A
@@ -403,7 +403,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- 256 pixel runes, glyphs & symbols that write themselves: Arcanum II - Part 2: 256 VFX Runes/Symbols Official GareBearProductionz itch product ($2.16 -35%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- 256 pixel runes, glyphs & symbols that write themselves: Arcanum II - Part 2: 256 VFX Runes/Symbols Official GareBearProductionz itch product ($1.49 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-256-pixel-runes-glyphs-symbols-that-write-themselves.html
   Public URL: https://garebearproductionz.itch.io/256-pixel-runes-glyphs-symbols-that-write-themselves
   GitHub: N/A
@@ -475,7 +475,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: action-command, charge, formula, game-dev, itch, game-assets, garebearproductionz, formula-a1-bundle
 
-- Animated VFX UI Pack - 80+ Assets: 80 animated UI effects, 4-theme, Spectral, Blood, Bone, Holy Void, panels, buttons, bars, overlays, offline Asset Studio Official GareBearProductionz itch product ($3.75 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Animated VFX UI Pack - 80+ Assets: 80 animated UI effects, 4-theme, Spectral, Blood, Bone, Holy Void, panels, buttons, bars, overlays, offline Asset Studio Official GareBearProductionz itch product ($3.37 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-animated-vfx-ui-pack-80-assets.html
   Public URL: https://garebearproductionz.itch.io/animated-vfx-ui-pack-80-assets
   GitHub: N/A
@@ -559,19 +559,19 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Brick Wall Pack Vol 1: 12 brick wall variants with 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Brick Wall Pack Vol 1: 12 brick wall variants with 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.34 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-1.html
   Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-1
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Brick Wall Pack Vol 2: Basketweave and Flemish brick walls in 6 colors — 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Brick Wall Pack Vol 2: Basketweave and Flemish brick walls in 6 colors — 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.34 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-2.html
   Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-2
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Brick Wall Pack Vol 3: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery. Official GareBearProductionz itch product ($1.99 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Brick Wall Pack Vol 3: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery. Official GareBearProductionz itch product ($1.79 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-3.html
   Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-3
   GitHub: N/A
@@ -595,13 +595,13 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Cloudworks — Pixel Cloud & Parallax Toolkit + Trains: A procedural pixel-sky engine: seeded clouds, parallax horizons, a train on the trestle — export the whole scene. Official GareBearProductionz itch product ($3.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Cloudworks — Pixel Cloud & Parallax Toolkit + Trains: A procedural pixel-sky engine: seeded clouds, parallax horizons, a train on the trestle — export the whole scene. Official GareBearProductionz itch product ($3.14 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-cloudworks-pixel-cloud-parallax-toolkit-trains.html
   Public URL: https://garebearproductionz.itch.io/cloudworks-pixel-cloud-parallax-toolkit-trains
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Coin Physics & Triple Buffer Atomic Swap Pack & Engine Kit: A pixel coin burst pack and live collectible engine: 5 coin types, burst physics, spin, bounce, sparkle, pickup magnet. Official GareBearProductionz itch product ($7.49 -50%) in the Weapons, Props & Devices line; checkout and downloads happen on the official itch page.
+- Coin Physics & Triple Buffer Atomic Swap Pack & Engine Kit: A pixel coin burst pack and live collectible engine: 5 coin types, burst physics, spin, bounce, sparkle, pickup magnet. Official GareBearProductionz itch product ($6.74 -55%) in the Weapons, Props & Devices line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts.html
   Public URL: https://garebearproductionz.itch.io/coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts
   GitHub: N/A
@@ -625,7 +625,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Crypto Coins 48-Pack + 6 Canadian Bonus Coins: 48 crypto coin icons plus a 6-coin Canadian bonus pack for games and creative projects. Official GareBearProductionz itch product ($3.35 -33%) in the Weapons, Props & Devices line; checkout and downloads happen on the official itch page.
+- Crypto Coins 48-Pack + 6 Canadian Bonus Coins: 48 crypto coin icons plus a 6-coin Canadian bonus pack for games and creative projects. Official GareBearProductionz itch product ($2.25 -55%) in the Weapons, Props & Devices line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-crypto-coins.html
   Public URL: https://garebearproductionz.itch.io/crypto-coins
   GitHub: N/A
@@ -643,7 +643,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Dark Fantasy Modular GUI Pack - 704 UI Assets + 160 Icons: Full Graphical Interface - 704 UI Assets + 160 Icons + 64 Glyphs Official GareBearProductionz itch product ($5.22 -45%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
+- Dark Fantasy Modular GUI Pack - 704 UI Assets + 160 Icons: Full Graphical Interface - 704 UI Assets + 160 Icons + 64 Glyphs Official GareBearProductionz itch product ($4.27 -55%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-dark-fantasy-modular-gui-pack-704-ui-assets-160-icons.html
   Public URL: https://garebearproductionz.itch.io/dark-fantasy-modular-gui-pack-704-ui-assets-160-icons
   GitHub: N/A
@@ -673,7 +673,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Doge Shiba Marker 4-Pack: Animated Doge Shiba markers for your game Official GareBearProductionz itch product ($2.01 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Doge Shiba Marker 4-Pack: Animated Doge Shiba markers for your game Official GareBearProductionz itch product ($1.35 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-doge-shiba-marker-4-pack.html
   Public URL: https://garebearproductionz.itch.io/doge-shiba-marker-4-pack
   GitHub: N/A
@@ -685,15 +685,15 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz, formula-a1-bundle
 
-- Elemental Wisp Sprite Pack: 8 elemental wisps, Graveglow, Nightveil, Bloodwick and more - 96 animation sets, 832 frames, 48 abilities, Wisp Studio. Official GareBearProductionz itch product ($2.16 -35%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
+- Elemental Wisp Sprite Pack: 8 elemental wisps, Graveglow, Nightveil, Bloodwick and more - 96 animation sets, 832 frames, 48 abilities, Wisp Studio. Official GareBearProductionz itch product ($1.49 -55%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elemental-wisp-sprite-pack.html
   Public URL: https://garebearproductionz.itch.io/elemental-wisp-sprite-pack
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Elven Fantasy Gate + Two Doors — 3-Pack — Animated Flush-Frame Fantasy Doors: Three animated flush-frame fantasy double doors for dungeons and temples — .blend, .fbx, .glb, .obj Official GareBearProductionz itch product ($1.50) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elven-fantasy-gate-two-doors-3-pack.html
-  Public URL: https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack
+- Elven Fantasy Gate 3-Pack: Three animated flush-frame fantasy double doors for dungeons and temples — .blend, .fbx, .glb, .obj Official GareBearProductionz itch product ($1.50) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elven-fantasy-gate-3-pack.html
+  Public URL: https://garebearproductionz.itch.io/elven-fantasy-gate-3-pack
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -703,7 +703,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- ENCHANTED SPRITE VFX ENGINE: Drop a sprite in, make it shiny, export it - 12 elements, 10 rarity tiers, PNG, GIF, sprite sheets, ZIPs, no install. Official GareBearProductionz itch product ($8.45 -35%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
+- ENCHANTED SPRITE VFX ENGINE: Drop a sprite in, make it shiny, export it - 12 elements, 10 rarity tiers, PNG, GIF, sprite sheets, ZIPs, no install. Official GareBearProductionz itch product ($5.85 -55%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-enchanted-sprite-vfx-engine.html
   Public URL: https://garebearproductionz.itch.io/enchanted-sprite-vfx-engine
   GitHub: N/A
@@ -817,7 +817,13 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Glasses Marker 12-Pack: Animated glasses markers for your game Official GareBearProductionz itch product ($2.81 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Geometric Relic Ciphers: Four relics + advanced moving cipher. Gold podiums free demo. Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-geometric-relic-ciphers.html
+  Public URL: https://garebearproductionz.itch.io/geometric-relic-ciphers
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Glasses Marker 12-Pack: Animated glasses markers for your game Official GareBearProductionz itch product ($1.89 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-glasses-marker-12-pack.html
   Public URL: https://garebearproductionz.itch.io/glasses-marker-12-pack
   GitHub: N/A
@@ -1135,6 +1141,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- Sandstone Walls - Lite (FREE): Wall with pillars, continuous wall, standalone pillar. Blender + GLB/FBX/OBJ. Official GareBearProductionz itch product (FREE) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-sandstone-walls-lite.html
+  Public URL: https://garebearproductionz.itch.io/sandstone-walls-lite
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Santa's Steampunk Workshop & Cursed Toys Bundle: Two packs in one: a steampunk toy-factory backdrop plus 6 haunted toys — 24 characters, 5 animations each. Official GareBearProductionz itch product ($9 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-santas-steampunk-workshop-cursed-toys-bundle.html
   Public URL: https://garebearproductionz.itch.io/santas-steampunk-workshop-cursed-toys-bundle
@@ -1222,6 +1234,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Static Sprawl - 184 Assets: 184 assets. Rain-soaked cyberpunk city + wet neon street for side-view games. 34 colours, animated, commercial OK. Official GareBearProductionz itch product ($3.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-static-sprawl.html
   Public URL: https://garebearproductionz.itch.io/static-sprawl
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Stone Throne - (FREE): Stone throne, light/dark seats, per-piece toggles. Blender + GLB/FBX/OBJ. Official GareBearProductionz itch product (FREE) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-stone-throne.html
+  Public URL: https://garebearproductionz.itch.io/stone-throne
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
