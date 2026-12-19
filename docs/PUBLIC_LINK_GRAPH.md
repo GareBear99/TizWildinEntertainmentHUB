@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-18
+Generated: 2026-12-19
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **277**
+- Total indexed records: **278**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -268,6 +268,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [VFX Test Rooms & Elemental Frequency Arena Engines (FREE 2D-3D)](pages/itch-vfx-test-room-elemental-frequency-arena-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/vfx-test-room-elemental-frequency-arena-engine | free, vfx, test-room, arena, elemental, itch, game-assets, garebearproductionz |
 | [Victory Wraith (FREE)](pages/itch-victory-wraith-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/victory-wraith-free | itch, game-assets, garebearproductionz |
 | [Violin Synth Sample Kit](pages/itch-violin-synth-sample-kit.html) | Itch Asset Pack | https://garebearproductionz.itch.io/violin-synth-sample-kit | itch, game-assets, garebearproductionz |
+| [Void Relic Gate](pages/itch-void-relic-gate.html) | Itch Asset Pack | https://garebearproductionz.itch.io/void-relic-gate | itch, game-assets, garebearproductionz |
 | [Wraith Necropolis Gate Backdrop & Layers FREE](pages/itch-wraith-necropolis-gate-backdrop.html) | Itch Asset Pack | https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop | free, wraith, necropolis, backdrop, layers, itch, game-assets, garebearproductionz |
 | [Yurei - Echo Shadow Character Pack](pages/itch-yurei-echo-shadow-character-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack | itch, game-assets, garebearproductionz |
 | [Yurei Shadow Fighters - Three Silhouette Characters](pages/itch-yurei-shadow-fighters-three-silhouette-characters.html) | Itch Asset Pack | https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters | itch, game-assets, garebearproductionz |

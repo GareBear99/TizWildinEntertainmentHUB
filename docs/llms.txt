@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-18
+Generated: 2026-12-19
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -1342,6 +1342,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Violin Synth Sample Kit: 204 violin one-shots from a physical-model violin - 6 presets, G3 to E6, 48kHz stereo. Cinematic, dark, ready to play. Official GareBearProductionz itch product ($1.67 -33%) in the Audio, Music & DSP line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-violin-synth-sample-kit.html
   Public URL: https://garebearproductionz.itch.io/violin-synth-sample-kit
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Void Relic Gate: White-and-gold temple gate, swinging leaves, 16 toggleable nodes, sigil rings. .blend/.glb/.fbx/.obj Official GareBearProductionz itch product ($2.50) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-void-relic-gate.html
+  Public URL: https://garebearproductionz.itch.io/void-relic-gate
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 

@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "name": "TizWildin Entertainment HUB Public Link Index",
   "description": "Static crawler-friendly index of TizWildin audio, producer, public list, credibility, and ARC source-spine routes.",
   "owner": "GareBear99",
   "baseUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB",
-  "itemCount": 277,
+  "itemCount": 278,
   "items": [
     {
       "cluster": "AI and Automation Tools",
@@ -6914,6 +6914,35 @@
       "page": "pages/itch-violin-synth-sample-kit.html",
       "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-violin-synth-sample-kit.html",
       "canonicalUrl": "https://garebearproductionz.itch.io/violin-synth-sample-kit",
+      "repoUrl": "",
+      "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
+    },
+    {
+      "cluster": "Game Asset Store / Itch Inventory",
+      "kind": "Itch Asset Pack",
+      "name": "Void Relic Gate",
+      "description": "White-and-gold temple gate, swinging leaves, 16 toggleable nodes, sigil rings. .blend/.glb/.fbx/.obj Official GareBearProductionz itch product ($2.50) in the Live Backdrops & Scene Engines line; checkout and downloads happen on the official itch page.",
+      "repo": "",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "docs": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html",
+      "status": "released",
+      "tags": [
+        "itch",
+        "game-assets",
+        "garebearproductionz"
+      ],
+      "priority": 42,
+      "license": "See individual itch page",
+      "language": "HTML / JavaScript / Assets",
+      "source_manifest": "all_items.json",
+      "page_slug": "itch-void-relic-gate",
+      "render_page": true,
+      "cover": "https://img.itch.zone/aW1nLzM0MjE0NTIyLmdpZg==/original/rT5blu.gif",
+      "animated": "https://img.itch.zone/aW1nLzM0MjE0NTMyLmdpZg==/original/45TNP1.gif",
+      "id": "itch-void-relic-gate",
+      "page": "pages/itch-void-relic-gate.html",
+      "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-void-relic-gate.html",
+      "canonicalUrl": "https://garebearproductionz.itch.io/void-relic-gate",
       "repoUrl": "",
       "docsUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html"
     },

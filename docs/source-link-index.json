@@ -284,6 +284,62 @@
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "shared-ads.js",
+      "url": "https://garebear99.github.io/Gatorrent/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub shared-ads.js https://garebear99.github.io/gatorrent/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "shared-ads.js",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub shared-ads.js https://garebear99.github.io/tizwildinentertainmenthub/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "shared-ads.js",
+      "url": "https://garebearproductionz.itch.io/geometric-relic-ciphers",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub shared-ads.js https://garebearproductionz.itch.io/geometric-relic-ciphers garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "shared-ads.js",
+      "url": "https://garebearproductionz.itch.io/stone-throne",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub shared-ads.js https://garebearproductionz.itch.io/stone-throne garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "shared-ads.js",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub shared-ads.js https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "shared-ads.js",
+      "url": "https://github.com/GareBear99/lucid-terminal",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub shared-ads.js https://github.com/garebear99/lucid-terminal github.com"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "shared-ads.js",
+      "url": "https://itch.io/s/233015/winter-sale-2026",
+      "domain": "itch.io",
+      "queryText": "tizwildinentertainmenthub shared-ads.js https://itch.io/s/233015/winter-sale-2026 itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "CLOUDFLARE.md",
       "url": "https://admension-api.admension.workers.dev",
       "domain": "admension-api.admension.workers.dev",
@@ -1200,6 +1256,62 @@
       "url": "https://github.com/GareBear99/MultiMaid/releases/latest",
       "domain": "github.com",
       "queryText": "tizwildinentertainmenthub plugins.json https://github.com/garebear99/multimaid/releases/latest github.com"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "ad_config.json",
+      "url": "https://garebear99.github.io/Gatorrent/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub ad_config.json https://garebear99.github.io/gatorrent/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "ad_config.json",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub ad_config.json https://garebear99.github.io/tizwildinentertainmenthub/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "ad_config.json",
+      "url": "https://garebearproductionz.itch.io/geometric-relic-ciphers",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub ad_config.json https://garebearproductionz.itch.io/geometric-relic-ciphers garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "ad_config.json",
+      "url": "https://garebearproductionz.itch.io/stone-throne",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub ad_config.json https://garebearproductionz.itch.io/stone-throne garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "ad_config.json",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub ad_config.json https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "ad_config.json",
+      "url": "https://github.com/GareBear99/lucid-terminal",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub ad_config.json https://github.com/garebear99/lucid-terminal github.com"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "ad_config.json",
+      "url": "https://itch.io/s/233015/winter-sale-2026",
+      "domain": "itch.io",
+      "queryText": "tizwildinentertainmenthub ad_config.json https://itch.io/s/233015/winter-sale-2026 itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -2533,6 +2645,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "all_items.json",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub all_items.json https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "all_items.json",
       "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub all_items.json https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop garebearproductionz.itch.io"
@@ -3192,14 +3312,6 @@
       "url": "https://img.itch.zone/aW1nLzI3ODYyNDQ4LmdpZg==/original/2KYWel.gif",
       "domain": "img.itch.zone",
       "queryText": "tizwildinentertainmenthub all_items.json https://img.itch.zone/aw1nlzi3odyyndq4lmdpzg==/original/2kywel.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "all_items.json",
-      "url": "https://img.itch.zone/aW1nLzI3ODc2MDAyLmdpZg==/original/t3CMKy.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub all_items.json https://img.itch.zone/aw1nlzi3odc2mdaylmdpzg==/original/t3cmky.gif img.itch.zone"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -5069,6 +5181,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "all-account-inventory.html",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub all-account-inventory.html https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "all-account-inventory.html",
       "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub all-account-inventory.html https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop garebearproductionz.itch.io"
@@ -5720,14 +5840,6 @@
       "url": "https://img.itch.zone/aW1nLzI3ODYxNzMzLmdpZg==/original/ZsD8UZ.gif",
       "domain": "img.itch.zone",
       "queryText": "tizwildinentertainmenthub all-account-inventory.html https://img.itch.zone/aw1nlzi3odyxnzmzlmdpzg==/original/zsd8uz.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "all-account-inventory.html",
-      "url": "https://img.itch.zone/aW1nLzI3ODYyNDQ4LmdpZg==/original/2KYWel.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub all-account-inventory.html https://img.itch.zone/aw1nlzi3odyyndq4lmdpzg==/original/2kywel.gif img.itch.zone"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -8909,6 +9021,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/PUBLIC_LINK_GRAPH.md",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/public_link_graph.md https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/PUBLIC_LINK_GRAPH.md",
       "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub docs/public_link_graph.md https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop garebearproductionz.itch.io"
@@ -9464,14 +9584,6 @@
       "url": "pages/arc-neuron-llmbuilder-and-the-future-economics-of-real-ai.html",
       "domain": "",
       "queryText": "tizwildinentertainmenthub docs/public_link_graph.md pages/arc-neuron-llmbuilder-and-the-future-economics-of-real-ai.html "
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/PUBLIC_LINK_GRAPH.md",
-      "url": "pages/arc-neuron-llmbuilder.html",
-      "domain": "",
-      "queryText": "tizwildinentertainmenthub docs/public_link_graph.md pages/arc-neuron-llmbuilder.html "
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -12069,6 +12181,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/llms.txt",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-void-relic-gate.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/llms.txt https://garebear99.github.io/tizwildinentertainmenthub/pages/itch-void-relic-gate.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/llms.txt",
       "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-wraith-necropolis-gate-backdrop.html",
       "domain": "garebear99.github.io",
       "queryText": "tizwildinentertainmenthub docs/llms.txt https://garebear99.github.io/tizwildinentertainmenthub/pages/itch-wraith-necropolis-gate-backdrop.html garebear99.github.io"
@@ -12192,14 +12312,6 @@
       "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/pap-forge-audio.html",
       "domain": "garebear99.github.io",
       "queryText": "tizwildinentertainmenthub docs/llms.txt https://garebear99.github.io/tizwildinentertainmenthub/pages/pap-forge-audio.html garebear99.github.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/llms.txt",
-      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/partnered-group-promotional-network.html",
-      "domain": "garebear99.github.io",
-      "queryText": "tizwildinentertainmenthub docs/llms.txt https://garebear99.github.io/tizwildinentertainmenthub/pages/partnered-group-promotional-network.html garebear99.github.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -14973,33 +15085,65 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/2d-chibi-pixel-elemental-rigging-concept:",
+      "url": "https://garebearproductionz.itch.io/2d-sunset-generation-formula:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/2d-chibi-pixel-elemental-rigging-concept: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/2d-sunset-generation-formula: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine:",
+      "url": "https://garebearproductionz.itch.io/a-devils-game-hellfire-arena-kit:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/a-devils-game-hellfire-arena-kit: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/aaaa-sprite-fusion-metamorphosis-equation-spine-engine:",
+      "url": "https://garebearproductionz.itch.io/alien-invasion-live-animated-backdrop-layers:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/aaaa-sprite-fusion-metamorphosis-equation-spine-engine: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/alien-invasion-live-animated-backdrop-layers: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames:",
+      "url": "https://garebearproductionz.itch.io/arena-crowds-collection:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/arena-crowds-collection: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/blood-bound-scythe-svg-free:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/blood-bound-scythe-svg-free: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/boss-backgrounds-free-pack:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/boss-backgrounds-free-pack: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/brick-wall-pack-vol-3:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/brick-wall-pack-vol-3: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/bundle:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/bundle: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -15013,14 +15157,6 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/cinder-wastes:",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/cinder-wastes: garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
       "url": "https://garebearproductionz.itch.io/coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts:",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/coin-physics-pack-engine-kit-triple-buffer-atomic-swap-hash-receipts: garebearproductionz.itch.io"
@@ -15029,9 +15165,57 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/elemental-wisp-sprite-pack:",
+      "url": "https://garebearproductionz.itch.io/colon3-marker-6-pack:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/elemental-wisp-sprite-pack: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/colon3-marker-6-pack: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/demon-sprite-sheet-generator:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/demon-sprite-sheet-generator: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/elven-fantasy-gate-3-pack:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/elven-fantasy-gate-3-pack: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/eternal-dungeon-vol-iii-the-eighth-element-holy-imperilators:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/eternal-dungeon-vol-iii-the-eighth-element-holy-imperilators: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -15045,9 +15229,9 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/flags-banners-collection-vol-1:",
+      "url": "https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/flags-banners-collection-vol-1: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -15061,49 +15245,121 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/glasses-marker-12-pack:",
+      "url": "https://garebearproductionz.itch.io/gravity-projectile-generator-formula:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/glasses-marker-12-pack: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/gravity-projectile-generator-formula: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/pharaohs-sands-crowds:",
+      "url": "https://garebearproductionz.itch.io/icon-markers-120-pack:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/pharaohs-sands-crowds: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/icon-markers-120-pack: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/pharaohs-sands-warriors:",
+      "url": "https://garebearproductionz.itch.io/impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/pharaohs-sands-warriors: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/sphinx-activation-layered-live-map:",
+      "url": "https://garebearproductionz.itch.io/impact-fx-pixel-combat-vfx-sfx-pack:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/sphinx-activation-layered-live-map: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/impact-fx-pixel-combat-vfx-sfx-pack: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack:",
+      "url": "https://garebearproductionz.itch.io/infernal-archetypes:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/infernal-archetypes: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
-      "url": "https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine:",
+      "url": "https://garebearproductionz.itch.io/npc-theme-of-sacrifice:",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine: garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/npc-theme-of-sacrifice: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/orerry-solar-system-pack:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/orerry-solar-system-pack: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/professional-occult-covenant-icon-kit:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/professional-occult-covenant-icon-kit: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/shadow-trooper-silhouette-free:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/shadow-trooper-silhouette-free: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/skully-asset-pack-lightweight-canvas-engine-demo:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/skully-asset-pack-lightweight-canvas-engine-demo: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/summoners-delights:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/summoners-delights: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack: garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/ITCH_AUTOPULL_REPORT.json",
+      "url": "https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters:",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/itch_autopull_report.json https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters: garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -16525,6 +16781,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/all_items.json",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/all_items.json https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/all_items.json",
       "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub docs/all_items.json https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop garebearproductionz.itch.io"
@@ -17184,14 +17448,6 @@
       "url": "https://img.itch.zone/aW1nLzI3ODYyNDQ4LmdpZg==/original/2KYWel.gif",
       "domain": "img.itch.zone",
       "queryText": "tizwildinentertainmenthub docs/all_items.json https://img.itch.zone/aw1nlzi3odyyndq4lmdpzg==/original/2kywel.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/all_items.json",
-      "url": "https://img.itch.zone/aW1nLzI3ODc2MDAyLmdpZg==/original/t3CMKy.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/all_items.json https://img.itch.zone/aw1nlzi3odc2mdaylmdpzg==/original/t3cmky.gif img.itch.zone"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -22341,6 +22597,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/data/all_items.json",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/data/all_items.json https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/data/all_items.json",
       "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub docs/data/all_items.json https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop garebearproductionz.itch.io"
@@ -23000,14 +23264,6 @@
       "url": "https://img.itch.zone/aW1nLzI3ODYyNDQ4LmdpZg==/original/2KYWel.gif",
       "domain": "img.itch.zone",
       "queryText": "tizwildinentertainmenthub docs/data/all_items.json https://img.itch.zone/aw1nlzi3odyyndq4lmdpzg==/original/2kywel.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/data/all_items.json",
-      "url": "https://img.itch.zone/aW1nLzI3ODc2MDAyLmdpZg==/original/t3CMKy.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/data/all_items.json https://img.itch.zone/aw1nlzi3odc2mdaylmdpzg==/original/t3cmky.gif img.itch.zone"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -24053,6 +24309,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-arc-core.html",
+      "url": "http://testserver",
+      "domain": "testserver",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-arc-core.html http://testserver testserver"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-arc-core.html",
       "url": "http://www.w3.org/2000/svg",
       "domain": "www.w3.org",
       "queryText": "tizwildinentertainmenthub docs/pages/source-arc-core.html http://www.w3.org/2000/svg www.w3.org"
@@ -24072,14 +24336,6 @@
       "url": "https://dash.cloudflare.com/profile/api-tokens",
       "domain": "dash.cloudflare.com",
       "queryText": "tizwildinentertainmenthub docs/pages/source-arc-core.html https://dash.cloudflare.com/profile/api-tokens dash.cloudflare.com"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-arc-core.html",
-      "url": "https://example.local/overlay.png",
-      "domain": "example.local",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-arc-core.html https://example.local/overlay.png example.local"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -29229,6 +29485,222 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "http://127.0.0.1:8000",
+      "domain": "127.0.0.1:8000",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html http://127.0.0.1:8000 127.0.0.1:8000"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "http://reporoster.com/forks/dark/GareBear99/TizWildinEntertainmentHUB",
+      "domain": "reporoster.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html http://reporoster.com/forks/dark/garebear99/tizwildinentertainmenthub reporoster.com"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://admension-api.admension.workers.dev",
+      "domain": "admension-api.admension.workers.dev",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://admension-api.admension.workers.dev admension-api.admension.workers.dev"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://api.github.com/repos/${OWNER}/${plugin.repo}/releases/latest`",
+      "domain": "api.github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://api.github.com/repos/${owner}/${plugin.repo}/releases/latest` api.github.com"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://api.github.com/repos/GareBear99/${r.repo}/releases?per_page=3`",
+      "domain": "api.github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://api.github.com/repos/garebear99/${r.repo}/releases?per_page=3` api.github.com"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://api.github.com/users/GareBear99/events?per_page=15`",
+      "domain": "api.github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://api.github.com/users/garebear99/events?per_page=15` api.github.com"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://arc-ai-operator.admension.workers.dev",
+      "domain": "arc-ai-operator.admension.workers.dev",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://arc-ai-operator.admension.workers.dev arc-ai-operator.admension.workers.dev"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://botfortress-api.admension.workers.dev",
+      "domain": "botfortress-api.admension.workers.dev",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://botfortress-api.admension.workers.dev botfortress-api.admension.workers.dev"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://botfortress.admension.workers.dev",
+      "domain": "botfortress.admension.workers.dev",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://botfortress.admension.workers.dev botfortress.admension.workers.dev"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://capsule-render.vercel.app/api?type=waving&amp;height=120&amp;color=0:0a0b12,50:1e2754,100:6c7bbd&amp;section=footer",
+      "domain": "capsule-render.vercel.app",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://capsule-render.vercel.app/api?type=waving&amp;height=120&amp;color=0:0a0b12,50:1e2754,100:6c7bbd&amp;section=footer capsule-render.vercel.app"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://capsule-render.vercel.app/api?type=waving&amp;height=200&amp;color=0:0a0b12,50:1e2754,100:6c7bbd&amp;text=TizWildin%20Entertainment%20HUB&amp;fontSize=36&amp;fontColor=e8eaf0&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=The%20Free%20Modular%20Audio%20Plugin%20Ecosystem&amp;descSize=16&amp;descColor=a0a6bc&amp;descAlignY=56",
+      "domain": "capsule-render.vercel.app",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://capsule-render.vercel.app/api?type=waving&amp;height=200&amp;color=0:0a0b12,50:1e2754,100:6c7bbd&amp;text=tizwildin%20entertainment%20hub&amp;fontsize=36&amp;fontcolor=e8eaf0&amp;animation=fadein&amp;fontaligny=36&amp;desc=the%20free%20modular%20audio%20plugin%20ecosystem&amp;descsize=16&amp;desccolor=a0a6bc&amp;descaligny=56 capsule-render.vercel.app"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://dev.to/tizwildin/arc-neuron-llmbuilder-and-the-future-economics-of-real-ai-3j4",
+      "domain": "dev.to",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://dev.to/tizwildin/arc-neuron-llmbuilder-and-the-future-economics-of-real-ai-3j4 dev.to"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://dev.to/tizwildin/freeeq8-current-status-open-source-parametric-eq-rekkerd-coverage-and-the-road-to-smart-eq-3pk6",
+      "domain": "dev.to",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://dev.to/tizwildin/freeeq8-current-status-open-source-parametric-eq-rekkerd-coverage-and-the-road-to-smart-eq-3pk6 dev.to"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://dev.to/tizwildin/lock-free-dynamic-eq-architecture-a-production-grade-svf-implementation-in-jucec-n52",
+      "domain": "dev.to",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://dev.to/tizwildin/lock-free-dynamic-eq-architecture-a-production-grade-svf-implementation-in-jucec-n52 dev.to"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://dev.to/tizwildin/made-this-for-developers-producers-alike-30bo",
+      "domain": "dev.to",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://dev.to/tizwildin/made-this-for-developers-producers-alike-30bo dev.to"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://dev.to/tizwildin/proto-synth-grid-engine-building-a-math-first-2d-world-runtime-that-feels-3d-4j17",
+      "domain": "dev.to",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://dev.to/tizwildin/proto-synth-grid-engine-building-a-math-first-2d-world-runtime-that-feels-3d-4j17 dev.to"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://dev.to/tizwildin/real-time-state-space-parameterization-and-lock-free-semantic-analysis-in-digital-equalization-38jn",
+      "domain": "dev.to",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://dev.to/tizwildin/real-time-state-space-parameterization-and-lock-free-semantic-analysis-in-digital-equalization-38jn dev.to"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://dev.to/tizwildin/studio-violin-helmholtz-bowed-string-h2-correction-stradivari-body-eq-sympathetic-resonance-3c8l",
+      "domain": "dev.to",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://dev.to/tizwildin/studio-violin-helmholtz-bowed-string-h2-correction-stradivari-body-eq-sympathetic-resonance-3c8l dev.to"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://ffm.bio/no4km87",
+      "domain": "ffm.bio",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://ffm.bio/no4km87 ffm.bio"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/ADMENSION/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/admension/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/Instrudio/Instrudio_v2/bongo.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/instrudio/instrudio_v2/bongo.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/Instrudio/Instrudio_v2/harp.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/instrudio/instrudio_v2/harp.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/Instrudio/Instrudio_v2/violin.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/instrudio/instrudio_v2/violin.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/Neolution/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/neolution/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/Portfolio/review.html`",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/portfolio/review.html` garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/RAG-Command-Center/`",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/rag-command-center/` garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/RiftAscent/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/riftascent/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
       "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/",
       "domain": "garebear99.github.io",
       "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/tizwildinentertainmenthub/ garebear99.github.io"
@@ -29237,9 +29709,41 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/index-seo.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/tizwildinentertainmenthub/index-seo.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/docs.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/tizwildinentertainmenthub/pages/docs.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
       "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/source-tizwildin-entertainment-hub.html",
       "domain": "garebear99.github.io",
       "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/tizwildinentertainmenthub/pages/source-tizwildin-entertainment-hub.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/VALLIS/",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/vallis/ garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebear99.github.io/admension/`",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebear99.github.io/admension/` garebear99.github.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -29717,9 +30221,9 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack",
+      "url": "https://garebearproductionz.itch.io/elven-fantasy-gate-3-pack",
       "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/elven-fantasy-gate-two-doors-3-pack garebearproductionz.itch.io"
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/elven-fantasy-gate-3-pack garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -29872,6 +30376,14 @@
       "url": "https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
+      "url": "https://garebearproductionz.itch.io/geometric-relic-ciphers",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/geometric-relic-ciphers garebearproductionz.itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -30037,537 +30549,393 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/infina-dix-engine",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/infina-dix-engine garebearproductionz.itch.io"
+      "url": "https://git.io/typing-svg",
+      "domain": "git.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://git.io/typing-svg git.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/infinity-snipe",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/infinity-snipe garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${g.linkedPluginRepo}",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${g.linkedpluginrepo} github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/japanese-dojo-tileset-free",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/japanese-dojo-tileset-free garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${g.repo}",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${g.repo} github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/jungle-eye-temple-aurora-fire-synth-engine",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/jungle-eye-temple-aurora-fire-synth-engine garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${item.repo}`",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${item.repo}` github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/live-pentagram-formula-2d-3d",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/live-pentagram-formula-2d-3d garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${p.repo}",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${p.repo} github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/megabot-rigging-concept-free",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/megabot-rigging-concept-free garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${pack.repo}",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${pack.repo} github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/minds-eye-free-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/minds-eye-free-pack garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${pack.repo}/archive/refs/heads/main.zip`",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${pack.repo}/archive/refs/heads/main.zip` github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/mode-7",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/mode-7 garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${plugin.repo}",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${plugin.repo} github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/necrommancers-audio-toolkit",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/necrommancers-audio-toolkit garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${plugin.repo}`",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${plugin.repo}` github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/neolution-grid-engine",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/neolution-grid-engine garebearproductionz.itch.io"
+      "url": "https://github.com/${OWNER}/${t.repo}",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/${owner}/${t.repo} github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/npc-theme-of-sacrifice",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/npc-theme-of-sacrifice garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/AETHER_Choir-Atmosphere-Designer",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/aether_choir-atmosphere-designer github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/orc-bungalo-mystic-meadow-arena-kit",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/orc-bungalo-mystic-meadow-arena-kit garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/ARC-AudioBench",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/arc-audiobench github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/orerry-solar-system-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/orerry-solar-system-pack garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/ARC-Core",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/arc-core github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/palm-primal-pygmy-tribes-arena-kit",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/palm-primal-pygmy-tribes-arena-kit garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/ARC-Neuron-LLMBuilder",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/arc-neuron-llmbuilder github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Arc-RAR",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/arc-rar github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pharaohs-sands-crowds",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pharaohs-sands-crowds garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/BannerBass",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/bannerbass github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/BassMaid",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/bassmaid github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pharaohs-sands-operators",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pharaohs-sands-operators garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/ChainMaid",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/chainmaid github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pharaohs-sands-warriors",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pharaohs-sands-warriors garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Free-808-Producer-Kit",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/free-808-producer-kit github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pixel-abyssal-teleporter",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pixel-abyssal-teleporter garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Free-Dark-Piano-Sound-Kit",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/free-dark-piano-sound-kit github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pixel-hunnies",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pixel-hunnies garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Free-Future-Bass-Producer-Kit",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/free-future-bass-producer-kit github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pixel-velocity-weight-physics-quake-hammer",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pixel-velocity-weight-physics-quake-hammer garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Free-Riser-Producer-Kit",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/free-riser-producer-kit github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pride-crown-concept-art",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pride-crown-concept-art garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Free-Violin-Synth-Sample-Kit",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/free-violin-synth-sample-kit github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/professional-grade-studio-violin-audio-synth-formula",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/professional-grade-studio-violin-audio-synth-formula garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/FreeEQ8",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/freeeq8 github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/professional-occult-covenant-icon-kit",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/professional-occult-covenant-icon-kit garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/FreeEQ8.git",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/freeeq8.git github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pyre-fire-pack-generator-tools",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pyre-fire-pack-generator-tools garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/FreeEQ8/blob/main/PAPER.md",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/freeeq8/blob/main/paper.md github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/pyromancy-chibi-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/pyromancy-chibi-pack garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/FreeSampler_v0.3",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/freesampler_v0.3 github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/reward-pocket-generator-formula",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/reward-pocket-generator-formula garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/FreeVox8",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/freevox8 github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/GlueMaid",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/gluemaid github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/rift-forever",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/rift-forever garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Instrudio",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/instrudio github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/riftedge-1001-slash-fx",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/riftedge-1001-slash-fx garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/MeterMaid",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/metermaid github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/santas-steampunk-workshop-cursed-toys-bundle",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/santas-steampunk-workshop-cursed-toys-bundle garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/MeterMaid/releases/latest",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/metermaid/releases/latest github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/scarlette-witchs-darkhold-sprite-free garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/MixMaid",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/mixmaid github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/MultiMaid",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/multimaid github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/shadow-pixel-character-pack-copies-any-sprite",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/shadow-pixel-character-pack-copies-any-sprite garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/MultiMaid/releases/latest",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/multimaid/releases/latest github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/shadow-run-map-layers-live-smog-fx",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/shadow-run-map-layers-live-smog-fx garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/PAP-Forge-Audio",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/pap-forge-audio github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/shadow-trooper-silhouette-free",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/shadow-trooper-silhouette-free garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/PaintMask_Free-JUCE-Plugin",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/paintmask_free-juce-plugin github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/shoji-dojo",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/shoji-dojo garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Phonk_Producer_Toolkit",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/phonk_producer_toolkit github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/skully-asset-pack-lightweight-canvas-engine-demo",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/skully-asset-pack-lightweight-canvas-engine-demo garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Portfolio/issues",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/portfolio/issues github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/slagworks-cinderhaul-6-map-animated-tileset",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/slagworks-cinderhaul-6-map-animated-tileset garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/RiftWaveSuite_RiftSynth_WaveForm_Lite",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/riftwavesuite_riftsynth_waveform_lite github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/slash-fx-101",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/slash-fx-101 garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/SpaceMaid",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/spacemaid github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/spectral-carnage-sewers-free-tileset-map",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/spectral-carnage-sewers-free-tileset-map garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Therum_JUCE-Plugin",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/therum_juce-plugin github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/Therum_JUCE-Plugin/blob/main/PAPER.md",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/therum_juce-plugin/blob/main/paper.md github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/sphinx-activation-layered-live-map",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/sphinx-activation-layered-live-map garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/TizWildin-Aurora",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildin-aurora github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/sprite-color-effect-mutator-engine",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/sprite-color-effect-mutator-engine garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/TizWildin-Chime",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildin-chime github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/static-atmos",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/static-atmos garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/TizWildin-Chroma",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildin-chroma github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/static-sprawl",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/static-sprawl garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/TizWildin-Obsidian",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildin-obsidian github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/subwoofer-crown-bass-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/subwoofer-crown-bass-pack garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/TizWildin-Release-Vault",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildin-release-vault github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/sugarfall-the-pink-party-pack-free",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/sugarfall-the-pink-party-pack-free garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/summoners-delights",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/summoners-delights garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/svg-icon-starter-kit-pipeline",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/svg-icon-starter-kit-pipeline garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/text-typing-sfx-pack-free",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/text-typing-sfx-pack-free garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/the-cathedral-of-madness-concept-pixel-art",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/the-cathedral-of-madness-concept-pixel-art garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100 garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/the-reef-code",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/the-reef-code garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/the-ultimate-everything-laser-pack garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/the-widowmaker-live-vanta-black-svg-3-phase-boss",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/the-widowmaker-live-vanta-black-svg-3-phase-boss garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/ultimate-free-hd-laser-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/ultimate-free-hd-laser-pack garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/vfx-test-room-elemental-frequency-arena-engine",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/vfx-test-room-elemental-frequency-arena-engine garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/victory-wraith-free",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/victory-wraith-free garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/violin-synth-sample-kit",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/violin-synth-sample-kit garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack garebearproductionz.itch.io"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters",
-      "domain": "garebearproductionz.itch.io",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters garebearproductionz.itch.io"
+      "url": "https://github.com/GareBear99/TizWildin-Skyline",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildin-skyline github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -30581,649 +30949,353 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3NTQ0NS8yNzkxNzY1Ny5naWY=/original/N%2BWRhP.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3ntq0ns8ynzkxnzy1ny5nawy=/original/n%2bwrhp.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/blob/main/docs/BRANCHING_STRATEGY.md",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/blob/main/docs/branching_strategy.md github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3NTQ5NS8yNzkxNjkzNy5naWY=/original/qVPJWJ.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3ntq5ns8ynzkxnjkzny5nawy=/original/qvpjwj.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/blob/main/docs/BRANCH_EXECUTION_QUEUE.md",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/blob/main/docs/branch_execution_queue.md github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3NTYzNy8yNzkxNzY0MS5naWY=/original/Q4auDl.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3ntyzny8ynzkxnzy0ms5nawy=/original/q4audl.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/blob/main/docs/SOURCE_SPINE_AUTOSYNC.md",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/blob/main/docs/source_spine_autosync.md github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3NzkwMS8yNzkxODYyNi5qcGVn/original/8eDiCS.jpeg",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3nzkwms8ynzkxodyyni5qcgvn/original/8edics.jpeg img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/blob/main/docs/branch-map.json",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/blob/main/docs/branch-map.json github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3ODA2Ni8zMzMwNDgzMS5wbmc=/original/fhv3n6.png",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3oda2ni8zmzmwndgzms5wbmc=/original/fhv3n6.png img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/blob/main/plugins.json",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/blob/main/plugins.json github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3ODIzNC8yNzkxNzYzNy5naWY=/original/h72qDh.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3odiznc8ynzkxnzyzny5nawy=/original/h72qdh.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/fork",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/fork github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3ODQ5Ny8yNzkxNzUwMC5naWY=/original/QsiVd6.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3odq5ny8ynzkxnzuwmc5nawy=/original/qsivd6.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/network/members",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/network/members github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3ODU0MC8yNzkxNzYwMy5naWY=/original/d%2B5Ge2.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3odu0mc8ynzkxnzywmy5nawy=/original/d%2b5ge2.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/TizWildinEntertainmentHUB/tree/main/hub_app",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/tizwildinentertainmenthub/tree/main/hub_app github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY3ODY0My8yNzkxNzYxMS5naWY=/original/KqHN72.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy3ody0my8ynzkxnzyxms5nawy=/original/kqhn72.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/VF-PlexLab",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/vf-plexlab github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4MTQ3Mi8yNzkxNzU1My5naWY=/original/Mhtt05.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4mtq3mi8ynzkxnzu1my5nawy=/original/mhtt05.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/Voxel_Audio",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/voxel_audio github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4MTcwMS8yNzkxNzU0MS5naWY=/original/xDsyNv.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4mtcwms8ynzkxnzu0ms5nawy=/original/xdsynv.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/WURP_Toxic-Motion-Engine_JUCE",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/wurp_toxic-motion-engine_juce github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4MTgzMi8yNzkxNzUzNS5naWY=/original/2GIOgc.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4mtgzmi8ynzkxnzuzns5nawy=/original/2giogc.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/WhisperGate_Free-JUCE-Plugin",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/whispergate_free-juce-plugin github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4MzYzMi8yNzkxNzUxNS5naWY=/original/E7pJXL.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4mzyzmi8ynzkxnzuxns5nawy=/original/e7pjxl.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/XyloCore",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/xylocore github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4Mzc4Ny8yNzkzMzI1MS5naWY=/original/67P2TH.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4mzc4ny8ynzkzmzi1ms5nawy=/original/67p2th.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/awesome-audio-lists",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/awesome-audio-lists github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4NzI2Ni8yNzkzMzIzOC5naWY=/original/LBUsDT.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4nzi2ni8ynzkzmzizoc5nawy=/original/lbusdt.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/awesome-audio-plugins-dev",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/awesome-audio-plugins-dev github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4NzM5Ni8yNzkzNDExOC5naWY=/original/whkcko.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4nzm5ni8ynzkzndexoc5nawy=/original/whkcko.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/awesome-music-platforms",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/awesome-music-platforms github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4NzUyMy8yNzkzNDkwNi5naWY=/original/Lsqcxj.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4nzuymy8ynzkzndkwni5nawy=/original/lsqcxj.gif img.itch.zone"
+      "url": "https://github.com/GareBear99/awesome-python-audio-science",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/garebear99/awesome-python-audio-science github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4NzYwMC8yNzkzNTcyMy5naWY=/original/nT5iPr.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4nzywmc8ynzkzntcymy5nawy=/original/nt5ipr.gif img.itch.zone"
+      "url": "https://github.com/juce-framework/JUCE.git",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/juce-framework/juce.git github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4NzYyMS8yNzkzNTcwMi5naWY=/original/Vu8UM1.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4nzyyms8ynzkzntcwmi5nawy=/original/vu8um1.gif img.itch.zone"
+      "url": "https://github.com/sponsors/GareBear99",
+      "domain": "github.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://github.com/sponsors/garebear99 github.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4Nzc2Mi8yNzkzNjQ0MC5naWY=/original/BDvsro.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4nzc2mi8ynzkznjq0mc5nawy=/original/bdvsro.gif img.itch.zone"
+      "url": "https://i.imgur.com/dBaSKWF.gif",
+      "domain": "i.imgur.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://i.imgur.com/dbaskwf.gif i.imgur.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY4ODY3My8yNzk0MTg1Ni5naWY=/original/SdLTr1.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy4ody3my8ynzk0mtg1ni5nawy=/original/sdltr1.gif img.itch.zone"
+      "url": "https://img.shields.io/badge/Awesome_Audio_Plugins-200%2B_Free_Tools-6c7bbd?style=for-the-badge&amp;logo=github&amp;logoColor=white",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/badge/awesome_audio_plugins-200%2b_free_tools-6c7bbd?style=for-the-badge&amp;logo=github&amp;logocolor=white img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY5MDY0Ny8zMzU0Mjc0MC5naWY=/original/ws03gu.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy5mdy0ny8zmzu0mjc0mc5nawy=/original/ws03gu.gif img.itch.zone"
+      "url": "https://img.shields.io/badge/License-Free-4ade80?style=flat&amp;logo=creative-commons&amp;logoColor=white",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/badge/license-free-4ade80?style=flat&amp;logo=creative-commons&amp;logocolor=white img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY5MDkwMi8yNzk1NTU5MC5naWY=/original/hFFGHp.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy5mdkwmi8ynzk1ntu5mc5nawy=/original/hffghp.gif img.itch.zone"
+      "url": "https://img.shields.io/badge/Plugins-21-22c55e?style=flat&amp;logo=audacity&amp;logoColor=white",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/badge/plugins-21-22c55e?style=flat&amp;logo=audacity&amp;logocolor=white img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDY5NTY5Ny8yNzk4MzM5Ni5naWY=/original/kgpXf8.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndy5nty5ny8ynzk4mzm5ni5nawy=/original/kgpxf8.gif img.itch.zone"
+      "url": "https://img.shields.io/badge/\u2b50_FORK_&amp;_STAR-1e2754?style=for-the-badge&amp;logo=github&amp;logoColor=white",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/badge/\u2b50_fork_&amp;_star-1e2754?style=for-the-badge&amp;logo=github&amp;logocolor=white img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDcxMzkxOS8yODA5MTExMy5naWY=/original/N5YLsO.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndcxmzkxos8yoda5mtexmy5nawy=/original/n5ylso.gif img.itch.zone"
+      "url": "https://img.shields.io/badge/\ud83c\udf10_OPEN_DASHBOARD-6c7bbd?style=for-the-badge&amp;logoColor=white",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/badge/\ud83c\udf10_open_dashboard-6c7bbd?style=for-the-badge&amp;logocolor=white img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDcyMTgxMC8yODE0MTY5NC5naWY=/original/TVcvRu.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndcymtgxmc8yode0mty5nc5nawy=/original/tvcvru.gif img.itch.zone"
+      "url": "https://img.shields.io/badge/\ud83c\udf10_OPEN_LIVE_DASHBOARD-22c55e?style=for-the-badge",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/badge/\ud83c\udf10_open_live_dashboard-22c55e?style=for-the-badge img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDcyMTkxMC8yODE0MjU3OC5naWY=/original/CCuoC9.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndcymtkxmc8yode0mju3oc5nawy=/original/ccuoc9.gif img.itch.zone"
+      "url": "https://img.shields.io/badge/\ud83d\udee0\ufe0f_BUILD_DESKTOP_APP_FROM_SOURCE-6c7bbd?style=for-the-badge&amp;logo=github&amp;logoColor=white",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/badge/\ud83d\udee0\ufe0f_build_desktop_app_from_source-6c7bbd?style=for-the-badge&amp;logo=github&amp;logocolor=white img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDcyOTEzMS8zMzMwODg4MC5naWY=/original/I49lzx.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndcyotezms8zmzmwodg4mc5nawy=/original/i49lzx.gif img.itch.zone"
+      "url": "https://img.shields.io/github/forks/GareBear99/TizWildinEntertainmentHUB?style=flat&amp;color=6c7bbd&amp;logo=github&amp;logoColor=white&amp;label=Forks",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/github/forks/garebear99/tizwildinentertainmenthub?style=flat&amp;color=6c7bbd&amp;logo=github&amp;logocolor=white&amp;label=forks img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDczNTM5OS8yODIzMDY2NC5qcGVn/original/g6Z531.jpeg",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndczntm5os8yodizmdy2nc5qcgvn/original/g6z531.jpeg img.itch.zone"
+      "url": "https://img.shields.io/github/last-commit/GareBear99/TizWildinEntertainmentHUB?style=flat&amp;color=a78bfa&amp;logo=git&amp;logoColor=white&amp;label=Last%20Commit",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/github/last-commit/garebear99/tizwildinentertainmenthub?style=flat&amp;color=a78bfa&amp;logo=git&amp;logocolor=white&amp;label=last%20commit img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDczNTUyOC8yODIzMTg2OS5naWY=/original/bKDP4n.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndczntuyoc8yodizmtg2os5nawy=/original/bkdp4n.gif img.itch.zone"
+      "url": "https://img.shields.io/github/stars/GareBear99/TizWildinEntertainmentHUB?style=flat&amp;color=eab308&amp;logo=github&amp;logoColor=white&amp;label=Stars",
+      "domain": "img.shields.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.shields.io/github/stars/garebear99/tizwildinentertainmenthub?style=flat&amp;color=eab308&amp;logo=github&amp;logocolor=white&amp;label=stars img.shields.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDczNTk5Ni8yODI1MjI1NC5wbmc=/original/hNOS80.png",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndczntk5ni8yodi1mji1nc5wbmc=/original/hnos80.png img.itch.zone"
+      "url": "https://itch.io/s/188490/formula-a1-steal-bundle",
+      "domain": "itch.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://itch.io/s/188490/formula-a1-steal-bundle itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDg1NDUxOS8yOTAwMjEzMy5wbmc=/original/XQRf9A.png",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndg1nduxos8yotawmjezmy5wbmc=/original/xqrf9a.png img.itch.zone"
+      "url": "https://itch.io/s/191122/live-svg-fx-pipeline-pack",
+      "domain": "itch.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://itch.io/s/191122/live-svg-fx-pipeline-pack itch.io"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDg4MzY5Ni8yOTE4NzM5Mi5naWY=/original/Qk5GO9.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndg4mzy5ni8yote4nzm5mi5nawy=/original/qk5go9.gif img.itch.zone"
+      "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5584590642779290",
+      "domain": "pagead2.googlesyndication.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5584590642779290 pagead2.googlesyndication.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDg4Mzc4NC8yOTE4ODAwMS5naWY=/original/9YBVbP.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndg4mzc4nc8yote4odawms5nawy=/original/9ybvbp.gif img.itch.zone"
+      "url": "https://rag-command-center-api.admension.workers.dev",
+      "domain": "rag-command-center-api.admension.workers.dev",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://rag-command-center-api.admension.workers.dev rag-command-center-api.admension.workers.dev"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDk2MTA1Ny8yOTY4OTQ3Ny5naWY=/original/B5xV8L.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndk2mta1ny8yoty4otq3ny5nawy=/original/b5xv8l.gif img.itch.zone"
+      "url": "https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=4000&amp;pause=1000&amp;color=6C7BBD&amp;center=true&amp;vCenter=true&amp;width=840&amp;lines=21+Plugin+Versions+%2B+The+HUB;Updater+%7C+Version+Controller+%7C+Downloader;Every+plugin+has+a+free+version+on+the+HUB;Payments+and+upgrades+live+inside+each+product",
+      "domain": "readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=4000&amp;pause=1000&amp;color=6C7BBD&amp;center=true&amp;vCenter=true&amp;width=840&amp;lines=21+Plugin+Versions+%2B+The+HUB;Updater+%7C+Version+Controller+%7C+Downloader;Every+plugin+has+a+free+version+on+the+HUB;Payments+and+upgrades+live+inside+each+product",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://readme-typing-svg.demolab.com?font=fira+code&amp;size=22&amp;duration=4000&amp;pause=1000&amp;color=6c7bbd&amp;center=true&amp;vcenter=true&amp;width=840&amp;lines=21+plugin+versions+%2b+the+hub;updater+%7c+version+controller+%7c+downloader;every+plugin+has+a+free+version+on+the+hub;payments+and+upgrades+live+inside+each+product readme-typing-svg.demolab.com?font=fira+code&amp;size=22&amp;duration=4000&amp;pause=1000&amp;color=6c7bbd&amp;center=true&amp;vcenter=true&amp;width=840&amp;lines=21+plugin+versions+%2b+the+hub;updater+%7c+version+controller+%7c+downloader;every+plugin+has+a+free+version+on+the+hub;payments+and+upgrades+live+inside+each+product"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDk3MzQxNC8zMTgyNTI4OS5wbmc=/original/MOf1MR.png",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndk3mzqxnc8zmtgynti4os5wbmc=/original/mof1mr.png img.itch.zone"
+      "url": "https://schema.org",
+      "domain": "schema.org",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://schema.org schema.org"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDk3NDgzNy8yOTc3NjA3MC5naWY=/original/HaEjl4.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndk3ndgzny8yotc3nja3mc5nawy=/original/haejl4.gif img.itch.zone"
+      "url": "https://soundcloud.com/tizwildin",
+      "domain": "soundcloud.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://soundcloud.com/tizwildin soundcloud.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDk3ODQ4Mi8yOTgwNTE0OC5naWY=/original/y49MY7.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndk3odq4mi8yotgwnte0oc5nawy=/original/y49my7.gif img.itch.zone"
+      "url": "https://soundcloud.com/tizwildin/sets}",
+      "domain": "soundcloud.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://soundcloud.com/tizwildin/sets} soundcloud.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDk3OTA2My8yOTgwMzY1My5naWY=/original/JHhQs3.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndk3ota2my8yotgwmzy1my5nawy=/original/jhhqs3.gif img.itch.zone"
+      "url": "https://tizwildin-hub.admension.workers.dev",
+      "domain": "tizwildin-hub.admension.workers.dev",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://tizwildin-hub.admension.workers.dev tizwildin-hub.admension.workers.dev"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNDk5ODU0MS8yOTkyNDQ2Ni5naWY=/original/9wHuXp.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvndk5odu0ms8yotkyndq2ni5nawy=/original/9whuxp.gif img.itch.zone"
+      "url": "https://tizwildin-hub.admension.workers.dev`",
+      "domain": "tizwildin-hub.admension.workers.dev`",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://tizwildin-hub.admension.workers.dev` tizwildin-hub.admension.workers.dev`"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTI3MDA2My8zMTYxNDUwOS5naWY=/original/wvgnJ4.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvnti3mda2my8zmtyxnduwos5nawy=/original/wvgnj4.gif img.itch.zone"
+      "url": "https://www.facebook.com/profile.php?id=61564485196765",
+      "domain": "www.facebook.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://www.facebook.com/profile.php?id=61564485196765 www.facebook.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTI5MDQ5OS8zMTc1MjUxOS5naWY=/original/M%2FgrZI.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvnti5mdq5os8zmtc1mjuxos5nawy=/original/m%2fgrzi.gif img.itch.zone"
+      "url": "https://www.facebook.com/share/g/1H1tLXiQvS/",
+      "domain": "www.facebook.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://www.facebook.com/share/g/1h1tlxiqvs/ www.facebook.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTIyMTg0OS8zMTMyNTc3OS5naWY=/original/cYlRgk.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntiymtg0os8zmtmyntc3os5nawy=/original/cylrgk.gif img.itch.zone"
+      "url": "https://www.facebook.com/share/g/1Tw4c3gSNg/",
+      "domain": "www.facebook.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://www.facebook.com/share/g/1tw4c3gsng/ www.facebook.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTM0MDE2MC8zMjEwNDU5NC5naWY=/original/nGcT6V.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntm0mde2mc8zmjewndu5nc5nawy=/original/ngct6v.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTM0MDEwMS8zMjEwNDIxOC5naWY=/original/4GG1lK.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntm0mdewms8zmjewndixoc5nawy=/original/4gg1lk.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTM1MjE4Mi8zMjE5MDY2OS5naWY=/original/5fPdhP.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntm1mje4mi8zmje5mdy2os5nawy=/original/5fpdhp.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTM1Mzg4My8zMjIwNDQ3Mi5naWY=/original/mVMM7o.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntm1mzg4my8zmjiwndq3mi5nawy=/original/mvmm7o.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTM1ODgxNS8zMjI0MDI1OS5naWY=/original/F5Wqs7.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntm1odgxns8zmji0mdi1os5nawy=/original/f5wqs7.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTM3NjQ2Ny8zMjM0OTYyOC5naWY=/original/lSgFID.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntm3njq2ny8zmjm0otyyoc5nawy=/original/lsgfid.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTMwMjY4NC8zMTg0OTQzMy5naWY=/original/ibW7VK.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntmwmjy4nc8zmtg0otqzmy5nawy=/original/ibw7vk.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTMwODAzNC8zMTkzNjE1Ny5naWY=/original/RNPHle.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntmwodaznc8zmtkznje1ny5nawy=/original/rnphle.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTMzNjE2OC8zMjA3OTgwMi5naWY=/original/agkNLw.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntmznje2oc8zmja3otgwmi5nawy=/original/agknlw.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQ1NTk1Ni8zMjg4NDA3OC5naWY=/original/D%2BoAiO.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntq1ntk1ni8zmjg4nda3oc5nawy=/original/d%2boaio.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQ1NjAzMy8zMjg4NDg0Ni5naWY=/original/EU%2F92R.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntq1njazmy8zmjg4ndg0ni5nawy=/original/eu%2f92r.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQ1OTkwOC8zMjkxMDQ3OC5naWY=/original/8qsjrS.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntq1otkwoc8zmjkxmdq3oc5nawy=/original/8qsjrs.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQ2NzE2OC8zMjk1OTQ3My5naWY=/original/Ifv3NE.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntq2nze2oc8zmjk1otq3my5nawy=/original/ifv3ne.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQ4MDc5Mi8zMzI2MjMxMS5naWY=/original/L19UzB.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntq4mdc5mi8zmzi2mjmxms5nawy=/original/l19uzb.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQ5NzI3OS8zMzE1NDg0OS5naWY=/original/xpsRS1.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntq5nzi3os8zmze1ndg0os5nawy=/original/xpsrs1.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQwNTUwNS8zMjU1NzQ1OC5naWY=/original/hddmra.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntqwntuwns8zmju1nzq1oc5nawy=/original/hddmra.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQxMjk5OC8zMjYwODkwMC5naWY=/original/dRzr7Z.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntqxmjk5oc8zmjywodkwmc5nawy=/original/drzr7z.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTQxMzM0NC8zMjYyNTczNy5qcGVn/original/HEeUlz.jpeg",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntqxmzm0nc8zmjyyntczny5qcgvn/original/heeulz.jpeg img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU0NjQ3MS8zMzQ4MDI4MS5naWY=/original/3%2FS3JG.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu0njq3ms8zmzq4mdi4ms5nawy=/original/3%2fs3jg.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1MDE1OS8zMzUwMjc1OC5naWY=/original/ftrdh7.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1mde1os8zmzuwmjc1oc5nawy=/original/ftrdh7.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1MjA3Ni8zMzUxNDYzMy5naWY=/original/srUPmQ.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1mja3ni8zmzuxndyzmy5nawy=/original/srupmq.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1NDIyOS8zMzUyOTY4Ny5naWY=/original/tYjSlS.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1ndiyos8zmzuyoty4ny5nawy=/original/tyjsls.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1NjE5MS8zMzU0MDQ3OS5naWY=/original/bEDvRI.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1nje5ms8zmzu0mdq3os5nawy=/original/bedvri.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1NjI5Ny8zMzU0MTEwNy5naWY=/original/hWCGnD.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1nji5ny8zmzu0mtewny5nawy=/original/hwcgnd.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1NjIxMy8zMzU0MDU2MS5naWY=/original/7Fg9jH.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1njixmy8zmzu0mdu2ms5nawy=/original/7fg9jh.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1NjMyOC8zMzU0MzUxMS5naWY=/original/T1S8NU.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1njmyoc8zmzu0mzuxms5nawy=/original/t1s8nu.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU1NjUwOS8zMzU0MjQ1My5naWY=/original/lxjDH9.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu1njuwos8zmzu0mjq1my5nawy=/original/lxjdh9.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU3MDExNC8zMzYyOTQ5NS5naWY=/original/OxvEYh.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu3mdexnc8zmzyyotq5ns5nawy=/original/oxveyh.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU3MDEyMi8zMzYyOTQ4My5naWY=/original/Mf6IE3.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu3mdeymi8zmzyyotq4my5nawy=/original/mf6ie3.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU4NTAzMC8zMzcyNTkxMi5naWY=/original/AEXUtR.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu4ntazmc8zmzcyntkxmi5nawy=/original/aexutr.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTU5MDY2MC8zMzc2MjEwNS5naWY=/original/O%2BAO0x.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntu5mdy2mc8zmzc2mjewns5nawy=/original/o%2bao0x.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTUyNzMxNi8zMzM1NTQ3Ni5naWY=/original/cCqBmu.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntuynzmxni8zmzm1ntq3ni5nawy=/original/ccqbmu.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTUzNDQ2OS8zMzQwMjgwMS5naWY=/original/AE6v1G.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntuzndq2os8zmzqwmjgwms5nawy=/original/ae6v1g.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTUzNDYxNS8zMzQwNDE0My5wbmc=/original/v2MazK.png",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntuzndyxns8zmzqwnde0my5wbmc=/original/v2mazk.png img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1hZ2UvNTUzOTgyNy8zMzQzODQ1MC5wbmc=/original/hoDHt9.png",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1hz2uvntuzotgyny8zmzqzodq1mc5wbmc=/original/hodht9.png img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1nLzI3ODYxNzMzLmdpZg==/original/ZsD8UZ.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1nlzi3odyxnzmzlmdpzg==/original/zsd8uz.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1nLzI3ODYyNDQ4LmdpZg==/original/2KYWel.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1nlzi3odyyndq4lmdpzg==/original/2kywel.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/source-tizwildin-entertainment-hub.html",
-      "url": "https://img.itch.zone/aW1nLzI3ODc2MDAyLmdpZg==/original/t3CMKy.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://img.itch.zone/aw1nlzi3odc2mdaylmdpzg==/original/t3cmky.gif img.itch.zone"
+      "url": "https://www.youtube.com/@gfgfvmhj",
+      "domain": "www.youtube.com",
+      "queryText": "tizwildinentertainmenthub docs/pages/source-tizwildin-entertainment-hub.html https://www.youtube.com/@gfgfvmhj www.youtube.com"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -34344,6 +34416,62 @@
       "url": "https://schema.org",
       "domain": "schema.org",
       "queryText": "tizwildinentertainmenthub docs/pages/itch-dark-city-rainy-industrial-night-city-backdrop.html https://schema.org schema.org"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/itch-void-relic-gate.html",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/itch-void-relic-gate.html https://garebear99.github.io/tizwildinentertainmenthub garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/itch-void-relic-gate.html",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/all-account-inventory.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/itch-void-relic-gate.html https://garebear99.github.io/tizwildinentertainmenthub/pages/all-account-inventory.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/itch-void-relic-gate.html",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-void-relic-gate.html",
+      "domain": "garebear99.github.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/itch-void-relic-gate.html https://garebear99.github.io/tizwildinentertainmenthub/pages/itch-void-relic-gate.html garebear99.github.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/itch-void-relic-gate.html",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/itch-void-relic-gate.html https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/itch-void-relic-gate.html",
+      "url": "https://img.itch.zone/aW1nLzM0MjE0NTIyLmdpZg==/original/rT5blu.gif",
+      "domain": "img.itch.zone",
+      "queryText": "tizwildinentertainmenthub docs/pages/itch-void-relic-gate.html https://img.itch.zone/aw1nlzm0mje0ntiylmdpzg==/original/rt5blu.gif img.itch.zone"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/itch-void-relic-gate.html",
+      "url": "https://img.itch.zone/aW1nLzM0MjE0NTMyLmdpZg==/original/45TNP1.gif",
+      "domain": "img.itch.zone",
+      "queryText": "tizwildinentertainmenthub docs/pages/itch-void-relic-gate.html https://img.itch.zone/aw1nlzm0mje0ntmylmdpzg==/original/45tnp1.gif img.itch.zone"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/itch-void-relic-gate.html",
+      "url": "https://schema.org",
+      "domain": "schema.org",
+      "queryText": "tizwildinentertainmenthub docs/pages/itch-void-relic-gate.html https://schema.org schema.org"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -41317,6 +41445,14 @@
       "repoId": "tizwildin-entertainment-hub",
       "repoName": "TizWildinEntertainmentHUB",
       "sourcePath": "docs/pages/all-account-inventory.html",
+      "url": "https://garebearproductionz.itch.io/void-relic-gate",
+      "domain": "garebearproductionz.itch.io",
+      "queryText": "tizwildinentertainmenthub docs/pages/all-account-inventory.html https://garebearproductionz.itch.io/void-relic-gate garebearproductionz.itch.io"
+    },
+    {
+      "repoId": "tizwildin-entertainment-hub",
+      "repoName": "TizWildinEntertainmentHUB",
+      "sourcePath": "docs/pages/all-account-inventory.html",
       "url": "https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop",
       "domain": "garebearproductionz.itch.io",
       "queryText": "tizwildinentertainmenthub docs/pages/all-account-inventory.html https://garebearproductionz.itch.io/wraith-necropolis-gate-backdrop garebearproductionz.itch.io"
@@ -41968,14 +42104,6 @@
       "url": "https://img.itch.zone/aW1nLzI3ODYxNzMzLmdpZg==/original/ZsD8UZ.gif",
       "domain": "img.itch.zone",
       "queryText": "tizwildinentertainmenthub docs/pages/all-account-inventory.html https://img.itch.zone/aw1nlzi3odyxnzmzlmdpzg==/original/zsd8uz.gif img.itch.zone"
-    },
-    {
-      "repoId": "tizwildin-entertainment-hub",
-      "repoName": "TizWildinEntertainmentHUB",
-      "sourcePath": "docs/pages/all-account-inventory.html",
-      "url": "https://img.itch.zone/aW1nLzI3ODYyNDQ4LmdpZg==/original/2KYWel.gif",
-      "domain": "img.itch.zone",
-      "queryText": "tizwildinentertainmenthub docs/pages/all-account-inventory.html https://img.itch.zone/aw1nlzi3odyyndq4lmdpzg==/original/2kywel.gif img.itch.zone"
     },
     {
       "repoId": "tizwildin-entertainment-hub",
@@ -51475,41 +51603,48 @@
     }
   ],
   "summary": {
-    "linkCount": 6434,
+    "linkCount": 6450,
     "domains": {
-      "garebearproductionz.itch.io": 1653,
-      "garebear99.github.io": 1601,
-      "github.com": 1115,
-      "img.itch.zone": 824,
+      "garebear99.github.io": 1620,
+      "garebearproductionz.itch.io": 1618,
+      "github.com": 1184,
+      "img.itch.zone": 740,
       "www.w3.org": 364,
-      "schema.org": 340,
+      "schema.org": 342,
+      "dev.to": 42,
+      "img.shields.io": 42,
       "nostr.band": 38,
-      "dev.to": 35,
       "image.nostr.build": 35,
       "www.threads.com": 34,
-      "img.shields.io": 32,
       "bsky.app": 30,
-      "127.0.0.1:8000": 28,
+      "127.0.0.1:8000": 29,
+      "www.facebook.com": 18,
+      "soundcloud.com": 16,
       "hive.blog": 16,
-      "www.facebook.com": 15,
-      "soundcloud.com": 14,
-      "ffm.bio": 13,
-      "example.local": 11,
-      "www.youtube.com": 10,
-      "testserver": 10,
+      "ffm.bio": 14,
+      "api.github.com": 11,
+      "www.youtube.com": 11,
+      "testserver": 11,
+      "example.local": 10,
+      "tizwildin-hub.admension.workers.dev": 9,
       "open.spotify.com": 9,
-      "api.github.com": 8,
-      "tizwildin-hub.admension.workers.dev": 8,
+      "itch.io": 8,
       "json-schema.org": 5,
-      "itch.io": 4,
+      "arc-ai-operator.admension.workers.dev": 4,
+      "capsule-render.vercel.app": 4,
       "www.sitemaps.org": 4,
       "www.contributor-covenant.org": 4,
       "api.soundcloud.com": 4,
-      "arc-ai-operator.admension.workers.dev": 3,
+      "pagead2.googlesyndication.com": 3,
+      "tizwildin-hub.admension.workers.dev`": 3,
       "raw.githubusercontent.com": 3,
-      "pagead2.googlesyndication.com": 2,
-      "tizwildin-hub.admension.workers.dev`": 2,
-      "capsule-render.vercel.app": 2,
+      "admension-api.admension.workers.dev": 2,
+      "botfortress-api.admension.workers.dev": 2,
+      "botfortress.admension.workers.dev": 2,
+      "rag-command-center-api.admension.workers.dev": 2,
+      "reporoster.com": 2,
+      "git.io": 2,
+      "i.imgur.com": 2,
       "w.soundcloud.com": 2,
       "garebearproductionz\\.itch\\.io": 2,
       "github\\.com": 2,
@@ -51523,13 +51658,6 @@
       "www.python.org": 2,
       "www.freedesktop.org": 2,
       "localhost": 2,
-      "admension-api.admension.workers.dev": 1,
-      "botfortress-api.admension.workers.dev": 1,
-      "botfortress.admension.workers.dev": 1,
-      "rag-command-center-api.admension.workers.dev": 1,
-      "reporoster.com": 1,
-      "git.io": 1,
-      "i.imgur.com": 1,
       "readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=6C7BBD&center=true&vCenter=true&width=840&lines=21+Plugin+Versions+%2B+The+HUB;Updater+%7C+Version+Controller+%7C+Downloader;Every+plugin+has+a+free+version+on+the+HUB;Payments+and+upgrades+live+inside+each+product": 1,
       "host": 1,
       "\u2026": 1,
@@ -51538,6 +51666,7 @@
       "garebear99.github.io`": 1,
       "muse.ai": 1,
       "localhost:8080": 1,
+      "readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=4000&amp;pause=1000&amp;color=6C7BBD&amp;center=true&amp;vCenter=true&amp;width=840&amp;lines=21+Plugin+Versions+%2B+The+HUB;Updater+%7C+Version+Controller+%7C+Downloader;Every+plugin+has+a+free+version+on+the+HUB;Payments+and+upgrades+live+inside+each+product": 1,
       "accounts.google.com": 1,
       "checkout.stripe.com": 1,
       "adssettings.google.com": 1,
