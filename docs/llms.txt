@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -439,12 +439,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- :3 Marker 6-Pack: Six animated face markers, led by a pink :3 cat, for your game UI. Official GareBearProductionz itch product ($0.67 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-colon3-marker-6-pack.html
-  Public URL: https://garebearproductionz.itch.io/colon3-marker-6-pack
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
 - A Devil's Game - Hellfire Arena Kit: Build your own devil's court - a complete side-view hell arena kit. Tileset, parallax backdrop, demon crowds, two empty thrones, full UI kit. Official GareBearProductionz itch product ($2.10 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-a-devils-game-hellfire-arena-kit.html
   Public URL: https://garebearproductionz.itch.io/a-devils-game-hellfire-arena-kit
@@ -751,7 +745,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Face Marker Emoji Emotes 6-Pack: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games. Official GareBearProductionz itch product ($0.80 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Face Marker Emotes — Full Pack 18: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games. Official GareBearProductionz itch product ($1.67 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-face-marker-pack-6.html
   Public URL: https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6
   GitHub: N/A
@@ -826,6 +820,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Glasses Marker 12-Pack: Animated glasses markers for your game Official GareBearProductionz itch product ($1.89 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-glasses-marker-12-pack.html
   Public URL: https://garebearproductionz.itch.io/glasses-marker-12-pack
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- Gooners Grove - Free Asset Pack: Maris the shark girl, Opal the octopus girl, Vera the crocodile girl. They transform when they're wet. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-gooners-grove.html
+  Public URL: https://garebearproductionz.itch.io/gooners-grove
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -931,6 +931,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: free, infernal, sprites, demon, pixel-art, itch, game-assets, garebearproductionz
 
+- Iron Coronation X Dark Domination: Iron Coronation X Dark Domination Official GareBearProductionz itch product (paid) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-iron-coronation-x-dark-domination.html
+  Public URL: https://garebearproductionz.itch.io/iron-coronation-x-dark-domination
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Japanese Dojo Tileset (FREE): A top-down 16x16 dojo tileset, 4 colours: tatami, shoji walls, doors, torii, sword rack, armour stand, walking student. Official GareBearProductionz itch product (FREE) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-japanese-dojo-tileset-free.html
   Public URL: https://garebearproductionz.itch.io/japanese-dojo-tileset-free
@@ -960,12 +966,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://garebearproductionz.itch.io/svg-icon-starter-kit-pipeline
   GitHub: N/A
   Tags: icons, svg, hell, starter-kit, live-fx, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle
-
-- Marker Emotes 6-Pack: Six animated emote markers for RPGs and adventure games Official GareBearProductionz itch product ($1 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-marker-emotes-6.html
-  Public URL: https://garebearproductionz.itch.io/distant-lands-marker-emotes-6
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
 
 - Minds Eye — Free Pack: 5 Eye Temple tracks — temple atmospheres, jungle pulse, aurora drift. Free music for games, streams, production. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-minds-eye-free-pack.html
@@ -1183,6 +1183,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- Skeleton Hands & Feet: Game-ready skeleton hand and foot pairs with named bones — BLEND + GLB Official GareBearProductionz itch product ($2.50) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-skeleton-hands-and-feet.html
+  Public URL: https://garebearproductionz.itch.io/skeleton-hands-and-feet
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Skully Asset Pack & Lightweight Canvas Engine Demo: Skully asset pack and lightweight vanilla canvas engine demo. Official GareBearProductionz itch product (paid) in the Games & Playable Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-skully-asset-pack-lightweight-canvas-engine-demo.html
   Public URL: https://garebearproductionz.itch.io/skully-asset-pack-lightweight-canvas-engine-demo
@@ -1278,6 +1284,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://garebearproductionz.itch.io/the-cathedral-of-madness-concept-pixel-art
   GitHub: N/A
   Tags: cathedral, concept, pixel-art, dark-fantasy, itch, game-assets, garebearproductionz
+
+- The Final Decree: Two-track original set by TizWildin — free game-ready OGG download. Official GareBearProductionz itch product (FREE / NYP) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-the-final-decree.html
+  Public URL: https://garebearproductionz.itch.io/the-final-decree
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
 
 - The Infina Dix Engine (Ultimate Free Dice Pack): Infina Dice - Ultimate Free Dice Pack Official GareBearProductionz itch product (Free) in the Weapons, Props & Devices line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-infina-dix-engine.html

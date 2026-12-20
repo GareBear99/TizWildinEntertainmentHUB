@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19",
-  "orphanCount": 56,
+  "generatedAt": "2026-12-20",
+  "orphanCount": 58,
   "note": "Pages present in docs/pages but not referenced by public-index.json or sitemap.xml. Safe to prune or convert to meta-refresh redirects once confirmed nothing external links to them.",
   "orphans": [
     "arc-source-spine-arc-core.html",
@@ -26,7 +26,9 @@
     "discovery-lists-and-public-routes-tizwildin-release-vault.html",
     "itch-arcanum-iii-vanta-abilities.html",
     "itch-coin-physics-pack-engine-kit-tripple-buffer-atomic-swap-hash-receipts.html",
+    "itch-colon3-marker-6-pack.html",
     "itch-cool-backdrop-layers-engine.html",
+    "itch-distant-lands-marker-emotes-6.html",
     "itch-elven-fantasy-gate-two-doors-3-pack.html",
     "itch-multi-layered-epic-free-svg-backdrop-static-scene.html",
     "tizwildin-audio-plugins-aether.html",
