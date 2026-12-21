@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "name": "TizWildin Entertainment HUB Public Link Index",
   "description": "Static crawler-friendly index of TizWildin audio, producer, public list, credibility, and ARC source-spine routes.",
   "owner": "GareBear99",
@@ -3849,8 +3849,8 @@
       "source_manifest": "all_items.json",
       "page_slug": "itch-distant-lands-face-marker-pack-6",
       "render_page": true,
-      "cover": "https://img.itch.zone/aW1nLzM0MzM1NTI3LmpwZw==/original/F0JRj4.jpg",
-      "animated": "https://img.itch.zone/aW1hZ2UvNTU1NjIxMy8zNDMzNDg3My5naWY=/original/63ET9k.gif",
+      "cover": "https://img.itch.zone/aW1nLzM0MzM1Njg5LmpwZw==/original/djas2o.jpg",
+      "animated": "https://img.itch.zone/aW1nLzM0MzYzNDEyLmdpZg==/original/pancQh.gif",
       "id": "itch-distant-lands-face-marker-pack-6",
       "page": "pages/itch-distant-lands-face-marker-pack-6.html",
       "pageUrl": "https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-face-marker-pack-6.html",
