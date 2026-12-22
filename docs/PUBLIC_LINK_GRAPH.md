@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-21
+Generated: 2026-12-22
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **280**
+- Total indexed records: **279**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -155,7 +155,6 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Devil Marker Pack (FREE)](pages/itch-distant-lands-devil-marker-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/distant-lands-devil-marker-pack | itch, game-assets, garebearproductionz |
 | [Distant Lands Marker 4-Pack](pages/itch-distant-lands-marker-pack-4.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/distant-lands-marker-pack-4 | itch, game-assets, garebearproductionz |
 | [DIVINITY — the Imperilator arms and the seven sins (FREE)](pages/itch-divinity-the-imperilator-arms-and-the-seven-sins.html) | Itch Asset Pack | https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins | itch, game-assets, garebearproductionz |
-| [Doge Shiba Marker 4-Pack](pages/itch-doge-shiba-marker-4-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/doge-shiba-marker-4-pack | itch, game-assets, garebearproductionz |
 | [Doom Style Ray Cast Engine & Asset Pack](pages/itch-doom-style-ray-trace-engine-asset-pack.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack | itch, game-assets, garebearproductionz, formula-a1-bundle |
 | [Elemental Wisp Sprite Pack](pages/itch-elemental-wisp-sprite-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elemental-wisp-sprite-pack | itch, game-assets, garebearproductionz |
 | [Elven Fantasy Gate 3-Pack](pages/itch-elven-fantasy-gate-3-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/elven-fantasy-gate-3-pack | itch, game-assets, garebearproductionz |
@@ -168,7 +167,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Eternal Dungeon — Volume II Part Two: System Cards (FREE)](pages/itch-eternal-dungeon-volume-ii-part-two-system-cards.html) | Itch Asset Pack | https://garebearproductionz.itch.io/eternal-dungeon-volume-ii-part-two-system-cards | itch, game-assets, garebearproductionz |
 | [Evil Eye Four Pack & Live SVG Animations](pages/itch-evil-eye-four-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/evil-eye-four-pack | evil-eye, svg, animation, icons, pixel-art, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [EZ GUI Menu Panels](pages/itch-menu-panels.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/menu-panels | itch, game-assets, garebearproductionz |
-| [Face Marker Emotes — Full Pack 18](pages/itch-distant-lands-face-marker-pack-6.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6 | itch, game-assets, garebearproductionz |
+| [Face Marker Emotes — Full Pack 22](pages/itch-distant-lands-face-marker-pack-6.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6 | itch, game-assets, garebearproductionz |
 | [Flags & Banners Collection — Vol 1](pages/itch-flags-banners-collection-vol-1.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/flags-banners-collection-vol-1 | itch, game-assets, garebearproductionz |
 | [Flags and Banners Collection — Vol. 2: Banner Themes](pages/itch-flags-and-banners-collection-vol-2-banner-themes.html) | Itch Asset Pack | https://garebearproductionz.itch.io/flags-and-banners-collection-vol-2-banner-themes | itch, game-assets, garebearproductionz |
 | [Flags and Banners Collection — Vol. 3: 197 Country Flags](pages/itch-flags-and-banners-collection-vol-3-country-flags.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/flags-and-banners-collection-vol-3-country-flags | itch, game-assets, garebearproductionz |

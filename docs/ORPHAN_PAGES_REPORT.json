@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21",
-  "orphanCount": 58,
+  "generatedAt": "2026-12-22",
+  "orphanCount": 59,
   "note": "Pages present in docs/pages but not referenced by public-index.json or sitemap.xml. Safe to prune or convert to meta-refresh redirects once confirmed nothing external links to them.",
   "orphans": [
     "arc-source-spine-arc-core.html",
@@ -29,6 +29,7 @@
     "itch-colon3-marker-6-pack.html",
     "itch-cool-backdrop-layers-engine.html",
     "itch-distant-lands-marker-emotes-6.html",
+    "itch-doge-shiba-marker-4-pack.html",
     "itch-elven-fantasy-gate-two-doors-3-pack.html",
     "itch-multi-layered-epic-free-svg-backdrop-static-scene.html",
     "tizwildin-audio-plugins-aether.html",
