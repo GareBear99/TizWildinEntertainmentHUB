@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-22
+Generated: 2026-12-23
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -469,6 +469,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: action-command, charge, formula, game-dev, itch, game-assets, garebearproductionz, formula-a1-bundle
 
+- All Crowds Complete: Arena + Pharaoh crowds plus operators: 1,150 spectators in 10 races + 26 animated operators Official GareBearProductionz itch product ($1.25 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-all-crowds-complete.html
+  Public URL: https://garebearproductionz.itch.io/all-crowds-complete
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Animated VFX UI Pack - 80+ Assets: 80 animated UI effects, 4-theme, Spectral, Blood, Bone, Holy Void, panels, buttons, bars, overlays, offline Asset Studio Official GareBearProductionz itch product ($3.37 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-animated-vfx-ui-pack-80-assets.html
   Public URL: https://garebearproductionz.itch.io/animated-vfx-ui-pack-80-assets
@@ -505,12 +511,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Arena Crowds Collection Vol 1 - 700 Assets: Arena Crowds Collection Vol 1 - 700 Assets Official GareBearProductionz itch product ($2.22 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-arena-crowds-collection.html
-  Public URL: https://garebearproductionz.itch.io/arena-crowds-collection
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
 - Avatar Generator — 2.4 Billion Succubus Combinations: Build your succubus. 2,419,200,000 combinations across 13 groups — scales, hair, horns, wings, eyes, outfits, tails. Play in browser Official GareBearProductionz itch product (paid) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-avatar-generator.html
   Public URL: https://garebearproductionz.itch.io/avatar-generator
@@ -535,37 +535,13 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Brick Floors Vol 4: Brick floors in six colors — parquet and paver patterns for rooms, levels, and scenery Official GareBearProductionz itch product ($1.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-floors-vol-4.html
-  Public URL: https://garebearproductionz.itch.io/brick-floors-vol-4
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
-- Brick Room Vol 5: Brick room walls, floors, and animated doors for rooms, levels, and scenery Official GareBearProductionz itch product ($2.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-room-vol-5.html
-  Public URL: https://garebearproductionz.itch.io/brick-room-vol-5
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
 - Brick Wall Border - Free Pixel Art Wall and Border: Free brick wall tile and ornate border from The Machine. One palette. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-border.html
   Public URL: https://garebearproductionz.itch.io/brick-wall-border
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Brick Wall Pack Vol 1: 12 brick wall variants with 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.34 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-1.html
-  Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-1
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
-- Brick Wall Pack Vol 2: Basketweave and Flemish brick walls in 6 colors — 24 tiles, 12 backgrounds, and border assets. Official GareBearProductionz itch product ($1.34 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-2.html
-  Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-2
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
-- Brick Wall Pack Vol 3: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery. Official GareBearProductionz itch product ($1.79 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Brick Wall Pack Complete Vol 1-5: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery. Official GareBearProductionz itch product ($1.57 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-brick-wall-pack-vol-3.html
   Public URL: https://garebearproductionz.itch.io/brick-wall-pack-vol-3
   GitHub: N/A
@@ -739,7 +715,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Face Marker Emotes — Full Pack 22: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games. Official GareBearProductionz itch product ($1.67 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
+- Face Marker Emotes — Full Pack 34: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games. Official GareBearProductionz itch product ($1.67 -33%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-distant-lands-face-marker-pack-6.html
   Public URL: https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6
   GitHub: N/A
@@ -808,12 +784,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Geometric Relic Ciphers: Four relics + advanced moving cipher. Gold podiums free demo. Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-geometric-relic-ciphers.html
   Public URL: https://garebearproductionz.itch.io/geometric-relic-ciphers
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
-- Glasses Marker 12-Pack: Animated glasses markers for your game Official GareBearProductionz itch product ($1.89 -55%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-glasses-marker-12-pack.html
-  Public URL: https://garebearproductionz.itch.io/glasses-marker-12-pack
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -1021,12 +991,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
-- Pharaoh's Sands Operators: 26 animated operators from the Pharaoh's Sands fleet: 22 crew + 4 UFO pilots, loops on transparent backgrounds. Official GareBearProductionz itch product ($1.25 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-pharaohs-sands-operators.html
-  Public URL: https://garebearproductionz.itch.io/pharaohs-sands-operators
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
 - Pharaoh's Sands Warriors: 20 mini desert soldiers: 5 roles x 4 teams, walk, spear, khopesh, bow and staff. Pixel art for your game. Official GareBearProductionz itch product ($2.49 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-pharaohs-sands-warriors.html
   Public URL: https://garebearproductionz.itch.io/pharaohs-sands-warriors
@@ -1036,12 +1000,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Pharaoh's Sands — Desert Sun Court Arena Kit: A desert sun-court arena kit: pharaoh king on his throne, bonus UFO fleet, jackal and mummy crowds, 77 tiles, UI kit. Official GareBearProductionz itch product ($4.20 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-pharaohs-sands-desert-sun-court-arena-kit.html
   Public URL: https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit
-  GitHub: N/A
-  Tags: itch, game-assets, garebearproductionz
-
-- Pharaoh’s Sands Crowds - 450 Assets: Pharaoh’s Sands Crowds - 450 Assets Official GareBearProductionz itch product ($2.22 -50%) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-pharaohs-sands-crowds.html
-  Public URL: https://garebearproductionz.itch.io/pharaohs-sands-crowds
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 

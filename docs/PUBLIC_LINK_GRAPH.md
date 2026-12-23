@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-22
+Generated: 2026-12-23
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **279**
+- Total indexed records: **272**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -122,23 +122,19 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [AAAA Layered Mountain Dynamic Sky Live Backdrop Engine](pages/itch-aaaa-layered-mountain-dynamic-sky-live-backdrop-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine | mountain, sky, backdrop, seeded, svg, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [AAAA Sprite Mutation & Continuity Engine & Exporter](pages/itch-sprite-color-effect-mutator-engine.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/sprite-color-effect-mutator-engine | sprite, mutation, continuity, exporter, vfx, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Action Command Charge Formula](pages/itch-action-command-charge-formula.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/action-command-charge-formula | action-command, charge, formula, game-dev, itch, game-assets, garebearproductionz, formula-a1-bundle |
+| [All Crowds Complete](pages/itch-all-crowds-complete.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/all-crowds-complete | itch, game-assets, garebearproductionz |
 | [Animated VFX UI Pack - 80+ Assets](pages/itch-animated-vfx-ui-pack-80-assets.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/animated-vfx-ui-pack-80-assets | itch, game-assets, garebearproductionz |
 | [Anime + UwU Marker 8-Pack](pages/itch-anime-uwu-marker-8-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/anime-uwu-marker-8-pack | itch, game-assets, garebearproductionz |
 | [Any Image to Pixel SVG Converter (Only 1 FREE)](pages/itch-any-image-to-pixel-svg-converter.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/any-image-to-pixel-svg-converter | free, converter, pixel, svg, image, itch, game-assets, garebearproductionz |
 | [Arcanum I - Part 1— Animated Pixel Spell Effects (75 effects, 1,200 frames)](pages/itch-arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames | itch, game-assets, garebearproductionz |
 | [Arcanum I - Part 2 — Animated Pixel Spell Abilities (23 spells, 752 frames)](pages/itch-arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames | itch, game-assets, garebearproductionz |
 | [Arcanum I - Part 3 — Animated Full-Screen VFX Overlays (30 screens, 960 frames)](pages/itch-arcanum-i-part-3-animated-full-screen-vfx-overlays-30-screens-960-frames.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/arcanum-i-part-3-animated-full-screen-vfx-overlays-30-screens-960-frames | itch, game-assets, garebearproductionz |
-| [Arena Crowds Collection Vol 1 - 700 Assets](pages/itch-arena-crowds-collection.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/arena-crowds-collection | itch, game-assets, garebearproductionz |
 | [Avatar Generator — 2.4 Billion Succubus Combinations](pages/itch-avatar-generator.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/avatar-generator | itch, game-assets, garebearproductionz |
 | [Black & Red Dice SVG & PNG 2D-3D Export Engine](pages/itch-black-red-dice-svg-png-export-engine.html) | Itch Asset Pack | https://garebearproductionz.itch.io/black-red-dice-svg-png-export-engine | itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Blood Bound by Pixel Scythe & SVG (FREE)](pages/itch-blood-bound-scythe-svg-free.html) | Itch Asset Pack | https://garebearproductionz.itch.io/blood-bound-scythe-svg-free | free, scythe, weapon, svg, pixel-art, itch, game-assets, garebearproductionz |
 | [Boss Backgrounds — Free Pack](pages/itch-boss-backgrounds-free-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/boss-backgrounds-free-pack | itch, game-assets, garebearproductionz |
-| [Brick Floors Vol 4](pages/itch-brick-floors-vol-4.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-floors-vol-4 | itch, game-assets, garebearproductionz |
-| [Brick Room Vol 5](pages/itch-brick-room-vol-5.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-room-vol-5 | itch, game-assets, garebearproductionz |
 | [Brick Wall Border - Free Pixel Art Wall and Border](pages/itch-brick-wall-border.html) | Itch Asset Pack | https://garebearproductionz.itch.io/brick-wall-border | itch, game-assets, garebearproductionz |
-| [Brick Wall Pack Vol 1](pages/itch-brick-wall-pack-vol-1.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-wall-pack-vol-1 | itch, game-assets, garebearproductionz |
-| [Brick Wall Pack Vol 2](pages/itch-brick-wall-pack-vol-2.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-wall-pack-vol-2 | itch, game-assets, garebearproductionz |
-| [Brick Wall Pack Vol 3](pages/itch-brick-wall-pack-vol-3.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-wall-pack-vol-3 | itch, game-assets, garebearproductionz |
+| [Brick Wall Pack Complete Vol 1-5](pages/itch-brick-wall-pack-vol-3.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/brick-wall-pack-vol-3 | itch, game-assets, garebearproductionz |
 | [Cash Cloud Sprite Pack (FREE)](pages/itch-cash-cloud.html) | Itch Asset Pack | https://garebearproductionz.itch.io/cash-cloud | itch, game-assets, garebearproductionz |
 | [Chaos Arcanum Part 1 - Blood FX & More](pages/itch-ichor-glyph.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/ichor-glyph | itch, game-assets, garebearproductionz |
 | [Cinder Wastes - 283 Assets](pages/itch-cinder-wastes.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/cinder-wastes | itch, game-assets, garebearproductionz |
@@ -167,7 +163,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Eternal Dungeon — Volume II Part Two: System Cards (FREE)](pages/itch-eternal-dungeon-volume-ii-part-two-system-cards.html) | Itch Asset Pack | https://garebearproductionz.itch.io/eternal-dungeon-volume-ii-part-two-system-cards | itch, game-assets, garebearproductionz |
 | [Evil Eye Four Pack & Live SVG Animations](pages/itch-evil-eye-four-pack.html) | Itch Asset Pack | https://garebearproductionz.itch.io/evil-eye-four-pack | evil-eye, svg, animation, icons, pixel-art, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [EZ GUI Menu Panels](pages/itch-menu-panels.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/menu-panels | itch, game-assets, garebearproductionz |
-| [Face Marker Emotes — Full Pack 22](pages/itch-distant-lands-face-marker-pack-6.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6 | itch, game-assets, garebearproductionz |
+| [Face Marker Emotes — Full Pack 34](pages/itch-distant-lands-face-marker-pack-6.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6 | itch, game-assets, garebearproductionz |
 | [Flags & Banners Collection — Vol 1](pages/itch-flags-banners-collection-vol-1.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/flags-banners-collection-vol-1 | itch, game-assets, garebearproductionz |
 | [Flags and Banners Collection — Vol. 2: Banner Themes](pages/itch-flags-and-banners-collection-vol-2-banner-themes.html) | Itch Asset Pack | https://garebearproductionz.itch.io/flags-and-banners-collection-vol-2-banner-themes | itch, game-assets, garebearproductionz |
 | [Flags and Banners Collection — Vol. 3: 197 Country Flags](pages/itch-flags-and-banners-collection-vol-3-country-flags.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/flags-and-banners-collection-vol-3-country-flags | itch, game-assets, garebearproductionz |
@@ -179,7 +175,6 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [FrostFall - Christmas Elves](pages/itch-frostfall-christmas-elves.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/frostfall-christmas-elves | itch, game-assets, garebearproductionz |
 | [GENERATOR: RIFT ASCENT — Infinite Heat](pages/itch-generator-rift-ascent-infinite-heat.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat | itch, game-assets, garebearproductionz |
 | [Geometric Relic Ciphers](pages/itch-geometric-relic-ciphers.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/geometric-relic-ciphers | itch, game-assets, garebearproductionz |
-| [Glasses Marker 12-Pack](pages/itch-glasses-marker-12-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/glasses-marker-12-pack | itch, game-assets, garebearproductionz |
 | [Gooners Grove - Free Asset Pack](pages/itch-gooners-grove.html) | Itch Asset Pack | https://garebearproductionz.itch.io/gooners-grove | itch, game-assets, garebearproductionz |
 | [Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays](pages/itch-gossamer-pixel-cobwebs-corner-webs-screen-overlays.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/gossamer-pixel-cobwebs-corner-webs-screen-overlays | itch, game-assets, garebearproductionz |
 | [GW3 Style 2D Projected 3D Grid World Synth Engine (Free)](pages/itch-gw3-style-2d-projected-3d-grid-world-engine.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/gw3-style-2d-projected-3d-grid-world-engine | free, grid, engine, 2d, 3d, itch, game-assets, garebearproductionz |
@@ -214,10 +209,8 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [Orerry Solar System Pack - Live VFX Animations + Scale Accuracy & Tilt](pages/itch-orerry-solar-system-pack.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/orerry-solar-system-pack | itch, game-assets, garebearproductionz |
 | [Palm Primal — Pygmy Tribes Arena Kit](pages/itch-palm-primal-pygmy-tribes-arena-kit.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/palm-primal-pygmy-tribes-arena-kit | itch, game-assets, garebearproductionz |
 | [Pharaoh's Sands Bundle — Oasis Tilemap + Wasteland Add-On](pages/itch-pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on | itch, game-assets, garebearproductionz |
-| [Pharaoh's Sands Operators](pages/itch-pharaohs-sands-operators.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/pharaohs-sands-operators | itch, game-assets, garebearproductionz |
 | [Pharaoh's Sands Warriors](pages/itch-pharaohs-sands-warriors.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/pharaohs-sands-warriors | itch, game-assets, garebearproductionz |
 | [Pharaoh's Sands — Desert Sun Court Arena Kit](pages/itch-pharaohs-sands-desert-sun-court-arena-kit.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit | itch, game-assets, garebearproductionz |
-| [Pharaoh’s Sands Crowds - 450 Assets](pages/itch-pharaohs-sands-crowds.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/pharaohs-sands-crowds | itch, game-assets, garebearproductionz |
 | [Pixel Abyssal Teleportation Device](pages/itch-pixel-abyssal-teleporter.html) | Itch Asset Pack | https://garebearproductionz.itch.io/pixel-abyssal-teleporter | teleporter, abyssal, pedestal, pixel-art, prop, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Pixel Blood & Bone Demon Scythe + SVG (FREE)](pages/itch-blood-bone-scythe.html) | Itch Asset Pack | https://garebearproductionz.itch.io/blood-bone-scythe | free, scythe, demon, weapon, svg, itch, game-assets, garebearproductionz |
 | [Pixel Elemental Velocity Weight Physics 2.5D Quake Hammer (FREE Thor Engine)](pages/itch-pixel-velocity-weight-physics-quake-hammer.html) | Itch Asset Pack | https://garebearproductionz.itch.io/pixel-velocity-weight-physics-quake-hammer | free, hammer, physics, 2d, 2.5d, itch, game-assets, garebearproductionz |

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T16:50:54Z",
+  "generatedAt": "2026-12-23T16:41:35Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 170,
-  "itemsWritten": 170,
-  "mediaReadyItems": 170,
+  "itemsParsed": 163,
+  "itemsWritten": 163,
+  "mediaReadyItems": 163,
   "detailStatus": [
     {
       "slug": "the-final-decree",
@@ -47,10 +47,6 @@
     },
     {
       "slug": "the-reef-code",
-      "status": "ok"
-    },
-    {
-      "slug": "glasses-marker-12-pack",
       "status": "ok"
     },
     {
@@ -122,23 +118,7 @@
       "status": "ok"
     },
     {
-      "slug": "brick-room-vol-5",
-      "status": "ok"
-    },
-    {
-      "slug": "brick-floors-vol-4",
-      "status": "ok"
-    },
-    {
       "slug": "brick-wall-pack-vol-3",
-      "status": "ok"
-    },
-    {
-      "slug": "brick-wall-pack-vol-2",
-      "status": "ok"
-    },
-    {
-      "slug": "brick-wall-pack-vol-1",
       "status": "ok"
     },
     {
@@ -286,15 +266,7 @@
       "status": "ok"
     },
     {
-      "slug": "pharaohs-sands-operators",
-      "status": "ok"
-    },
-    {
-      "slug": "pharaohs-sands-crowds",
-      "status": "ok"
-    },
-    {
-      "slug": "arena-crowds-collection",
+      "slug": "all-crowds-complete",
       "status": "ok"
     },
     {
@@ -687,10 +659,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 309,
-    "liveUrls": 309,
+    "checkedUrls": 295,
+    "liveUrls": 295,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 446,
+    "deadCandidatesSkippedDuringEnrich": 436,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
