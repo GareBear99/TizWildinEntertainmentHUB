@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-24
+Generated: 2026-12-25
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **272**
+- Total indexed records: **275**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -175,6 +175,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [FrostFall - Christmas Elves](pages/itch-frostfall-christmas-elves.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/frostfall-christmas-elves | itch, game-assets, garebearproductionz |
 | [GENERATOR: RIFT ASCENT — Infinite Heat](pages/itch-generator-rift-ascent-infinite-heat.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat | itch, game-assets, garebearproductionz |
 | [Geometric Relic Ciphers](pages/itch-geometric-relic-ciphers.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/geometric-relic-ciphers | itch, game-assets, garebearproductionz |
+| [GlueMaid Lite — Free Zero-Latency Bus Glue Compressor](pages/itch-gluemaid-lite.html) | Itch Asset Pack | https://garebearproductionz.itch.io/gluemaid-lite | itch, game-assets, garebearproductionz |
 | [Gooners Grove - Free Asset Pack](pages/itch-gooners-grove.html) | Itch Asset Pack | https://garebearproductionz.itch.io/gooners-grove | itch, game-assets, garebearproductionz |
 | [Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays](pages/itch-gossamer-pixel-cobwebs-corner-webs-screen-overlays.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/gossamer-pixel-cobwebs-corner-webs-screen-overlays | itch, game-assets, garebearproductionz |
 | [GW3 Style 2D Projected 3D Grid World Synth Engine (Free)](pages/itch-gw3-style-2d-projected-3d-grid-world-engine.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/gw3-style-2d-projected-3d-grid-world-engine | free, grid, engine, 2d, 3d, itch, game-assets, garebearproductionz |
@@ -239,6 +240,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [SLAGWORKS: CinderHaul - 6 Map Animated Tileset 1,910 Sprites](pages/itch-slagworks-cinderhaul-6-map-animated-tileset.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/slagworks-cinderhaul-6-map-animated-tileset | itch, game-assets, garebearproductionz |
 | [SLAGWORKS: Spectral Carnage Sewer Deck (FREE)](pages/itch-spectral-carnage-sewers-free-tileset-map.html) | Itch Asset Pack | https://garebearproductionz.itch.io/spectral-carnage-sewers-free-tileset-map | itch, game-assets, garebearproductionz |
 | [Slash FX 101 (FREE)](pages/itch-slash-fx-101.html) | Itch Asset Pack | https://garebearproductionz.itch.io/slash-fx-101 | itch, game-assets, garebearproductionz |
+| [SpaceMaid — Free Algorithmic Reverb for macOS (VST3 / AU / Standalone)](pages/itch-spacemaid.html) | Itch Asset Pack | https://garebearproductionz.itch.io/spacemaid | itch, game-assets, garebearproductionz |
 | [Spectral Icon SVG Pipeline Kit](pages/itch-spectral-icon-svg-pipeline-kit.html) | Itch Asset Pack | https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit | icons, spectral, svg, pipeline, ui, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Sphinx Pyramid Activation Layered Live Animated Map Backdrop](pages/itch-sphinx-activation-layered-live-map.html) | Itch Asset Pack | https://garebearproductionz.itch.io/sphinx-activation-layered-live-map | sphinx, pyramid, backdrop, svg, ritual, tilemap, itch, game-assets, garebearproductionz, formula-a1-bundle, live-svg-fx-bundle |
 | [Static Atmos - PDF Demo 'Wraith Eternal' Comic](pages/itch-static-atmos.html) | Itch Asset Pack | https://garebearproductionz.itch.io/static-atmos | wraith, comic, pdf, atmos, music, itch, game-assets, garebearproductionz |
@@ -321,6 +323,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [ProEQ8](pages/proeq8.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/FreeEQ8 | VST3, AU, flagship, audio-plugin, music-production |
 | [RiftWave Suite](pages/riftwave-suite.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/RiftWaveSuite_RiftSynth_WaveForm_Lite | VST3, AU, sound_design, audio-plugin, music-production |
 | [SpaceMaid](pages/spacemaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/SpaceMaid | VST3, AU, maid_suite, audio-plugin, music-production |
+| [Universal Audio Analyzer](pages/universal-audio-analyzer.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/Universal-Audio-Analyzer | Web, flagship, audio-plugin, music-production |
 | [VF-PlexLab](pages/vf-plexlab.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/VF-PlexLab | VST3, AU, experimental, audio-plugin, music-production |
 | [WhisperGate](pages/whispergate.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/WhisperGate_Free-JUCE-Plugin | VST3, AU, experimental, audio-plugin, music-production |
 | [WURP](pages/wurp.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/WURP_Toxic-Motion-Engine_JUCE | VST3, AU, experimental, audio-plugin, music-production |

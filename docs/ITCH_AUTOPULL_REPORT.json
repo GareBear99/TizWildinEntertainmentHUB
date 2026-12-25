@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-24T16:32:10Z",
+  "generatedAt": "2026-12-25T16:37:18Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 163,
-  "itemsWritten": 163,
-  "mediaReadyItems": 163,
+  "itemsParsed": 165,
+  "itemsWritten": 165,
+  "mediaReadyItems": 165,
   "detailStatus": [
+    {
+      "slug": "freeeq8-most-advanced-free-eq-opensource",
+      "status": "ok"
+    },
+    {
+      "slug": "spacemaid",
+      "status": "ok"
+    },
+    {
+      "slug": "gluemaid-lite",
+      "status": "ok"
+    },
     {
       "slug": "the-final-decree",
       "status": "ok"
@@ -550,10 +562,6 @@
       "status": "ok"
     },
     {
-      "slug": "freeeq8-most-advanced-free-eq-opensource",
-      "status": "ok"
-    },
-    {
       "slug": "any-image-to-pixel-svg-converter",
       "status": "ok"
     },
@@ -659,10 +667,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 295,
-    "liveUrls": 295,
+    "checkedUrls": 299,
+    "liveUrls": 299,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 436,
+    "deadCandidatesSkippedDuringEnrich": 437,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0

@@ -1,6 +1,6 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-24
+Generated: 2026-12-25
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
@@ -649,7 +649,7 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz, formula-a1-bundle
 
-- Elemental Wisp Sprite Pack: 8 elemental wisps, Graveglow, Nightveil, Bloodwick and more - 96 animation sets, 832 frames, 48 abilities, Wisp Studio. Official GareBearProductionz itch product ($1.49 -55%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
+- Elemental Wisp Sprite Pack: 8 elemental wisps, Graveglow, Nightveil, Bloodwick and more - 96 animation sets, 832 frames, 48 abilities, Wisp Studio. Official GareBearProductionz itch product ($2.49 -55%) in the Sprites & Character Packs line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-elemental-wisp-sprite-pack.html
   Public URL: https://garebearproductionz.itch.io/elemental-wisp-sprite-pack
   GitHub: N/A
@@ -784,6 +784,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
 - Geometric Relic Ciphers: Four relics + advanced moving cipher. Gold podiums free demo. Official GareBearProductionz itch product ($1) in the Game Tools & Metadata Engines line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-geometric-relic-ciphers.html
   Public URL: https://garebearproductionz.itch.io/geometric-relic-ciphers
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
+- GlueMaid Lite — Free Zero-Latency Bus Glue Compressor: Free macro bus glue compressor for macOS, Windows and Linux. One Glue knob, 0 samples latency. VST3 / AU / Standalone. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-gluemaid-lite.html
+  Public URL: https://garebearproductionz.itch.io/gluemaid-lite
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
@@ -1171,6 +1177,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: itch, game-assets, garebearproductionz
 
+- SpaceMaid — Free Algorithmic Reverb for macOS (VST3 / AU / Standalone): Free algorithmic reverb for macOS — dry clean, colour on wet tail only, zero reported latency. VST3 / AU / Standalone. Official GareBearProductionz itch product (Free) in the Free Samples & Lead Magnets line; checkout and downloads happen on the official itch page.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-spacemaid.html
+  Public URL: https://garebearproductionz.itch.io/spacemaid
+  GitHub: N/A
+  Tags: itch, game-assets, garebearproductionz
+
 - Spectral Icon SVG Pipeline Kit: Spectral SVG icon pipeline kit for ghost/realm UI assets. Official GareBearProductionz itch product ($2.23 -33%) in the Icons, Sigils & Covenant FX line; checkout and downloads happen on the official itch page.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/itch-spectral-icon-svg-pipeline-kit.html
   Public URL: https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit
@@ -1550,6 +1562,12 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   Public URL: https://github.com/GareBear99/SpaceMaid
   GitHub: https://github.com/GareBear99/SpaceMaid
   Tags: VST3, AU, maid_suite, audio-plugin, music-production
+
+- Universal Audio Analyzer: Free local browser audio analyzer and lightweight stem splitter: BPM, key, Camelot, energy scores, downloadable WAV stems. No uploads, no account. Key is an estimate with relative-minor ambiguity; splitter is mid/side plus band splitting, not neural separation.
+  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/universal-audio-analyzer.html
+  Public URL: https://github.com/GareBear99/Universal-Audio-Analyzer
+  GitHub: https://github.com/GareBear99/Universal-Audio-Analyzer
+  Tags: Web, flagship, audio-plugin, music-production
 
 - VF-PlexLab: VocalForge PersonaPlex Lab — JUCE plugin + local backend + HTML tester around NVIDIA PersonaPlex for voice-conditioned vocal asset generation, spoken hooks, whispers, chants, and sample-pack export.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/vf-plexlab.html
