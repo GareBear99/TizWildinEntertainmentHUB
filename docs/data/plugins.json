@@ -116,7 +116,7 @@
     {
       "id": "bassmaid",
       "name": "BassMaid",
-      "description": "Bass enhancement and low-end processing toolkit.",
+      "description": "Bass enhancement and low-end processing toolkit. In development (~25% per Gary, 2026-12-25), nothing published; Gary ear/Ableton gate.",
       "category": "maid_suite",
       "repo": "BassMaid",
       "stars": 7,
@@ -125,7 +125,7 @@
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "spacemaid",
@@ -172,7 +172,7 @@
     {
       "id": "chainmaid",
       "name": "ChainMaid",
-      "description": "Sidechain plugin — clean sidechain ducking and pumping effects for EDM, trap, and mix engineering.",
+      "description": "Chain utility + Curve/Comp/Space sidechain engine. Spec/DSP prototype only (2026-12-25), visual design rejected, nothing published.",
       "category": "maid_suite",
       "repo": "ChainMaid",
       "stars": 4,
@@ -181,7 +181,7 @@
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "multimaid",
