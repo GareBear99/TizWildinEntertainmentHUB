@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **275**
+- Total indexed records: **276**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -175,7 +175,8 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [FrostFall - Christmas Elves](pages/itch-frostfall-christmas-elves.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/frostfall-christmas-elves | itch, game-assets, garebearproductionz |
 | [GENERATOR: RIFT ASCENT — Infinite Heat](pages/itch-generator-rift-ascent-infinite-heat.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat | itch, game-assets, garebearproductionz |
 | [Geometric Relic Ciphers](pages/itch-geometric-relic-ciphers.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/geometric-relic-ciphers | itch, game-assets, garebearproductionz |
-| [GlueMaid Lite — Free Zero-Latency Bus Glue Compressor](pages/itch-gluemaid-lite.html) | Itch Asset Pack | https://garebearproductionz.itch.io/gluemaid-lite | itch, game-assets, garebearproductionz |
+| [Gilded City - Night Skyline, Railway and Bullet Train | Pixel Art Parallax City Backdrop + Separate Skyscraper Sprites](pages/itch-gilded-city-night-skyline-railway-and-bullet-train.html) | Itch Asset Pack | https://garebearproductionz.itch.io/gilded-city-night-skyline-railway-and-bullet-train | itch, game-assets, garebearproductionz |
+| [GlueMaid Lite — Free Zero-Latency Bus Glue Compressor by TizWildin](pages/itch-gluemaid-lite.html) | Itch Asset Pack | https://garebearproductionz.itch.io/gluemaid-lite | itch, game-assets, garebearproductionz |
 | [Gooners Grove - Free Asset Pack](pages/itch-gooners-grove.html) | Itch Asset Pack | https://garebearproductionz.itch.io/gooners-grove | itch, game-assets, garebearproductionz |
 | [Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays](pages/itch-gossamer-pixel-cobwebs-corner-webs-screen-overlays.html) | Itch Game Tool / Formula | https://garebearproductionz.itch.io/gossamer-pixel-cobwebs-corner-webs-screen-overlays | itch, game-assets, garebearproductionz |
 | [GW3 Style 2D Projected 3D Grid World Synth Engine (Free)](pages/itch-gw3-style-2d-projected-3d-grid-world-engine.html) | Itch Playable Game / Engine | https://garebearproductionz.itch.io/gw3-style-2d-projected-3d-grid-world-engine | free, grid, engine, 2d, 3d, itch, game-assets, garebearproductionz |

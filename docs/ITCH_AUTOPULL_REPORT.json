@@ -1,10 +1,14 @@
 {
-  "generatedAt": "2026-12-25T16:37:18Z",
+  "generatedAt": "2026-12-26T15:45:24Z",
   "profileUrl": "https://garebearproductionz.itch.io/",
-  "itemsParsed": 165,
-  "itemsWritten": 165,
-  "mediaReadyItems": 165,
+  "itemsParsed": 166,
+  "itemsWritten": 166,
+  "mediaReadyItems": 166,
   "detailStatus": [
+    {
+      "slug": "gilded-city-night-skyline-railway-and-bullet-train",
+      "status": "ok"
+    },
     {
       "slug": "freeeq8-most-advanced-free-eq-opensource",
       "status": "ok"
@@ -667,10 +671,10 @@
     }
   ],
   "mediaVerification": {
-    "checkedUrls": 299,
-    "liveUrls": 299,
+    "checkedUrls": 301,
+    "liveUrls": 301,
     "deadUrlsBeforeRepair": 0,
-    "deadCandidatesSkippedDuringEnrich": 437,
+    "deadCandidatesSkippedDuringEnrich": 443,
     "repairedCount": 0,
     "unresolvedCount": 0,
     "unverifiedUrls": 0
