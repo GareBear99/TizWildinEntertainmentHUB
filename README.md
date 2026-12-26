@@ -123,7 +123,7 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | [**FreeEQ8**](https://github.com/GareBear99/FreeEQ8) | 8-band parametric EQ — dynamic EQ, linear phase, match EQ, M/S, spectrum analyzer | ✅ Production |
 | [**ProEQ8**](https://github.com/GareBear99/FreeEQ8) | Commercial 24-band parametric EQ — the pro companion to FreeEQ8. Checkout coming soon. | ⚠️ Beta |
 | [**FreeVox8**](https://github.com/GareBear99/FreeVox8) | Spectral vocoder, ghost-resynthesis, and dynamic masking plugin | ⚠️ Beta |
-| [**Therum**](https://github.com/GareBear99/Therum_JUCE-Plugin) | Free flagship wavetable synthesizer — v1.0.0 alpha, macOS/Windows/Linux, [DOWNLOAD NOW](https://github.com/GareBear99/Therum_JUCE-Plugin/releases/tag/v1.0.0) | ⚠️ Alpha |
+| [**Therum**](https://github.com/GareBear99/Therum_JUCE-Plugin) | Free wavetable synthesizer — in development | 🚧 Dev |
 
 ## 🎹 Instruments
 

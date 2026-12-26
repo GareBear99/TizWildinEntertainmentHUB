@@ -8,8 +8,7 @@
         "freeeq8",
         "proeq8",
         "freevox8",
-        "therum",
-        "universal-audio-analyzer"
+        "therum"
       ]
     },
     {
@@ -378,28 +377,9 @@
       "repo": "Therum_JUCE-Plugin",
       "formats": [
         "VST3",
-        "AU",
-        "Standalone"
+        "AU"
       ],
-      "developmentStage": "beta"
-    },
-    {
-      "productId": "universal-audio-analyzer",
-      "displayName": "Universal Audio Analyzer",
-      "groupId": "flagship",
-      "edition": "free",
-      "licenseClass": "FREE_OPEN",
-      "status": "source_ready",
-      "includedInOwnsEveryVST": false,
-      "priceModel": "free",
-      "freeVersionAvailable": true,
-      "paymentSurface": "in_product",
-      "distributionMode": "release_or_source",
-      "repo": "Universal-Audio-Analyzer",
-      "formats": [
-        "Web"
-      ],
-      "developmentStage": "production"
+      "developmentStage": "dev"
     },
     {
       "productId": "riftwavesuite",
