@@ -278,16 +278,19 @@
     {
       "id": "therum",
       "name": "Therum",
-      "description": "Free wavetable synthesizer with visual waveform editing and modulation — in development.",
+      "description": "Free flagship wavetable synthesizer — v1.0.0 alpha for macOS, Windows and Linux, Living Reactor add-on, zero latency, no activation.",
       "category": "flagship",
       "repo": "Therum_JUCE-Plugin",
-      "stars": 5,
+      "stars": 6,
       "license": "FREE",
       "formats": [
         "VST3",
-        "AU"
+        "AU",
+        "Standalone"
       ],
-      "status": "dev"
+      "status": "beta",
+      "releaseUrl": "https://github.com/GareBear99/Therum_JUCE-Plugin/releases/tag/v1.0.0",
+      "image": "assets/plugins/therum.png"
     },
     {
       "id": "riftwavesuite",

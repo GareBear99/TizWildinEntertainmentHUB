@@ -377,9 +377,10 @@
       "repo": "Therum_JUCE-Plugin",
       "formats": [
         "VST3",
-        "AU"
+        "AU",
+        "Standalone"
       ],
-      "developmentStage": "dev"
+      "developmentStage": "beta"
     },
     {
       "productId": "riftwavesuite",
