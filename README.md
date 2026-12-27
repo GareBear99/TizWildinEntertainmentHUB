@@ -123,7 +123,6 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | [**FreeEQ8**](https://github.com/GareBear99/FreeEQ8) | 8-band parametric EQ — dynamic EQ, linear phase, match EQ, M/S, spectrum analyzer | ✅ Production |
 | [**ProEQ8**](https://github.com/GareBear99/FreeEQ8) | Commercial 24-band parametric EQ — the pro companion to FreeEQ8. Checkout coming soon. | ⚠️ Beta |
 | [**FreeVox8**](https://github.com/GareBear99/FreeVox8) | Spectral vocoder, ghost-resynthesis, and dynamic masking plugin | ⚠️ Beta |
-| [**Therum**](https://github.com/GareBear99/Therum_JUCE-Plugin) | Free flagship wavetable synthesizer — v1.0.0 alpha, macOS/Windows/Linux, [DOWNLOAD NOW](https://github.com/GareBear99/Therum_JUCE-Plugin/releases/tag/v1.0.0) | ⚠️ Alpha |
 
 ## 🎹 Instruments
 
@@ -131,18 +130,19 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 |--------|-------------|--------|
 | [**Instrudio**](https://github.com/GareBear99/Instrudio) | 10 fully playable instruments — cross-platform instrument ecosystem | ⚠️ Beta |
 | [**XyloCore**](https://github.com/GareBear99/XyloCore) | Playable xylophone / tuned-percussion instrument with velocity-mapped samples | ⚠️ Beta |
+| [**Therum**](https://github.com/GareBear99/Therum_JUCE-Plugin) | Free wavetable synthesizer — v1.0.0 alpha, macOS/Windows/Linux, [DOWNLOAD NOW](https://github.com/GareBear99/Therum_JUCE-Plugin/releases/tag/v1.0.0) | ⚠️ Alpha |
 
 ## 🧹 Maid Suite
 
 | Plugin | Description | Status |
 |--------|-------------|--------|
-| [**BassMaid**](https://github.com/GareBear99/BassMaid) | Bass enhancement and low-end processing | ✅ Production |
-| [**SpaceMaid**](https://github.com/GareBear99/SpaceMaid) | Spatial audio — depth, width, reverb | ✅ Production |
-| [**GlueMaid**](https://github.com/GareBear99/GlueMaid) | Mix bus glue and cohesion | ✅ Production |
+| [**BassMaid**](https://github.com/GareBear99/BassMaid) | Bass enhancement and low-end processing — in development (~25%), nothing published | 🚧 Dev |
+| [**SpaceMaid**](https://github.com/GareBear99/SpaceMaid) | Spatial reverb — v1.0.2-alpha macOS-only, [$0-or-donate on itch](https://garebearproductionz.itch.io/spacemaid), [website](https://garebear99.github.io/SpaceMaid/) | ⚠️ Alpha |
+| [**GlueMaid Lite**](https://garebearproductionz.itch.io/gluemaid-lite) | Mix bus glue and cohesion — 1.0.0 Alpha, all platforms (AU macOS only), free | ⚠️ Alpha |
 | [**MixMaid**](https://github.com/GareBear99/MixMaid) | Spectral balance and mix correction | ✅ Production |
 | [**MultiMaid**](https://github.com/GareBear99/MultiMaid) | Focused multiband dynamics, non-overlapping with the rest of the Maid suite | ⚠️ Beta |
 | [**MeterMaid**](https://github.com/GareBear99/MeterMaid) | ITU-R BS.1770-4 / EBU R128 mastering & metering suite with an octagonal target radar | ⚠️ Beta |
-| [**ChainMaid**](https://github.com/GareBear99/ChainMaid) | Sidechain ducking and pumping effects | ✅ Production |
+| [**ChainMaid**](https://github.com/GareBear99/ChainMaid) | Chain utility + sidechain engine — prototype only, nothing published; Coming Soon in the MasterMaid chain | 🚧 Dev |
 
 ## 🔊 Sound Design
 
@@ -169,6 +169,8 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | [**ARC-AudioBench**](https://github.com/GareBear99/ARC-AudioBench) | Open-source audio tool benchmarking software — measure and compare DSP performance | ✅ Production |
 | [**Voxel Audio**](https://github.com/GareBear99/Voxel_Audio) | Free RGB waveform visualizer and audio export tool | ✅ Production |
 | [**BannerBass**](https://github.com/GareBear99/BannerBass) | No-server static banner maker for music release artwork | ✅ Production |
+| [**Gatorrent**](https://garebear99.github.io/Gatorrent/) | Torrent client — v1.0.0-alpha Intel macOS DMG; right-click magnet fix verified, next release in progress (not yet live) | ⚠️ Alpha |
+| **Art Engine (Khazad-dûm pillars)** | Original SDF raymarching prototype — infinite stone floor and towering staggered pillars, scene-as-code CLI; not a released product, GPU frame time unverified | 🚧 Prototype |
 | [**Instrudio Violin**](https://garebear99.github.io/Instrudio/Instrudio_v2/violin.html) | Browser-playable MIDI violin from the Instrudio suite | ✅ Production |
 | [**Instrudio Bongo**](https://garebear99.github.io/Instrudio/Instrudio_v2/bongo.html) | Browser-playable MIDI bongo percussion | ✅ Production |
 | [**Instrudio Harp**](https://garebear99.github.io/Instrudio/Instrudio_v2/harp.html) | Browser-playable MIDI harp | ✅ Production |

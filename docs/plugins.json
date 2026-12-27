@@ -116,7 +116,7 @@
     {
       "id": "bassmaid",
       "name": "BassMaid",
-      "description": "Bass enhancement and low-end processing toolkit.",
+      "description": "Bass enhancement and low-end processing toolkit. In development (~25%, 2026-12-25), nothing published; ear/Ableton gate.",
       "category": "maid_suite",
       "repo": "BassMaid",
       "stars": 7,
@@ -125,35 +125,40 @@
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "spacemaid",
       "name": "SpaceMaid",
-      "description": "Spatial audio processing — depth, width, and reverb tools.",
+      "description": "Spatial reverb — v1.0.2-alpha macOS-only (2026-12-26), $0-or-donate on itch, DMG first. Windows/Linux not yet shipped.",
       "category": "maid_suite",
       "repo": "SpaceMaid",
       "stars": 6,
       "license": "FREE",
       "formats": [
         "VST3",
-        "AU"
+        "AU",
+        "Standalone"
       ],
-      "status": "production"
+      "status": "alpha",
+      "releaseUrl": "https://github.com/GareBear99/SpaceMaid/releases/tag/v1.0.2-alpha",
+      "website": "https://garebear99.github.io/SpaceMaid/"
     },
     {
       "id": "gluemaid",
       "name": "GlueMaid",
-      "description": "Mix bus glue and cohesion tool — compression and tonal shaping.",
+      "description": "GlueMaid Lite 1.0.0 Alpha — mix bus glue and cohesion, out on all platforms (AU macOS only), free on itch.",
       "category": "maid_suite",
       "repo": "GlueMaid",
       "stars": 5,
       "license": "FREE",
       "formats": [
         "VST3",
-        "AU"
+        "AU",
+        "Standalone"
       ],
-      "status": "production"
+      "status": "alpha",
+      "website": "https://garebearproductionz.itch.io/gluemaid-lite"
     },
     {
       "id": "mixmaid",
@@ -172,7 +177,7 @@
     {
       "id": "chainmaid",
       "name": "ChainMaid",
-      "description": "Sidechain plugin — clean sidechain ducking and pumping effects for EDM, trap, and mix engineering.",
+      "description": "Chain utility + Curve/Comp/Space sidechain engine. Spec/DSP prototype only (2026-12-25), visual design rejected, nothing published. Coming Soon in the MasterMaid chain.",
       "category": "maid_suite",
       "repo": "ChainMaid",
       "stars": 4,
@@ -181,7 +186,7 @@
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "multimaid",
@@ -278,16 +283,32 @@
     {
       "id": "therum",
       "name": "Therum",
-      "description": "Free wavetable synthesizer with visual waveform editing and modulation — in development.",
-      "category": "flagship",
+      "description": "Free wavetable synthesizer — v1.0.0 alpha for macOS, Windows and Linux, Living Reactor add-on, zero latency, no activation.",
+      "category": "instruments",
       "repo": "Therum_JUCE-Plugin",
       "stars": 5,
       "license": "FREE",
       "formats": [
         "VST3",
-        "AU"
+        "AU",
+        "Standalone"
       ],
-      "status": "dev"
+      "status": "alpha",
+      "releaseUrl": "https://github.com/GareBear99/Therum_JUCE-Plugin/releases/tag/v1.0.0"
+    },
+    {
+      "id": "universal-audio-analyzer",
+      "name": "Universal Audio Analyzer",
+      "description": "Free local browser audio analyzer and lightweight stem splitter: BPM, key, Camelot, energy scores, downloadable WAV stems. No uploads, no account. Key is an estimate with relative-minor ambiguity; splitter is mid/side plus band splitting, not neural separation.",
+      "category": "flagship",
+      "repo": "Universal-Audio-Analyzer",
+      "stars": 0,
+      "license": "FREE",
+      "formats": [
+        "Web"
+      ],
+      "status": "production",
+      "website": "https://garebear99.github.io/Universal-Audio-Analyzer/"
     },
     {
       "id": "riftwavesuite",
