@@ -175,6 +175,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;background:ra
 <div class="top-nav">
   <div class="brand-mark"><div class="brand-logo">🎛️</div><span>TizWildin Entertainment HUB</span></div>
   <div class="nav-pills">
+    <a href="#screen-homepage" onclick="switchScreen('homepage')">🏠 Homepage</a>
     <a href="https://github.com/GareBear99/TizWildinEntertainmentHUB" target="_blank" rel="noopener">GitHub Repo</a>
     <a href="pages/docs.html">📖 Docs</a>
     <a href="pages/api.html">🌐 API</a>
@@ -282,6 +283,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;background:ra
   </div>
 </div>
 <div class="tabs">
+  <button class="tab" id="tab-homepage" onclick="switchScreen('homepage')">🏠 Homepage</button>
   <button class="tab active" id="tab-plugins" onclick="switchScreen('plugins')">🔌 Plugins</button>
   <button class="tab" id="tab-packs" onclick="switchScreen('packs')">🎁 Packs &amp; Samples</button>
   <button class="tab" id="tab-lists" onclick="switchScreen('lists')">📚 Lists</button>
@@ -291,6 +293,21 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;background:ra
   <button class="tab" id="tab-promos" onclick="switchScreen('promos')">📣 Promotionals</button>
   <button class="tab" id="tab-academics" onclick="switchScreen('academics')">🎓 Academics</button>
   <button class="tab" id="tab-tutorials" onclick="switchScreen('tutorials')">📖 Tutorials</button>
+</div>
+
+<div id="screen-homepage" class="screen">
+  <div class="section-wrap">
+    <div class="section-head"><h2>🏠 Homepage</h2><p>Everything Gary Doman (GareBear99 / TizWildin) makes, in one place — this homepage is part of the HUB catalog: free audio plugins, sample packs, games, guides, and music, with honest labels and downloads you can grab today.</p></div>
+    <div class="proof-grid">
+      <div class="proof-card"><h3>🎧 Plugins for your DAW</h3><p>FreeEQ8 opens flat so the first thing you hear is your own track. GlueMaid Lite glues a drum bus without pumping. SpaceMaid is reverb with one honest Amount control. Therum and the Maid suite follow the same rule: one job, clearly labelled, free version first.</p><a href="#screen-plugins" onclick="switchScreen('plugins')">Browse the plugins →</a></div>
+      <div class="proof-card"><h3>📖 Guides worth your time</h3><p>Seventeen original guides written from the workbench: EQ order of operations, bus compression without pumping, reverb that leaves the vocal standing, click-auditing samples, mastering your own music, and honest explainers on zero latency and audio-thread queues.</p><a href="https://garebear99.github.io/guides/">Read the guides →</a></div>
+      <div class="proof-card"><h3>🎮 Games &amp; music</h3><p>Playable games and projects including WraithEternal, SlimeVeil, ThingsHappening, and M.O.M, plus the TizWildin 24/7 Radio Stream and Song Submission Portal — catalogued here exactly as they are.</p><a href="#screen-games" onclick="switchScreen('games')">See the games →</a></div>
+      <div class="proof-card"><h3>🎁 Packs &amp; samples</h3><p>Sample packs are auditioned and click-checked before release, so every loop can drop into a session without repair work. Free packs first, paid packs labelled with exactly what is inside.</p><a href="#screen-packs" onclick="switchScreen('packs')">Browse packs →</a></div>
+      <div class="proof-card"><h3>🔧 Tools &amp; software</h3><p>Lucid Terminal, Gatorrent V1.0.1 Alpha for content you own or that is licensed for sharing, analyzers and utilities — tested on real hardware, including older Intel Macs.</p><a href="#screen-tools" onclick="switchScreen('tools')">Browse tools →</a></div>
+      <div class="proof-card"><h3>🧾 Honest labels</h3><p>Alpha means alpha. Release pages state platform, format and known limits plainly, source is on GitHub, and measurements are published alongside the tools. That honesty is the whole brand.</p><a href="pages/about.html">About TizWildin →</a></div>
+    </div>
+    <div class="section-head"><h2>Start here</h2><p>Producers: FreeEQ8, GlueMaid Lite and SpaceMaid, then the guides. Players: the games tab. Developers: source on GitHub. Everything on this homepage lives inside this HUB — use the tabs above to browse the full catalog.</p></div>
+  </div>
 </div>
 
 <div id="screen-plugins" class="screen active">
@@ -445,7 +462,7 @@ function switchScreen(name) {
 // Route pages link to #packs; the tab buttons link to
 // #screen-<tab>. Honour both on load and on hashchange so a shared link
 // opens the right tab instead of landing on a hidden screen.
-const HASH_TABS = ['plugins', 'packs', 'lists', 'tools', 'games', 'all', 'promos', 'academics', 'tutorials'];
+const HASH_TABS = ['homepage', 'plugins', 'packs', 'lists', 'tools', 'games', 'all', 'promos', 'academics', 'tutorials'];
 function routeFromHash() {
   const h = (location.hash || '').replace(/^#(?:screen-)?/, '');
   if (HASH_TABS.includes(h)) switchScreen(h);
