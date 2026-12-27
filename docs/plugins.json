@@ -17,34 +17,34 @@
     {
       "id": "flagship",
       "name": "Flagship",
-      "icon": "🥇"
+      "icon": "\ud83e\udd47"
     },
     {
       "id": "instruments",
       "name": "Instruments",
-      "icon": "🎹"
+      "icon": "\ud83c\udfb9"
     },
     {
       "id": "maid_suite",
       "name": "Maid Suite",
-      "icon": "🧹"
+      "icon": "\ud83e\uddf9"
     },
     {
       "id": "sound_design",
       "name": "Sound Design",
-      "icon": "🔊"
+      "icon": "\ud83d\udd0a"
     },
     {
       "id": "experimental",
       "name": "Experimental",
-      "icon": "🧪"
+      "icon": "\ud83e\uddea"
     }
   ],
   "plugins": [
     {
       "id": "freeeq8",
       "name": "FreeEQ8",
-      "description": "Free open-source 8-band parametric EQ with dynamic EQ, linear phase, match EQ, per-band drive, M/S, oversampling, and spectrum analyzer.",
+      "description": "Free open-source 8-band parametric EQ with spectrum analyzer.",
       "category": "flagship",
       "repo": "FreeEQ8",
       "stars": 50,
@@ -87,7 +87,7 @@
     {
       "id": "instrudio",
       "name": "Instrudio",
-      "description": "10 fully playable instruments — cross-platform instrument ecosystem with hybrid HTML/plugin architecture.",
+      "description": "10 fully playable instruments \u2014 cross-platform instrument ecosystem with hybrid HTML/plugin architecture.",
       "category": "instruments",
       "repo": "Instrudio",
       "stars": 7,
@@ -120,7 +120,7 @@
       "category": "maid_suite",
       "repo": "BassMaid",
       "stars": 7,
-      "license": "FREE",
+      "license": "Coming soon",
       "formats": [
         "VST3",
         "AU"
@@ -130,7 +130,7 @@
     {
       "id": "spacemaid",
       "name": "SpaceMaid",
-      "description": "Spatial reverb — v1.0.2-alpha macOS-only (2026-12-26), $0-or-donate on itch, DMG first. Windows/Linux not yet shipped.",
+      "description": "Spatial reverb \u2014 v1.0.2-alpha macOS-only (2026-12-26), $0-or-donate on itch, DMG first. Windows/Linux not yet shipped.",
       "category": "maid_suite",
       "repo": "SpaceMaid",
       "stars": 6,
@@ -147,7 +147,7 @@
     {
       "id": "gluemaid",
       "name": "GlueMaid",
-      "description": "GlueMaid Lite 1.0.0 Alpha — mix bus glue and cohesion, out on all platforms (AU macOS only), free on itch.",
+      "description": "GlueMaid Lite 1.0.0 Alpha \u2014 mix bus glue and cohesion, out on all platforms (AU macOS only), free on itch.",
       "category": "maid_suite",
       "repo": "GlueMaid",
       "stars": 5,
@@ -163,16 +163,16 @@
     {
       "id": "mixmaid",
       "name": "MixMaid",
-      "description": "Real-time spectral balance and mix correction — gently guides mixes toward balanced tonal distribution, proper headroom, and controlled dynamics.",
+      "description": "Real-time spectral balance and mix correction \u2014 in development, no compiled release yet.",
       "category": "maid_suite",
       "repo": "MixMaid",
       "stars": 5,
-      "license": "FREE",
+      "license": "Coming soon",
       "formats": [
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "chainmaid",
@@ -191,7 +191,7 @@
     {
       "id": "multimaid",
       "name": "MultiMaid",
-      "description": "Focused multiband dynamics plugin for the Maid suite — deliberately non-overlapping with FreeEQ8, GlueMaid, MixMaid, BassMaid, SpaceMaid, ChainMaid, and MeterMaid.",
+      "description": "Focused multiband dynamics plugin for the Maid suite \u2014 deliberately non-overlapping with FreeEQ8, GlueMaid, MixMaid, BassMaid, SpaceMaid, ChainMaid, and MeterMaid.",
       "category": "maid_suite",
       "repo": "MultiMaid",
       "stars": 4,
@@ -209,7 +209,7 @@
     {
       "id": "metermaid",
       "name": "MeterMaid",
-      "description": "Single-plugin mastering + metering suite: BS.1770-4 K-weighted loudness, EBU R128 gated integration, 4× oversampled true peak, spectrogram, chromagram, goniometer, and an octagonal target radar.",
+      "description": "Single-plugin mastering + metering suite: BS.1770-4 K-weighted loudness, EBU R128 gated integration, 4\u00d7 oversampled true peak, spectrogram, chromagram, goniometer, and an octagonal target radar.",
       "category": "maid_suite",
       "repo": "MeterMaid",
       "stars": 4,
@@ -227,7 +227,7 @@
     {
       "id": "paintmask",
       "name": "PaintMask",
-      "description": "Visual paint-based audio processing — shape sound with brush strokes, splashes, and geometry that become MIDI patterns.",
+      "description": "Visual paint-based audio processing \u2014 source in development, no compiled release yet, not for sale.",
       "category": "experimental",
       "repo": "PaintMask_Free-JUCE-Plugin",
       "stars": 3,
@@ -236,12 +236,12 @@
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "wurp",
       "name": "WURP",
-      "description": "Toxic Motion Engine — mutates audio with formant motion, corrosive saturation, elastic pitch, and reactive animated UI.",
+      "description": "Toxic Motion Engine \u2014 formant motion and corrosive saturation source in development, no compiled retail release yet, not for sale.",
       "category": "experimental",
       "repo": "WURP_Toxic-Motion-Engine_JUCE",
       "stars": 5,
@@ -250,12 +250,12 @@
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "aether",
       "name": "AETHER",
-      "description": "Choir & atmosphere designer for cinematic sound design — procedural choirs, pads, and evolving textures.",
+      "description": "Choir & atmosphere designer \u2014 on hold (2026-12-25), not for sale or promoted.",
       "category": "experimental",
       "repo": "AETHER_Choir-Atmosphere-Designer",
       "stars": 4,
@@ -264,12 +264,12 @@
         "VST3",
         "AU"
       ],
-      "status": "beta"
+      "status": "dev"
     },
     {
       "id": "whispergate",
       "name": "WhisperGate",
-      "description": "Procedural whispers, ghost choirs, and ritual atmospheres through an interactive geometry interface.",
+      "description": "Procedural whispers, ghost choirs, and ritual atmospheres \u2014 JUCE source scaffold, no compiled download yet.",
       "category": "experimental",
       "repo": "WhisperGate_Free-JUCE-Plugin",
       "stars": 4,
@@ -278,12 +278,12 @@
         "VST3",
         "AU"
       ],
-      "status": "production"
+      "status": "dev"
     },
     {
       "id": "therum",
       "name": "Therum",
-      "description": "Free wavetable synthesizer — v1.0.0 alpha for macOS, Windows and Linux, Living Reactor add-on, zero latency, no activation.",
+      "description": "Free wavetable synthesizer \u2014 v1.0.0 alpha for macOS, Windows and Linux, Living Reactor add-on, zero latency, no activation.",
       "category": "instruments",
       "repo": "Therum_JUCE-Plugin",
       "stars": 6,
@@ -314,7 +314,7 @@
     {
       "id": "riftwavesuite",
       "name": "RiftWave Suite",
-      "description": "Modular synth engine + waveform synthesis — RiftSynth + WaveForm in Lite and Pro editions.",
+      "description": "Modular synth engine + waveform synthesis \u2014 RiftSynth + WaveForm in Lite and Pro editions.",
       "category": "sound_design",
       "repo": "RiftWaveSuite_RiftSynth_WaveForm_Lite",
       "stars": 3,
@@ -324,7 +324,7 @@
         "AU"
       ],
       "demoUrl": "https://garebear99.github.io/RiftAscent/",
-      "demoLabel": "▶️ Play RiftAscent",
+      "demoLabel": "\u25b6\ufe0f Play RiftAscent",
       "status": "beta"
     },
     {
@@ -344,7 +344,7 @@
     {
       "id": "vf_plexlab",
       "name": "VF-PlexLab",
-      "description": "VocalForge PersonaPlex Lab — JUCE plugin + local backend + HTML tester around NVIDIA PersonaPlex for voice-conditioned vocal asset generation, spoken hooks, whispers, chants, and sample-pack export.",
+      "description": "VocalForge PersonaPlex Lab \u2014 JUCE plugin + local backend + HTML tester around NVIDIA PersonaPlex for voice-conditioned vocal asset generation, spoken hooks, whispers, chants, and sample-pack export.",
       "category": "experimental",
       "repo": "VF-PlexLab",
       "stars": 2,

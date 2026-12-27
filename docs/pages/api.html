@@ -238,7 +238,7 @@ pre code{background:none;padding:0}
 <!-- Master Key -->
 <div class="section" id="masterkey">
   <h2 class="section-title">👥 Master Key Subscriptions</h2>
-  <p style="color:rgba(255,255,255,.7);margin-bottom:20px;font-size:14px">Master Key is a subscription allowing 1-3 seats at $3 CAD/seat/month. The subscription owner can link team member emails to seats.</p>
+  <p style="color:rgba(255,255,255,.7);margin-bottom:20px;font-size:14px">Master Key is a planned subscription allowing 1-3 seats at $3 CAD/seat/month for ProEQ8 licence device management. New subscriptions are not open yet — they launch together with ProEQ8 checkout.</p>
   
   <div class="endpoint">
     <div class="endpoint-header">
@@ -370,7 +370,7 @@ pre code{background:none;padding:0}
       <span class="method method-post">POST</span>
       <span class="path">/create-checkout</span>
     </div>
-    <p class="endpoint-desc">Create a Stripe checkout session for ProEQ8 one-time purchase ($29.99 CAD).</p>
+    <p class="endpoint-desc">ProEQ8 checkout is currently closed (coming soon; canonical price $20 USD). This endpoint returns 403 until licence and payment verification passes. No HUB product is purchasable today: free/alpha products are free, and paid tiers are listed as coming soon in the catalog.</p>
     <div class="params">
       <div class="params-title">Request Body</div>
       <div class="param"><span class="param-name">email<span class="param-type">string</span></span><span class="param-desc">Customer email</span></div>
@@ -388,7 +388,7 @@ pre code{background:none;padding:0}
       <span class="method method-post">POST</span>
       <span class="path">/create-checkout/master-key</span>
     </div>
-    <p class="endpoint-desc">Create a Stripe checkout session for Master Key subscription (1-3 seats at $3 CAD/seat/month).</p>
+    <p class="endpoint-desc">Master Key subscription checkout is currently closed (coming soon with ProEQ8; planned 1-3 seats at $3 CAD/seat/month). Returns 403 until launch.</p>
     <div class="params">
       <div class="params-title">Request Body</div>
       <div class="param"><span class="param-name">email<span class="param-type">string</span></span><span class="param-desc">Customer email</span></div>
