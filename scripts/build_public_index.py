@@ -47,9 +47,10 @@ NOINDEX_ID_PREFIXES = ("discovery-lists-and-public-routes-",)
 
 
 def robots_for(item_id: str) -> str:
-    if item_id in NOINDEX_ITEM_IDS or item_id.startswith(NOINDEX_ID_PREFIXES):
-        return "noindex,follow"
-    return "index,follow,max-image-preview:large"
+    # Generated route pages are thin catalogue stubs: keep them reachable
+    # for visitors (follow) but out of search indexes. The indexed surface
+    # is the homepage, guides, packs, and trust pages only.
+    return "noindex,follow"
 
 
 def read_json(rel: str) -> dict:
@@ -770,12 +771,12 @@ def build() -> None:
     # Thin index/search/health pages are noindexed and stay out of the
     # sitemap; the homepage, packs page, and per-project pages represent
     # the site in search results.
-    urls = ["", "index.html", "packs.html"]
-    urls += [i.page for i in items]
-    urls += [f"assets/social/{p.name}" for p in SOCIAL.glob("*.svg")]
-    # Preserve source-repo route pages contributed by build_source_repo_index.py
-    # so rebuild order can no longer clobber them out of the sitemap.
-    urls += sorted(f"pages/{p.name}" for p in PAGES.glob("source-*.html"))
+    # Core sitemap only: homepage, packs, guides, trust pages. Generated
+    # route stubs are noindex and must not be submitted in the sitemap.
+    urls = ["", "packs.html", "guides/"]
+    urls += sorted(f"guides/{p.name}" for p in (DOCS / "guides").glob("*.html") if p.name != "index.html")
+    urls += sorted(f"guides/{p.parent.name}/" for p in (DOCS / "guides").glob("*/index.html"))
+    urls += ["pages/about.html", "pages/contact.html", "pages/privacy-policy.html"]
     seen = []
     for u in urls:
         loc = BASE + ("/" + u if u else "/")
