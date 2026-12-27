@@ -25,6 +25,32 @@ BASE = "https://garebear99.github.io/TizWildinEntertainmentHUB"
 GH = f"https://github.com/{OWNER}"
 TODAY = date.today().isoformat()
 
+# Thin route/branch/search/health pages: real pages for visitors who land on
+# them, but kept out of search results so the homepage and the per-project
+# pages are what represent the site (AdSense low-value-content fix, 2026-12-27).
+# Per-project pages (plugins, packs, games incl. WraithEternal / SlimeVeil /
+# ThingsHappening / M.O.M, radio, song portal) are NOT in this set.
+NOINDEX_ITEM_IDS = {
+    "arc-source-spine-branch", "audio-directory-submission-route",
+    "awesome-lists-submission-route", "branching-strategy-route",
+    "deconstructed-loops-packs-router", "ecosystem-file-search",
+    "ecosystem-search", "github-topics-cleanup-route",
+    "libhunt-submission-branch", "libhunt-submission-route",
+    "open-hub-submission-route", "openalternative-submission-route",
+    "public-credibility-seo-tracker", "public-index-health-dashboard",
+    "release-candidate-branch", "repository-readiness-report",
+    "seo-public-index-branch", "source-deconstructed-loops-router",
+    "source-tizwildin-io-router", "sourceforge-mirror-route",
+    "tizwildin-audio-cluster-branch", "tizwildin-io-router",
+}
+NOINDEX_ID_PREFIXES = ("discovery-lists-and-public-routes-",)
+
+
+def robots_for(item_id: str) -> str:
+    if item_id in NOINDEX_ITEM_IDS or item_id.startswith(NOINDEX_ID_PREFIXES):
+        return "noindex,follow"
+    return "index,follow,max-image-preview:large"
+
 
 def read_json(rel: str) -> dict:
     path = ROOT / rel
@@ -512,7 +538,7 @@ def social_card(title: str, subtitle: str, filename: str) -> str:
     return f"{BASE}/assets/social/{filename}"
 
 
-def base_head(title: str, description: str, canonical: str, jsonld: dict | list | None = None, image: str | None = None) -> str:
+def base_head(title: str, description: str, canonical: str, jsonld: dict | list | None = None, image: str | None = None, robots: str = "index,follow,max-image-preview:large") -> str:
     image = image or f"{BASE}/assets/social/hub-card.svg"
     ld = ""
     if jsonld:
@@ -522,7 +548,7 @@ def base_head(title: str, description: str, canonical: str, jsonld: dict | list 
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(trim(description, 158))}">
 <link rel="canonical" href="{html.escape(canonical)}">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{robots}">
 <meta name="author" content="GareBear99 / TizWildin Entertainment">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(trim(description, 200))}">
@@ -547,11 +573,11 @@ def css() -> str:
 .cover-pill.gif{color:var(--green);border-color:rgba(105,240,174,.35)}</style>'''
 
 
-def html_page(title: str, description: str, body: str, canonical: str, jsonld: dict | list | None = None, image: str | None = None) -> str:
+def html_page(title: str, description: str, body: str, canonical: str, jsonld: dict | list | None = None, image: str | None = None, robots: str = "index,follow,max-image-preview:large") -> str:
     return f'''<!doctype html>
 <html lang="en">
 <head>
-{base_head(title, description, canonical, jsonld, image)}
+{base_head(title, description, canonical, jsonld, image, robots)}
 {css()}
 </head>
 <body><main class="wrap">{body}</main></body></html>
@@ -665,7 +691,7 @@ def render_item_page(item: LinkItem, all_items: list[LinkItem]) -> None:
 <h2>SEO tags</h2><div class="tags">{tags}</div>
 <h2>Related ecosystem routes</h2><ul>{related_links or '<li>No same-cluster route detected.</li>'}</ul>
 <p class="small">Generated {TODAY}. This page is part of the static public link graph for TizWildinEntertainmentHUB.</p>'''
-    write(DOCS / item.page, html_page(f"{item.name} | TizWildin Ecosystem Index", desc, body, item.page_url, item_jsonld(item), image))
+    write(DOCS / item.page, html_page(f"{item.name} | TizWildin Ecosystem Index", desc, body, item.page_url, item_jsonld(item), image, robots_for(item.id)))
 
 
 def build() -> None:
@@ -709,11 +735,11 @@ def build() -> None:
     for cluster, vals in by_cluster.items():
         body += f'<h2>{html.escape(cluster)}</h2><section class="grid">' + ''.join(item_card(v) for v in vals) + '</section>'
     graph = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "TizWildin Entertainment HUB Public Ecosystem Index", "url": f"{BASE}/ecosystem-index.html", "description": public_index["description"], "hasPart": [{"@type": "WebPage", "name": i.name, "url": i.page_url} for i in items]}
-    write(DOCS / "ecosystem-index.html", html_page("TizWildin Entertainment HUB Public Ecosystem Index", public_index["description"], body, f"{BASE}/ecosystem-index.html", graph))
+    write(DOCS / "ecosystem-index.html", html_page("TizWildin Entertainment HUB Public Ecosystem Index", public_index["description"], body, f"{BASE}/ecosystem-index.html", graph, robots="noindex,follow"))
 
     arc_items = [i for i in items if i.cluster in {"ARC Source Spine", "Credibility and Submission Tracking"}]
     arc_body = '''<section class="hero"><h1>ARC Source Spine</h1><p>Static public route map for the ARC local AI, runtime, archive, binary, and credibility-tracking repositories linked from the TizWildin ecosystem.</p><div class="nav"><a href="ecosystem-index.html">Full ecosystem</a><a href="public-index.json">JSON index</a><a href="llms.txt">LLM index</a></div></section><section class="grid">''' + ''.join(item_card(i) for i in arc_items) + '</section>'
-    write(DOCS / "arc-index.html", html_page("ARC Source Spine | TizWildin HUB", "Local-first ARC repository map for ARC-Neuron, ARC-Core, Lucifer runtime, language module, Arc-RAR, OmniBinary, and public credibility routes.", arc_body, f"{BASE}/arc-index.html", {"@context":"https://schema.org","@type":"CollectionPage","name":"ARC Source Spine","url":f"{BASE}/arc-index.html"}))
+    write(DOCS / "arc-index.html", html_page("ARC Source Spine | TizWildin HUB", "Local-first ARC repository map for ARC-Neuron, ARC-Core, Lucifer runtime, language module, Arc-RAR, OmniBinary, and public credibility routes.", arc_body, f"{BASE}/arc-index.html", {"@context":"https://schema.org","@type":"CollectionPage","name":"ARC Source Spine","url":f"{BASE}/arc-index.html"}, robots="noindex,follow"))
 
     # A compact index intended for AI crawlers and code assistants.
     llms_lines = [
@@ -741,13 +767,15 @@ def build() -> None:
     write(DOCS / "PUBLIC_LINK_GRAPH.md", "\n".join(md))
 
     # Sitemap includes dashboard, indexes, route pages, and social cards.
-    urls = ["", "index.html", "index-seo.html", "packs.html", "ecosystem-index.html", "arc-index.html", "public-index.json", "llms.txt", "PUBLIC_LINK_GRAPH.md"]
+    # Thin index/search/health pages are noindexed and stay out of the
+    # sitemap; the homepage, packs page, and per-project pages represent
+    # the site in search results.
+    urls = ["", "index.html", "packs.html"]
     urls += [i.page for i in items]
     urls += [f"assets/social/{p.name}" for p in SOCIAL.glob("*.svg")]
     # Preserve source-repo route pages contributed by build_source_repo_index.py
     # so rebuild order can no longer clobber them out of the sitemap.
     urls += sorted(f"pages/{p.name}" for p in PAGES.glob("source-*.html"))
-    urls += sorted(x for x in ["repo-file-search.html", "repo-readiness.html", "search.html", "index-health.html"] if (DOCS / x).exists())
     seen = []
     for u in urls:
         loc = BASE + ("/" + u if u else "/")
@@ -764,7 +792,7 @@ Allow: /
 
 Sitemap: {BASE}/sitemap.xml
 
-# Public machine-readable indexes
+# Catalog data files
 Allow: /TizWildinEntertainmentHUB/public-index.json
 Allow: /TizWildinEntertainmentHUB/llms.txt
 """

@@ -6,7 +6,7 @@
 >
 > 🎁 [Free Packs & Samples](#tizwildin-free-sample-packs) — jump to free packs & samples
 >
-> 🚀 **Start Here:** [Awesome Audio Plugins Dev](https://github.com/GareBear99/awesome-audio-plugins-dev) — canonical first list for the GareBear99 / TizWildin audio ecosystem: plugin discovery, JUCE/VST3/AU, DSP, FreeEQ8, FreeVox8, and open audio-dev resources.
+> 🚀 **Start Here:** [Awesome Audio Plugins Dev](https://github.com/GareBear99/awesome-audio-plugins-dev) — the best first stop for the GareBear99 / TizWildin audio ecosystem: plugin discovery, JUCE/VST3/AU, DSP, FreeEQ8, FreeVox8, and open audio-dev resources.
 >
 > 📚 [Awesome Audio Lists](https://github.com/GareBear99/awesome-audio-lists) — parent discovery hub for audio directories, plugin submission targets, sample-pack directories, and platform lists.
 >
@@ -24,9 +24,9 @@
 
 ## Branching / Release Governance
 
-This repo now includes a branch-based operating system for public SEO, directory submissions, ARC source-spine indexing, and TizWildin audio indexing. Start with [`docs/BRANCHING_STRATEGY.md`](docs/BRANCHING_STRATEGY.md), [`docs/branch-map.json`](docs/branch-map.json), and [`docs/BRANCH_EXECUTION_QUEUE.md`](docs/BRANCH_EXECUTION_QUEUE.md).
+Work in this repo is organised by branch: site updates, directory submissions, and catalog upkeep each get their own branch so nothing half-finished reaches the live site. Start with [`docs/BRANCHING_STRATEGY.md`](docs/BRANCHING_STRATEGY.md), [`docs/branch-map.json`](docs/branch-map.json), and [`docs/BRANCH_EXECUTION_QUEUE.md`](docs/BRANCH_EXECUTION_QUEUE.md).
 
-Required validation before merging index/submission work:
+Required validation before merging catalog/submission work:
 
 ```bash
 python scripts/build_public_index.py
@@ -254,13 +254,13 @@ The dashboard at **[garebear99.github.io/TizWildinEntertainmentHUB](https://gare
 TizWildinEntertainmentHUB/
 ├── docs/                    # GitHub Pages public site
 │   ├── index.html           # Web dashboard
-│   ├── pages/               # Generated per-item static pages
+│   ├── pages/               # One page per plugin, pack, and game
 │   ├── assets/social/       # Generated social-card SVGs
-│   ├── public-index.json    # Machine-readable ecosystem index
+│   ├── public-index.json    # Catalog data behind the site
 │   ├── search-index.json    # Full-text search index
-│   ├── sitemap.xml          # Crawler sitemap
-│   └── source-repos.json    # Source-spine registry
-├── plugins.json             # Plugin manifest (source of truth)
+│   ├── sitemap.xml          # Site map
+│   └── source-repos.json    # Source repository list
+├── plugins.json             # Plugin catalog
 ├── packs.json               # Sample pack manifest
 ├── lists.json               # Awesome-list / discovery manifest
 ├── tools.json               # Tools & MIDI instruments manifest
@@ -289,9 +289,9 @@ TizWildinEntertainmentHUB/
 Visit **[garebear99.github.io/TizWildinEntertainmentHUB](https://garebear99.github.io/TizWildinEntertainmentHUB/)** → click "Check All Updates" → download the free version or jump to source.
 
 
-### Source Spine Autosync
+### Keeping the catalog in sync
 
-The Hub now includes a manifest-driven source-spine sync. Add a project to any manifest (`plugins.json`, `packs.json`, `lists.json`, `tools.json`, `games.json`, `academics.json`, `promotionals.json`), then run `python scripts/sync_source_spine_from_manifests.py` before rebuilding the public/source/search indexes. See [`docs/SOURCE_SPINE_AUTOSYNC.md`](docs/SOURCE_SPINE_AUTOSYNC.md).
+The catalog is driven by the data files at the repo root. Add a project to any of them (`plugins.json`, `packs.json`, `lists.json`, `tools.json`, `games.json`, `academics.json`, `promotionals.json`), then run `python scripts/sync_source_spine_from_manifests.py` before rebuilding the site catalog. See [`docs/SOURCE_SPINE_AUTOSYNC.md`](docs/SOURCE_SPINE_AUTOSYNC.md).
 
 ### Add a Plugin
 Edit `plugins.json` and add an entry:
@@ -404,11 +404,9 @@ The V1 public dashboard now avoids red failure cards when GitHub's release API i
 
 ## Public Page Routing
 
-- `docs/index.html` — V1 public dashboard default
-- `docs/index-seo.html` — SEO landing page
-- V1 header buttons include:
-  - SEO Landing Page
-  - Release Vault Repo
+- `docs/index.html` — the homepage visitors land on
+- `docs/index-seo.html` — an older catalog landing page, kept out of search results
+- The header and footer link to About, Contact, and the Privacy Policy (`docs/pages/about.html`, `docs/pages/contact.html`, `docs/pages/privacy-policy.html`)
 
 GitHub Pages setting:
 
@@ -416,30 +414,30 @@ GitHub Pages setting:
 Settings → Pages → Deploy from branch → main → /docs
 ```
 
-## Public ecosystem indexing layer
+## How the site catalog works
 
-This repo includes a crawler-friendly indexing layer for the GitHub Pages HUB. The interactive dashboard remains `docs/index.html`, while the static discovery layer exposes the same ecosystem as direct pages and machine-readable files.
+The homepage (`docs/index.html`) is the front door. Behind it, every plugin, pack, game, and list also gets its own page under `docs/pages/`, generated from the catalog data files so the site stays in sync with what actually exists.
 
-Key public index routes:
+Key files:
 
-- `docs/ecosystem-index.html` — static index of plugins, sample packs, public lists, and ARC source-spine routes.
-- `docs/arc-index.html` — ARC-focused source-spine index.
-- `docs/public-index.json` — machine-readable link/catalog graph.
-- `docs/llms.txt` — compact LLM/crawler-friendly text index.
-- `docs/PUBLIC_LINK_GRAPH.md` — Markdown link graph for GitHub readers.
-- `docs/sitemap.xml` and `docs/robots.txt` — crawler discovery files for GitHub Pages.
+- `docs/ecosystem-index.html` — one long page listing everything (kept out of search results; the homepage is the page meant for visitors).
+- `docs/arc-index.html` — the same kind of listing for the ARC projects (also kept out of search results).
+- `docs/public-index.json` — the catalog data the site is built from.
+- `docs/llms.txt` — a plain-text version of the catalog.
+- `docs/PUBLIC_LINK_GRAPH.md` — a readable map of how the pages link together.
+- `docs/sitemap.xml` and `docs/robots.txt` — the standard site-map files.
 
-Regenerate the public index after editing any manifest (`plugins.json`, `packs.json`, `lists.json`, `tools.json`, `games.json`, `academics.json`, `promotionals.json`):
+Regenerate the catalog after editing any data file (`plugins.json`, `packs.json`, `lists.json`, `tools.json`, `games.json`, `academics.json`, `promotionals.json`):
 
 ```bash
 python3 scripts/build_public_index.py
 ```
 
-The current index is designed to expose every linked route from the TizWildin audio ecosystem and the connected ARC source spine without relying on JavaScript-only rendering.
+Every project in the catalog gets a real page of its own, so links keep working even with JavaScript turned off.
 
-## Production-Grade Public Index Validation
+## Checking the catalog
 
-This HUB includes a generated static public index layer for the TizWildin / GareBear99 / ARC ecosystem.
+The generated pages are checked before they ship, so broken links and missing pages get caught here instead of by visitors.
 
 Regenerate and validate it with:
 
@@ -465,9 +463,9 @@ The GitHub Actions workflow at `.github/workflows/public-index.yml` rebuilds and
 See `docs/PUBLIC_INDEX_READINESS_REPORT.md` for the readiness report.
 
 
-## Source Repository Indexing
+## Source repository catalog
 
-The Hub includes a static source-indexing system for repository files and extracted links. Add a repository to `docs/source-repos.json`, run `python scripts/build_source_repo_index.py`, and the Hub generates queryable file records, link records, per-repo source pages, and a browser-search page at `docs/repo-file-search.html`.
+Add a repository to `docs/source-repos.json`, run `python scripts/build_source_repo_index.py`, and the Hub generates a page for that repo plus a file-search page at `docs/repo-file-search.html` (kept out of search results — it is a tool, not a landing page).
 
 Validation and benchmarking:
 
@@ -481,9 +479,9 @@ python scripts/benchmark_public_index.py
 
 See `docs/SOURCE_INDEXING_SYSTEM.md` and `docs/PUBLIC_INDEX_READINESS_REPORT.md`.
 
-## Public Source and Link Index
+## Link catalog
 
-The Hub can generate a searchable public index from the ecosystem source graph. Add one repository entry to `docs/source-repos.json`, then run:
+The Hub can also build a searchable catalog of its own pages and links. Add one repository entry to `docs/source-repos.json`, then run:
 
 ```bash
 python scripts/build_public_index.py
@@ -493,19 +491,19 @@ python scripts/validate_source_index.py
 python scripts/benchmark_public_index.py
 ```
 
-Generated output includes `docs/source-index.json`, `docs/source-link-index.json`, `docs/repo-file-search.html`, per-repository source pages, sitemap entries, and `llms.txt` entries. Remote GitHub hydration is available with `SOURCE_INDEX_FETCH_REMOTE=1`.
+Generated output includes `docs/source-index.json`, `docs/source-link-index.json`, `docs/repo-file-search.html`, per-repository pages, site-map entries, and `llms.txt` entries. Remote GitHub hydration is available with `SOURCE_INDEX_FETCH_REMOTE=1`.
 
 
 
-## Ecosystem Index Quality Layer
+## Search and site-health pages
 
-The HUB now includes a production public-index quality layer:
+These are upkeep tools for the site itself, so they are kept out of search results:
 
-- `docs/search.html` — static full-text search across route pages, indexed source files, and extracted links.
-- `docs/index-health.html` — public index-health dashboard.
-- `docs/repo-readiness.html` — readiness scoring for indexed repositories.
-- `docs/search-index.json` — machine-readable search index.
-- `docs/index-health.json` — machine-readable health summary.
+- `docs/search.html` — search across the site's pages and links.
+- `docs/index-health.html` — a health check for the catalog.
+- `docs/repo-readiness.html` — readiness scoring for the listed repositories.
+- `docs/search-index.json` — the data file behind site search.
+- `docs/index-health.json` — the data file behind the health check.
 - `docs/REPOSITORY_READINESS_REPORT.json` — per-repo public submission readiness report.
 - `docs/LINK_CHECK_REPORT.json` — offline-safe or live external link check report.
 
@@ -523,15 +521,16 @@ python scripts/validate_source_index.py
 python scripts/benchmark_public_index.py
 ```
 
-## V2 SaaS Polish + Source-Spine Upgrade
+## The homepage
 
-The public HUB landing page now combines a polished SaaS-style hero with the existing crawlable source-of-truth architecture. The top of `docs/index.html` now presents the ecosystem like a premium product front door, while the lower sections preserve the live plugin manifests, free-version routes, release checks, public lists, JSON indexes, sitemap, LLM index, ARC source spine, and release-vault routing.
+The top of `docs/index.html` speaks to visitors first: what they can download, play, and hear. Below that sit the live plugin catalog, free-version downloads, update checks, resource lists, sample packs, games, and music.
 
-See `docs/HUB_TRUST_SPINE.md` for the trust-spine positioning and claim-safe public messaging.
+See `docs/HUB_TRUST_SPINE.md` for the positioning notes behind that wording.
 
 ## AdSense / ads.txt
 
 - Publisher ID (confirmed live in the AdSense account, 2026-11-03): `pub-5584590642779290` — see `docs/ads.txt` (`google.com, pub-5584590642779290, DIRECT, f08c47fec0942fa0`).
 - Auto ads is ON for `garebear99.github.io`; the AdSense code is pub-ID-only. **Zero ad units exist in the account, so no slot IDs exist anywhere — none are invented here, and the HUB needs none.**
 - No AdSense code is live on the HUB yet, so no ads are served here. The privacy policy (`docs/pages/privacy-policy.html`) discloses the future advertising-cookie behaviour.
+- About, Contact, and Privacy are linked from the homepage header and footer: [About](https://garebear99.github.io/TizWildinEntertainmentHUB/pages/about.html) · [Contact](https://garebear99.github.io/TizWildinEntertainmentHUB/pages/contact.html) · [Privacy Policy](https://garebear99.github.io/TizWildinEntertainmentHUB/pages/privacy-policy.html).
 - **Domain-root limitation:** AdSense only checks `ads.txt` at the domain root (`garebear99.github.io/ads.txt`). The HUB's own `docs/ads.txt` (served at `/TizWildinEntertainmentHUB/ads.txt`) declares the seller relationship but does NOT clear AdSense's "ads.txt: Not found" for the site — the root `ads.txt` ships with the separate `garebear99.github.io` root-site package (`root-site/` in the ADMENSION work).
