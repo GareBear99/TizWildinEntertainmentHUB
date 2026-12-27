@@ -1,12 +1,12 @@
 # Public Link Graph
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 
 This file documents every static route generated for the TizWildinEntertainmentHUB public ecosystem index.
 
 ## Summary
 
-- Total indexed records: **276**
+- Total indexed records: **270**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -17,7 +17,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 
 | Route | Type | Repository | Tags |
 |---|---|---|---|
-| [SlushAI](pages/slushai.html) | Tool / Web Utility | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/slushai.html | ai, coming-soon, ai_tools, tool, tizwildin |
+| [SlushAI](pages/slushai.html) | Tool / Web Utility | https://github.com/GareBear99/SlushAI | 3d, image-to-3d, triposr, ai_tools, tool, tizwildin |
 
 ### ARC Source Spine
 
@@ -277,10 +277,6 @@ This file documents every static route generated for the TizWildinEntertainmentH
 |---|---|---|---|
 | [Neolution](pages/neolution.html) | Playable Game / Demo | https://github.com/GareBear99/Neolution | rhythm, canvas2d, gamepad, audio-analysis, 8-lane, game, interactive-demo |
 | [RiftAscent](pages/riftascent.html) | Playable Game / Demo | https://github.com/GareBear99/RiftAscent | action, canvas, procedural-audio, prestige, mobile, game, interactive-demo |
-| [M.O.M](pages/m-o-m.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/m-o-m.html | game, game, interactive-demo |
-| [SlimeVeil](pages/slimeveil.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/slimeveil.html | game, game, interactive-demo |
-| [ThingsHappening](pages/thingshappening.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/thingshappening.html | game, game, interactive-demo |
-| [WraithEternal](pages/wraitheternal.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/wraitheternal.html | game, game, interactive-demo |
 
 ### HUB Site Pages
 
@@ -302,19 +298,17 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [TizWildin / GareBearProductionz (Facebook Page)](pages/tizwildin-garebearproductionz-facebook-page.html) | Promotional Route | https://www.facebook.com/profile.php?id=61564485196765 | facebook, official, updates, promotion, community |
 | [TizWildin on SoundCloud](pages/tizwildin-on-soundcloud.html) | Promotional Route | https://soundcloud.com/tizwildin | soundcloud, music, releases, remixes, promotion, community |
 | [TizWildin YouTube](pages/tizwildin-youtube.html) | Promotional Route | https://www.youtube.com/@gfgfvmhj | youtube, video, demos, music, promotion, community |
-| [Song Submission Portal](pages/song-submission-portal.html) | Coming Soon Promotional Route | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/song-submission-portal.html | submission, promotion, roster, badge, promotion, community |
-| [TizWildin 24/7 Radio Stream](pages/tizwildin-24-7-radio-stream.html) | Coming Soon Promotional Route | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/tizwildin-24-7-radio-stream.html | radio, 24-7, youtube, stream, submit, promotion, community |
 
 ### TizWildin Audio Plugins
 
 | Route | Type | Repository | Tags |
 |---|---|---|---|
-| [Therum](pages/therum.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/Therum_JUCE-Plugin | VST3, AU, flagship, audio-plugin, music-production |
+| [Therum](pages/therum.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/Therum_JUCE-Plugin | VST3, AU, Standalone, instruments, audio-plugin, music-production |
 | [AETHER](pages/aether.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/AETHER_Choir-Atmosphere-Designer | VST3, AU, experimental, audio-plugin, music-production |
 | [BassMaid](pages/bassmaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/BassMaid | VST3, AU, maid_suite, audio-plugin, music-production |
 | [ChainMaid](pages/chainmaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/ChainMaid | VST3, AU, maid_suite, audio-plugin, music-production |
 | [FreeSampler](pages/freesampler.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/FreeSampler_v0.3 | VST3, AU, experimental, audio-plugin, music-production |
-| [GlueMaid](pages/gluemaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/GlueMaid | VST3, AU, maid_suite, audio-plugin, music-production |
+| [GlueMaid](pages/gluemaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/GlueMaid | VST3, AU, Standalone, maid_suite, audio-plugin, music-production |
 | [Instrudio](pages/instrudio.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/Instrudio | VST3, AU, Standalone, instruments, audio-plugin, music-production |
 | [MeterMaid](pages/metermaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/MeterMaid | VST3, AU, Standalone, maid_suite, audio-plugin, music-production |
 | [MixMaid](pages/mixmaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/MixMaid | VST3, AU, maid_suite, audio-plugin, music-production |
@@ -323,7 +317,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [PAP-Forge-Audio](pages/pap-forge-audio.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/PAP-Forge-Audio | VST3, AU, experimental, audio-plugin, music-production |
 | [ProEQ8](pages/proeq8.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/FreeEQ8 | VST3, AU, flagship, audio-plugin, music-production |
 | [RiftWave Suite](pages/riftwave-suite.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/RiftWaveSuite_RiftSynth_WaveForm_Lite | VST3, AU, sound_design, audio-plugin, music-production |
-| [SpaceMaid](pages/spacemaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/SpaceMaid | VST3, AU, maid_suite, audio-plugin, music-production |
+| [SpaceMaid](pages/spacemaid.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/SpaceMaid | VST3, AU, Standalone, maid_suite, audio-plugin, music-production |
 | [Universal Audio Analyzer](pages/universal-audio-analyzer.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/Universal-Audio-Analyzer | Web, flagship, audio-plugin, music-production |
 | [VF-PlexLab](pages/vf-plexlab.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/VF-PlexLab | VST3, AU, experimental, audio-plugin, music-production |
 | [WhisperGate](pages/whispergate.html) | Audio Plugin / Producer Tool | https://github.com/GareBear99/WhisperGate_Free-JUCE-Plugin | VST3, AU, experimental, audio-plugin, music-production |

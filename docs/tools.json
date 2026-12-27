@@ -1,9 +1,25 @@
 {
   "categories": [
-    { "id": "audio_tools", "name": "Audio Tools", "icon": "🔧" },
-    { "id": "creator_tools", "name": "Creator Tools", "icon": "🎨" },
-    { "id": "midi_tools", "name": "MIDI", "icon": "🎹" },
-    { "id": "ai_tools", "name": "AI / Automation", "icon": "🤖" }
+    {
+      "id": "audio_tools",
+      "name": "Audio Tools",
+      "icon": "🔧"
+    },
+    {
+      "id": "creator_tools",
+      "name": "Creator Tools",
+      "icon": "🎨"
+    },
+    {
+      "id": "midi_tools",
+      "name": "MIDI",
+      "icon": "🎹"
+    },
+    {
+      "id": "ai_tools",
+      "name": "AI / Automation",
+      "icon": "🤖"
+    }
   ],
   "tools": [
     {
@@ -12,7 +28,12 @@
       "description": "Open-source audio tool benchmarking software. Measure and compare DSP performance across plugins and engines.",
       "category": "audio_tools",
       "repo": "ARC-AudioBench",
-      "tags": ["benchmark", "dsp", "performance", "testing"],
+      "tags": [
+        "benchmark",
+        "dsp",
+        "performance",
+        "testing"
+      ],
       "status": "production"
     },
     {
@@ -21,7 +42,12 @@
       "description": "Free RGB waveform visualizer and audio export tool. Visual audio analysis and rendering.",
       "category": "creator_tools",
       "repo": "Voxel_Audio",
-      "tags": ["visualizer", "waveform", "rgb", "export"],
+      "tags": [
+        "visualizer",
+        "waveform",
+        "rgb",
+        "export"
+      ],
       "status": "production"
     },
     {
@@ -30,7 +56,13 @@
       "description": "No-server static banner maker for music release banners. Create promotional artwork without needing a backend.",
       "category": "creator_tools",
       "repo": "BannerBass",
-      "tags": ["banner", "music-release", "static", "promo", "no-server"],
+      "tags": [
+        "banner",
+        "music-release",
+        "static",
+        "promo",
+        "no-server"
+      ],
       "status": "production"
     },
     {
@@ -40,7 +72,13 @@
       "category": "midi_tools",
       "repo": "Instrudio",
       "url": "https://garebear99.github.io/Instrudio/Instrudio_v2/violin.html",
-      "tags": ["midi", "violin", "browser", "instrument", "instrudio"],
+      "tags": [
+        "midi",
+        "violin",
+        "browser",
+        "instrument",
+        "instrudio"
+      ],
       "status": "production"
     },
     {
@@ -50,7 +88,14 @@
       "category": "midi_tools",
       "repo": "Instrudio",
       "url": "https://garebear99.github.io/Instrudio/Instrudio_v2/bongo.html",
-      "tags": ["midi", "bongo", "percussion", "browser", "instrument", "instrudio"],
+      "tags": [
+        "midi",
+        "bongo",
+        "percussion",
+        "browser",
+        "instrument",
+        "instrudio"
+      ],
       "status": "production"
     },
     {
@@ -60,17 +105,28 @@
       "category": "midi_tools",
       "repo": "Instrudio",
       "url": "https://garebear99.github.io/Instrudio/Instrudio_v2/harp.html",
-      "tags": ["midi", "harp", "browser", "instrument", "instrudio"],
+      "tags": [
+        "midi",
+        "harp",
+        "browser",
+        "instrument",
+        "instrudio"
+      ],
       "status": "production"
     },
     {
       "id": "slushai",
       "name": "SlushAI",
-      "description": "Coming soon — AI-assisted creator automation tool for the TizWildin ecosystem, intended for prompt-driven music, media, and release workflow support.",
+      "description": "Image-to-3D modeller (AI3DModeller) using TripoSR; public repo and Pages site, in development.",
       "category": "ai_tools",
-      "repo": "",
-      "tags": ["ai", "coming-soon"],
-      "status": "planned"
+      "repo": "SlushAI",
+      "tags": [
+        "3d",
+        "image-to-3d",
+        "triposr"
+      ],
+      "status": "dev",
+      "url": "https://garebear99.github.io/SlushAI/"
     },
     {
       "id": "vf_plexlab",
@@ -78,7 +134,12 @@
       "description": "VocalForge PersonaPlex Lab — JUCE plugin + local backend + HTML tester around NVIDIA PersonaPlex for voice-conditioned vocal asset generation.",
       "category": "ai_tools",
       "repo": "VF-PlexLab",
-      "tags": ["vocals", "ai", "nvidia", "sample-generation"],
+      "tags": [
+        "vocals",
+        "ai",
+        "nvidia",
+        "sample-generation"
+      ],
       "status": "beta"
     },
     {
@@ -87,7 +148,12 @@
       "description": "Procedural Autonomous Plugins runtime — generate, branch, validate, and restore plugin projects from natural-language sound intent.",
       "category": "ai_tools",
       "repo": "PAP-Forge-Audio",
-      "tags": ["procedural", "automation", "plugin-generation", "nlp"],
+      "tags": [
+        "procedural",
+        "automation",
+        "plugin-generation",
+        "nlp"
+      ],
       "status": "beta"
     }
   ]

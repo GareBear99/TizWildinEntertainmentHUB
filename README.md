@@ -121,7 +121,7 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | Plugin | Description | Status |
 |--------|-------------|--------|
 | [**FreeEQ8**](https://github.com/GareBear99/FreeEQ8) | 8-band parametric EQ — dynamic EQ, linear phase, match EQ, M/S, spectrum analyzer | ✅ Production |
-| [**ProEQ8**](https://github.com/GareBear99/FreeEQ8) | Commercial 24-band parametric EQ — the pro companion to FreeEQ8. Checkout coming soon. | ⚠️ Beta |
+| [**ProEQ8**](https://github.com/GareBear99/FreeEQ8) | Commercial 24-band parametric EQ — the pro companion to FreeEQ8. Checkout is not live. | ⚠️ Beta |
 | [**FreeVox8**](https://github.com/GareBear99/FreeVox8) | Spectral vocoder, ghost-resynthesis, and dynamic masking plugin | ⚠️ Beta |
 
 ## 🎹 Instruments
@@ -142,7 +142,7 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | [**MixMaid**](https://github.com/GareBear99/MixMaid) | Spectral balance and mix correction | ✅ Production |
 | [**MultiMaid**](https://github.com/GareBear99/MultiMaid) | Focused multiband dynamics, non-overlapping with the rest of the Maid suite | ⚠️ Beta |
 | [**MeterMaid**](https://github.com/GareBear99/MeterMaid) | ITU-R BS.1770-4 / EBU R128 mastering & metering suite with an octagonal target radar | ⚠️ Beta |
-| [**ChainMaid**](https://github.com/GareBear99/ChainMaid) | Chain utility + sidechain engine — prototype only, nothing published; Coming Soon in the MasterMaid chain | 🚧 Dev |
+| [**ChainMaid**](https://github.com/GareBear99/ChainMaid) | Chain utility + sidechain engine — prototype only, nothing published | 🚧 Dev |
 
 ## 🔊 Sound Design
 
@@ -169,12 +169,11 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | [**ARC-AudioBench**](https://github.com/GareBear99/ARC-AudioBench) | Open-source audio tool benchmarking software — measure and compare DSP performance | ✅ Production |
 | [**Voxel Audio**](https://github.com/GareBear99/Voxel_Audio) | Free RGB waveform visualizer and audio export tool | ✅ Production |
 | [**BannerBass**](https://github.com/GareBear99/BannerBass) | No-server static banner maker for music release artwork | ✅ Production |
-| [**Gatorrent**](https://garebear99.github.io/Gatorrent/) | Torrent client — v1.0.0-alpha Intel macOS DMG; right-click magnet fix verified, next release in progress (not yet live) | ⚠️ Alpha |
-| **Art Engine (Khazad-dûm pillars)** | Original SDF raymarching prototype — infinite stone floor and towering staggered pillars, scene-as-code CLI; not a released product, GPU frame time unverified | 🚧 Prototype |
+| [**Gatorrent**](https://garebear99.github.io/Gatorrent/) | Torrent client — v1.0.1 Alpha Intel macOS DMG, [DOWNLOAD NOW](https://github.com/GareBear99/Gatorrent/releases/download/v1.0.1-alpha/Gatorrent-V1.0.1-Alpha-macOS-Intel.dmg) | ⚠️ Alpha |
 | [**Instrudio Violin**](https://garebear99.github.io/Instrudio/Instrudio_v2/violin.html) | Browser-playable MIDI violin from the Instrudio suite | ✅ Production |
 | [**Instrudio Bongo**](https://garebear99.github.io/Instrudio/Instrudio_v2/bongo.html) | Browser-playable MIDI bongo percussion | ✅ Production |
 | [**Instrudio Harp**](https://garebear99.github.io/Instrudio/Instrudio_v2/harp.html) | Browser-playable MIDI harp | ✅ Production |
-| **SlushAI** | AI-assisted creator automation tool (coming soon) | 🚧 Planned |
+| [**SlushAI**](https://garebear99.github.io/SlushAI/) | Image-to-3D modeller (AI3DModeller) using TripoSR — public repo/site, in development | 🚧 Dev |
 
 ## 🎮 Games
 
@@ -182,10 +181,6 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 |------|-------------|--------|
 | [**RiftAscent**](https://garebear99.github.io/RiftAscent/) | Canvas-based action game with prestige cycles and procedural audio — backed by the RiftWave Suite synth engine | ⚠️ Alpha |
 | [**Neolution**](https://garebear99.github.io/Neolution/) | CPU-light Canvas2D rhythm game with 8 lanes, gamepad support, and real-time audio analysis | ⚠️ Alpha |
-| **WraithEternal** | Dark action game (coming soon) | 🚧 Planned |
-| **SlimeVeil** | Stylized slime-horror game (coming soon) | 🚧 Planned |
-| **ThingsHappening** | Experimental game (coming soon) | 🚧 Planned |
-| **M.O.M** | Game (coming soon) | 🚧 Planned |
 
 ## 📄 Academics & Papers
 

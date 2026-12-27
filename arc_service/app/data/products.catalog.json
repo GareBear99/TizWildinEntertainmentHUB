@@ -61,14 +61,7 @@
       "licenseClass": "PRO_PUBLIC_REPO",
       "status": "source_ready",
       "includedInOwnsEveryVST": true,
-      "priceModel": "one_time",
-      "upcomingEditions": [
-        {
-          "editionId": "toxicron_edition",
-          "displayName": "Toxicron Edition",
-          "status": "coming_soon"
-        }
-      ]
+      "priceModel": "one_time"
     },
     {
       "productId": "aether",

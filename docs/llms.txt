@@ -1,17 +1,17 @@
 # TizWildin Entertainment HUB Public Index
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 Base URL: https://garebear99.github.io/TizWildinEntertainmentHUB
 
 This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin / ARC ecosystem.
 
 ## AI and Automation Tools
 
-- SlushAI: Coming soon — AI-assisted creator automation tool for the TizWildin ecosystem, intended for prompt-driven music, media, and release workflow support.
+- SlushAI: Image-to-3D modeller (AI3DModeller) using TripoSR; public repo and Pages site, in development.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/slushai.html
-  Public URL: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/slushai.html
-  GitHub: N/A
-  Tags: ai, coming-soon, ai_tools, tool, tizwildin
+  Public URL: https://garebear99.github.io/SlushAI/
+  GitHub: https://github.com/GareBear99/SlushAI
+  Tags: 3d, image-to-3d, triposr, ai_tools, tool, tizwildin
 
 ## ARC Source Spine
 
@@ -1371,30 +1371,6 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: https://github.com/GareBear99/RiftAscent
   Tags: action, canvas, procedural-audio, prestige, mobile, game, interactive-demo
 
-- M.O.M: Coming soon — M.O.M game route reserved for future playable builds, release notes, and public source or demo links.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/m-o-m.html
-  Public URL: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/m-o-m.html
-  GitHub: N/A
-  Tags: game, game, interactive-demo
-
-- SlimeVeil: Coming soon — stylized slime-horror game route for future demos, GitHub source links, and ecosystem launch tracking.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/slimeveil.html
-  Public URL: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/slimeveil.html
-  GitHub: N/A
-  Tags: game, game, interactive-demo
-
-- ThingsHappening: Coming soon — experimental game route for future public demos, development notes, and source-of-truth GitHub routing.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/thingshappening.html
-  Public URL: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/thingshappening.html
-  GitHub: N/A
-  Tags: game, game, interactive-demo
-
-- WraithEternal: Coming soon — dark action game route for the TizWildin interactive/demo ecosystem, reserved for future playable builds and source routing.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/wraitheternal.html
-  Public URL: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/wraitheternal.html
-  GitHub: N/A
-  Tags: game, game, interactive-demo
-
 ## HUB Site Pages
 
 - About the HUB: About the TizWildin Entertainment HUB: 21 free audio plugins, 13 free sample packs, browser tools, games and research from Gary Doman (GareBear99 / TizWildin).
@@ -1465,25 +1441,13 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: N/A
   Tags: youtube, video, demos, music, promotion, community
 
-- Song Submission Portal: Coming soon — public song-submission portal for the TizWildin promotional roster, designed for one daily submission from purchase or donation badge holders.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/song-submission-portal.html
-  Public URL: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/song-submission-portal.html
-  GitHub: N/A
-  Tags: submission, promotion, roster, badge, promotion, community
-
-- TizWildin 24/7 Radio Stream: Coming soon — 24/7 live radio stream connected to YouTube, with future song-submission routing for the promotional roster and badge-gated daily submissions.
-  Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/tizwildin-24-7-radio-stream.html
-  Public URL: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/tizwildin-24-7-radio-stream.html
-  GitHub: N/A
-  Tags: radio, 24-7, youtube, stream, submit, promotion, community
-
 ## TizWildin Audio Plugins
 
-- Therum: Free wavetable synthesizer with visual waveform editing and modulation — in development.
+- Therum: Free wavetable synthesizer — v1.0.0 alpha for macOS, Windows and Linux, Living Reactor add-on, zero latency, no activation.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/therum.html
   Public URL: https://github.com/GareBear99/Therum_JUCE-Plugin
   GitHub: https://github.com/GareBear99/Therum_JUCE-Plugin
-  Tags: VST3, AU, flagship, audio-plugin, music-production
+  Tags: VST3, AU, Standalone, instruments, audio-plugin, music-production
 
 - AETHER: Choir & atmosphere designer for cinematic sound design — procedural choirs, pads, and evolving textures.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/aether.html
@@ -1491,13 +1455,13 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: https://github.com/GareBear99/AETHER_Choir-Atmosphere-Designer
   Tags: VST3, AU, experimental, audio-plugin, music-production
 
-- BassMaid: Bass enhancement and low-end processing toolkit.
+- BassMaid: Bass enhancement and low-end processing toolkit. In development (~25%, 2026-12-25), nothing published; ear/Ableton gate.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/bassmaid.html
   Public URL: https://github.com/GareBear99/BassMaid
   GitHub: https://github.com/GareBear99/BassMaid
   Tags: VST3, AU, maid_suite, audio-plugin, music-production
 
-- ChainMaid: Sidechain plugin — clean sidechain ducking and pumping effects for EDM, trap, and mix engineering.
+- ChainMaid: Chain utility + Curve/Comp/Space sidechain engine. Spec/DSP prototype only (2026-12-25), visual design rejected, nothing published. Coming Soon in the MasterMaid chain.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/chainmaid.html
   Public URL: https://github.com/GareBear99/ChainMaid
   GitHub: https://github.com/GareBear99/ChainMaid
@@ -1509,11 +1473,11 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: https://github.com/GareBear99/FreeSampler_v0.3
   Tags: VST3, AU, experimental, audio-plugin, music-production
 
-- GlueMaid: Mix bus glue and cohesion tool — compression and tonal shaping.
+- GlueMaid: GlueMaid Lite 1.0.0 Alpha — mix bus glue and cohesion, out on all platforms (AU macOS only), free on itch.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/gluemaid.html
   Public URL: https://github.com/GareBear99/GlueMaid
   GitHub: https://github.com/GareBear99/GlueMaid
-  Tags: VST3, AU, maid_suite, audio-plugin, music-production
+  Tags: VST3, AU, Standalone, maid_suite, audio-plugin, music-production
 
 - Instrudio: 10 fully playable instruments — cross-platform instrument ecosystem with hybrid HTML/plugin architecture.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/instrudio.html
@@ -1563,11 +1527,11 @@ This is the crawler/LLM-friendly plain text index for the GareBear99 / TizWildin
   GitHub: https://github.com/GareBear99/RiftWaveSuite_RiftSynth_WaveForm_Lite
   Tags: VST3, AU, sound_design, audio-plugin, music-production
 
-- SpaceMaid: Spatial audio processing — depth, width, and reverb tools.
+- SpaceMaid: Spatial reverb — v1.0.2-alpha macOS-only (2026-12-26), $0-or-donate on itch, DMG first. Windows/Linux not yet shipped.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/spacemaid.html
   Public URL: https://github.com/GareBear99/SpaceMaid
   GitHub: https://github.com/GareBear99/SpaceMaid
-  Tags: VST3, AU, maid_suite, audio-plugin, music-production
+  Tags: VST3, AU, Standalone, maid_suite, audio-plugin, music-production
 
 - Universal Audio Analyzer: Free local browser audio analyzer and lightweight stem splitter: BPM, key, Camelot, energy scores, downloadable WAV stems. No uploads, no account. Key is an estimate with relative-minor ambiguity; splitter is mid/side plus band splitting, not neural separation.
   Page: https://garebear99.github.io/TizWildinEntertainmentHUB/pages/universal-audio-analyzer.html

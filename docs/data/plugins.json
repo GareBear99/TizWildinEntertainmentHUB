@@ -286,7 +286,7 @@
       "description": "Free wavetable synthesizer — v1.0.0 alpha for macOS, Windows and Linux, Living Reactor add-on, zero latency, no activation.",
       "category": "instruments",
       "repo": "Therum_JUCE-Plugin",
-      "stars": 5,
+      "stars": 6,
       "license": "FREE",
       "formats": [
         "VST3",
@@ -294,7 +294,8 @@
         "Standalone"
       ],
       "status": "alpha",
-      "releaseUrl": "https://github.com/GareBear99/Therum_JUCE-Plugin/releases/tag/v1.0.0"
+      "releaseUrl": "https://github.com/GareBear99/Therum_JUCE-Plugin/releases/tag/v1.0.0",
+      "image": "assets/plugins/therum.png"
     },
     {
       "id": "universal-audio-analyzer",
