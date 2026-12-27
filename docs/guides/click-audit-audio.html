@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Click Audit: Finding Discontinuities in Audio Before Your Listeners Do | TizWildin Entertainment HUB</title>
+<meta name="description" content="A practical click-audit method for samples, loops, and masters: waveform inspection, derivative checks, loop-point testing, and fixing clicks without dulling the sound.">
+<meta name="author" content="Gary Doman">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><div class="brand">TizWildin Entertainment HUB</div><nav aria-label="Main"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="../index.html">🎛️ HUB Catalog</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav></header>
+<main>
+<article>
+<h1>The Click Audit: Finding Discontinuities in Audio Before Your Listeners Do</h1>
+<p class="byline">By Gary Doman &middot; December 27, 2026</p>
+<p>A click is the smallest possible audio defect and one of the most damaging. A single discontinuity lasting a fraction of a millisecond can make a sample pack feel amateur, a loop unusable, and a master unfit for release, because human hearing is exquisitely sensitive to sudden changes that have no musical cause. The good news is that clicks are findable with method rather than luck. This guide describes a click audit: a repeatable pass over a file that combines listening, waveform inspection, and simple measurement, so defects are caught by you instead of by the first customer who loads your loop into a sampler.</p>
+<h2>What a click actually is</h2>
+<p>Sound is a continuously varying pressure, and a digital recording is a sequence of numbers approximating that variation. A click occurs when consecutive numbers jump by an amount the original sound never produced: an edit splices two waveforms at mismatched levels, a loop point wraps from a high value to a low one, a processing stage introduces a discontinuity, or a sample simply starts or ends away from zero. The ear hears that vertical step as a tick because it contains energy across the whole spectrum for an instant, like a tiny drum hit hiding inside your material.</p>
+<p>Clicks hide best in loud, busy material and reveal themselves in quiet tails, reverb decays, and loop repetitions. A loop is the strictest test of all, because a discontinuity at the wrap point repeats every cycle and the ear locks onto rhythmic defects quickly. Any file intended to loop — a drum break, a pad texture, a sample-pack construction kit — deserves to be auditioned looped for at least thirty seconds at a level slightly louder than comfortable, on headphones, before it ships.</p>
+<h2>Listening protocol that actually catches them</h2>
+<p>Audit in passes with different tools. First, listen on headphones at moderate level with the file soloed, marking timestamps of anything suspicious without stopping to fix; stopping breaks your concentration and you will miss the next one. Second, listen to the same file with heavy compression or a limiter raising the quiet parts, because clicks in decays become obvious when the tail is lifted. Third, loop the file or its sections and listen for periodicity. A defect that repeats metronomically is structural, while a random tick may be an edit or a processing artefact, and the distinction guides the repair.</p>
+<p>Fatigue is the enemy of the audit. After twenty minutes of hunting ticks, everything sounds like a tick. Work in short sessions, take silence breaks, and audit important files on a different day from the day you made them. Fresh ears are not a metaphor; adaptation genuinely raises your detection threshold for the material you have been staring at. Studios schedule quality control separately from creation for exactly this reason, and a one-person operation can steal the same advantage with a calendar.</p>
+<h2>Measuring discontinuities</h2>
+<p>Measurement backs up listening. The simplest detector looks at the difference between consecutive samples — the derivative of the waveform — and flags places where that difference is far larger than the surrounding material justifies. A snare transient legitimately produces large differences, so raw thresholds false-alarm on drums, but on sustained tones, pads, vocals, and tails, an isolated derivative spike is a click until proven otherwise. Plotting the derivative or using an editor&#x27;s spectral view makes these spikes visible as vertical lines, and you can audition each flagged point in isolation to confirm it.</p>
+<p>Check the boundaries explicitly. Zoom into the first and last few milliseconds of every file: a healthy sample begins and ends at or very near zero, or fades there over a millisecond or two. Check edit points the same way, and check loop points by examining the samples immediately before the end and after the start as if they were consecutive, because in playback they are. Many click problems are really boundary problems wearing a disguise, and boundary problems have clean, permanent fixes.</p>
+<h2>Fixing clicks without dulling the sound</h2>
+<p>The repair hierarchy starts with the least invasive option. A micro-fade of one to five milliseconds at a boundary removes most start and end clicks inaudibly. A mismatched edit often heals with a short crossfade centred on the splice. An isolated click inside sustained material can be interpolated: replace the offending samples with a smooth curve between their neighbours, which the ear accepts completely when the gap is a millisecond or less. Dedicated de-click tools automate this search, but audition their results, because aggressive settings soften drum transients and consonants that were never defects.</p>
+<p>After repairing, re-audit the whole file, not just the repaired spots. Processing that introduced one discontinuity may have introduced several, and a heavier mastering pass can reintroduce clicks that a lighter pass avoided — a known failure mode when saturation or limiting is pushed harder on already-approved material. The rule that protects releases is simple: the exact file you ship is the exact file you audited, after every stage of processing, in its final format. Audit the artefact, not the intention, and clicks stop reaching your listeners.</p>
+
+</article>
+<aside class="related"><h2>Related guides</h2><ul><li><a href="lucid-terminal-guide.html">Lucid Terminal Guide: A Workspace Built Around the Command Line</a></li><li><a href="gatorrent-legal-use.html">Gatorrent and Legal Torrent Use: Sharing What You Have the Right to Share</a></li><li><a href="mastering-guide.html">Mastering Your Own Music: Loudness, Translation, and Knowing When to Hire</a></li></ul>
+<p><a href="index.html">Browse all guides</a> &middot; <a href="../pages/about.html">About the author</a></p></aside>
+</main>
+<footer><nav aria-label="Footer"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav><p>Written by Gary Doman. &copy; 2026 Gary Doman. All rights reserved.</p></footer>
+</body>
+</html>

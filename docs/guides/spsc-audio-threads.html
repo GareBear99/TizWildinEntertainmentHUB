@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPSC Queues in Audio Software: Passing Messages Without Stalling the Sound | TizWildin Entertainment HUB</title>
+<meta name="description" content="How single-producer single-consumer queues let audio threads and interfaces exchange data safely, why locks are dangerous in callbacks, and how to size a ring buffer.">
+<meta name="author" content="Gary Doman">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><div class="brand">TizWildin Entertainment HUB</div><nav aria-label="Main"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="../index.html">🎛️ HUB Catalog</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav></header>
+<main>
+<article>
+<h1>SPSC Queues in Audio Software: Passing Messages Without Stalling the Sound</h1>
+<p class="byline">By Gary Doman &middot; December 27, 2026</p>
+<p>Every audio plugin lives in two worlds at once. The audio thread runs on a strict deadline, filling buffers of sound many times per second, and missing that deadline means a click, a dropout, or a ruined take. The interface thread draws windows, responds to mouse drags, and runs whenever the operating system feels like scheduling it. These two worlds must exchange information constantly — knob movements flowing in, meter values flowing out — without either one waiting on the other. The single-producer single-consumer queue, or SPSC queue, is the classic tool for that exchange, and understanding it explains a great deal about why well-built audio software feels solid.</p>
+<h2>Why locks are dangerous in an audio callback</h2>
+<p>The obvious way to share data between threads is a lock: one thread takes it, updates the shared value, and releases it while the other waits. On the audio thread, waiting is poison. If the interface thread holds the lock while drawing a complicated window, or while the operating system has paused it to do something else, the audio thread sits idle as its deadline approaches. The buffer goes unfilled, the listener hears a gap, and the failure appears random because it depends on timing nobody controls. Locks also invite priority inversion, where a low-priority thread holding a lock effectively blocks the highest-priority thread in the system.</p>
+<p>Allocation is equally forbidden in the callback. Asking the operating system for memory can take an unpredictable amount of time and can trigger locks inside the allocator itself. File access, logging, and network calls are worse. The rule for audio code is therefore severe: do a bounded amount of arithmetic on memory you already own, and finish. Everything else — loading samples, updating displays, saving state — must happen elsewhere and communicate through a mechanism that never makes the audio thread wait.</p>
+<h2>How an SPSC ring buffer works</h2>
+<p>An SPSC queue is a fixed-size circular buffer with two indices: a head written only by the producer and a tail written only by the consumer. Because each index has exactly one writer, no lock is needed to protect them. The producer writes a message into the next slot, then advances the head with a release store so the consumer sees the message contents before it sees the new head position. The consumer reads the head with an acquire load, processes every message up to that point, and advances the tail. Memory ordering instructions, not locks, provide the safety, and they cost nanoseconds rather than microseconds.</p>
+<p>The single-producer restriction is what makes this simplicity possible, and plugin architecture fits it naturally. Parameter changes from the interface form one stream into the audio thread. Meter and analysis data form one stream back out. When several sources must feed one queue, each gets its own queue or a prior stage merges them on a non-realtime thread. Designing around the restriction, instead of reaching for a general multi-producer queue with its compare-and-swap contention, keeps the realtime path as close to wait-free as practical engineering allows.</p>
+<h2>Sizing, overflow, and honest failure</h2>
+<p>A ring buffer must be large enough for the worst burst it will legitimately see. A user dragging a knob generates a stream of parameter events; a preset load may generate hundreds at once. Sizing for a few thousand small messages costs kilobytes of memory and removes overflow from normal operation entirely. What remains is deciding what overflow means when it somehow happens. For parameter events, dropping the oldest value is usually correct because only the newest position of a knob matters. For note events, dropping anything is audible, so the queue must be sized so it cannot fill, and an assertion in testing should prove the sizing assumption.</p>
+<p>Power-of-two capacities allow index wrapping with a cheap bitmask instead of division, a small optimisation that matters when code runs millions of times per second. Padding the head and tail indices onto separate cache lines prevents false sharing, where two threads writing different variables that happen to share a cache line force the hardware to bounce that line between cores. These details sound exotic until you profile a plugin that mysteriously burns CPU while doing almost nothing; then they become the difference between a tool that leaves headroom for music and one that eats a core to move a meter needle.</p>
+<h2>What this means for musicians</h2>
+<p>You do not need to write lock-free code to benefit from it, but you can recognise its presence. A plugin whose interface stays responsive under heavy load, whose meters move smoothly without causing dropouts, and whose automation remains sample-accurate at small buffer sizes is very likely built on disciplined thread communication. Conversely, crackling that appears only when you drag a window or open a preset browser is a symptom of an audio thread being made to wait on interface work.</p>
+<p>When you report a dropout bug, include your buffer size, sample rate, host, and what the interface was doing at the time. Those facts tell a developer which queue, lock, or allocation to suspect. And when you choose tools for live work, favour developers who talk plainly about realtime safety. The SPSC queue is invisible when it works, which is exactly the point: the best engineering in audio software is the kind you never hear.</p>
+
+</article>
+<aside class="related"><h2>Related guides</h2><ul><li><a href="click-audit-audio.html">The Click Audit: Finding Discontinuities in Audio Before Your Listeners Do</a></li><li><a href="lucid-terminal-guide.html">Lucid Terminal Guide: A Workspace Built Around the Command Line</a></li><li><a href="game-assets-guide.html">Game Asset Packs: Sprites, Tiles, and Previews That Tell the Truth</a></li></ul>
+<p><a href="index.html">Browse all guides</a> &middot; <a href="../pages/about.html">About the author</a></p></aside>
+</main>
+<footer><nav aria-label="Footer"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav><p>Written by Gary Doman. &copy; 2026 Gary Doman. All rights reserved.</p></footer>
+</body>
+</html>

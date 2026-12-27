@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autotune, Honestly: Pitch Correction, Creative Effects, and What Is Still Hard | TizWildin Entertainment HUB</title>
+<meta name="description" content="An honest guide to autotune: how pitch detection and correction work, natural versus hard-tuned settings, artefacts, latency, and the limits of current tools.">
+<meta name="author" content="Gary Doman">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><div class="brand">TizWildin Entertainment HUB</div><nav aria-label="Main"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="../index.html">🎛️ HUB Catalog</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav></header>
+<main>
+<article>
+<h1>Autotune, Honestly: Pitch Correction, Creative Effects, and What Is Still Hard</h1>
+<p class="byline">By Gary Doman &middot; December 27, 2026</p>
+<p>Few effects carry as much mythology as autotune. It is simultaneously accused of ruining music and credited with saving performances it never touched. The truth is engineering: pitch correction detects the fundamental frequency of a voice, compares it with a target note, and shifts the audio toward that target by a chosen amount at a chosen speed. Done gently, it is invisible repair. Done aggressively, it is the famous robotic step effect. This guide explains how the process works, how to use it musically, and where the technology genuinely struggles, so expectations stay attached to reality.</p>
+<h2>How pitch correction works</h2>
+<p>The first stage is detection: estimating the pitch of a singing voice many times per second. Voices are hard signals — breathy, vibrato-laden, full of consonants that have no pitch at all — and detection errors produce the warbles and octave jumps everyone recognises as bad autotune. The second stage is correction: pitch-shifting the audio toward the nearest allowed note in a chosen key and scale. Shifting must preserve timing and, ideally, the formants that make a voice sound like its owner rather than a chipmunk or a movie monster, which is why quality correction uses sophisticated resynthesis rather than simple playback-speed tricks.</p>
+<p>Two controls dominate the result. Retune speed decides how quickly correction pulls a note to target: slow speeds preserve natural slides and vibrato, fast speeds create the stepped, synthetic effect. Correction amount decides how far toward the target the pitch moves: partial correction nudges a slightly flat note into acceptable territory while keeping human variation, full correction pins every note to the grid. Most invisible work lives at moderate speed and partial amount. Most famous effect work lives at the extremes, on purpose.</p>
+<h2>Using it musically</h2>
+<p>Set the key and scale correctly before anything else. Correction to the wrong scale will confidently move good notes to wrong ones, and no amount of knob adjustment fixes a wrong map. If the song modulates or borrows chords outside the key, automate the scale or correct those phrases separately. Then listen to the dry vocal and decide what actually needs help. A singer who drifts flat on long notes needs different settings from a singer whose fast runs smear between pitches, and a blanket preset treats both badly.</p>
+<p>Correct in context, at matched loudness, and keep an uncorrected copy muted in the session. The goal for natural work is that nobody can tell, including you, a week later, without toggling. If consonants chirp, if vibrato sounds ironed, or if held notes feel lifeless, the correction is too fast or too complete for that voice. Back off until the artefact disappears, then a little further. Restraint is not a compromise here; it is the technique.</p>
+<h2>Artefacts and honest limits</h2>
+<p>Pitch correction struggles where detection struggles: whispering, growling, heavy rasp, overlapping harmonies, and recordings with loud backing music bleeding into the vocal microphone. It cannot invent a performance that was not sung, fix rhythm, or rescue a take whose emotion is wrong. Real-time correction adds a further constraint, because detection needs a window of audio to analyse, which introduces latency, and the resynthesis must keep up without glitching. Live autotune that sounds clean is a genuine engineering achievement, and tools that claim it should be judged on stage, at show volume, with a real singer.</p>
+<p>Development honesty matters here. Many independent autotune tools, including experimental ones from small developers, are works in progress whose interface may be polished long before the pitch engine is trustworthy. A beautiful window is not evidence of good correction. Judge by recordings: dry and processed pairs, difficult phrases, sustained notes with vibrato, and fast passages, all at matched loudness. If a developer publishes such tests and states plainly what still glitches, that candour is worth more than a feature list.</p>
+<h2>Ethics, credit, and the listener</h2>
+<p>Pitch correction is a studio tool like reverb or compression, and its ethics depend on context. A pop record is a constructed artefact and correction is part of its craft. A competition or examination that promises unassisted performance is a different contract. Artists decide what to disclose, and listeners decide what they value; the engineer&#x27;s job is to make the chosen result sound intentional. The hard-tuned effect, used openly as an instrument, has produced genuinely innovative records. The same processing used to deceive in a context that forbids it is a human decision, not a software feature.</p>
+<p>Learn the tool on your own voice or a willing collaborator&#x27;s, keep the unprocessed takes, and develop the ear to hear correction in other records without cynicism. Understanding how pitch is detected, shifted, and occasionally mangled makes you a better producer whether you end up loving the effect or avoiding it. Honesty about limits — yours and the software&#x27;s — is what turns a controversial effect into a reliable part of your craft.</p>
+
+</article>
+<aside class="related"><h2>Related guides</h2><ul><li><a href="catalina-builds.html">Catalina-Safe Plugin Builds: Shipping Audio Software for Older Macs</a></li><li><a href="arc-benchmarking.html">ARC Benchmarking: Measuring Audio Software Without Fooling Yourself</a></li><li><a href="spacemaid-tutorial.html">SpaceMaid Tutorial: Space, Crush, and Knowing When to Stop</a></li></ul>
+<p><a href="index.html">Browse all guides</a> &middot; <a href="../pages/about.html">About the author</a></p></aside>
+</main>
+<footer><nav aria-label="Footer"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav><p>Written by Gary Doman. &copy; 2026 Gary Doman. All rights reserved.</p></footer>
+</body>
+</html>

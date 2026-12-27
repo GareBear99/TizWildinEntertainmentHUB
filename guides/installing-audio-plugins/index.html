@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installing audio plugins on macOS, Windows and Linux — TizWildin Entertainment Guides</title>
+<meta name="description" content="VST3 and AU formats, plugin folders on each operating system, DAW rescan problems, and what unsigned alpha builds mean.">
+<link rel="canonical" href="https://garebear99.github.io/guides/installing-audio-plugins/">
+<link rel="stylesheet" href="../../site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5584590642779290" crossorigin="anonymous"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<div class="brand"><a class="logo" href="../../index.html#screen-homepage">TizWildin Entertainment</a><span>Audio plugins, guides, games &amp; software by Gary Doman</span></div>
+<nav class="main" aria-label="Main">
+<a href="https://garebear99.github.io/TizWildinEntertainmentHUB/">Plugins</a>
+<a href="../../guides/">Guides</a>
+<a href="../../#papers">Papers</a>
+<a href="https://garebearproductionz.itch.io/">Games &amp; Packs</a>
+<a href="../../pages/about.html">About</a>
+<a href="../../pages/contact.html">Contact</a>
+<a href="../../pages/privacy-policy.html">Privacy</a>
+</nav></div></header>
+<main class="wrap">
+
+<h1>Installing audio plugins on macOS, Windows and Linux</h1>
+<p class="byline">By Gary Doman · 27 December 2026 · Setup</p>
+<p class="lede">Most plugin problems are not plugin problems. They are format problems, folder problems, or a DAW that has not rescanned since the files arrived. This guide covers the standard installation paths for TizWildin plugins and, because the conventions are universal, for almost any other developer's plugins as well.</p>
+
+<h2>Formats: VST3 and AU</h2>
+<p>Two formats cover nearly every modern setup. <strong>VST3</strong> is Steinberg's format and runs on macOS, Windows and Linux; it is the safe default everywhere. <strong>AU (Audio Units)</strong> is Apple's format and runs only on macOS, where Logic Pro requires it and other DAWs accept it. If your DAW offers both, install the VST3 unless you use Logic. Avoid installing every format a bundle offers just because it is there: duplicate entries in the plugin menu, in two formats, invite the day a project recalls the wrong one.</p>
+
+<h2>Where plugin files belong</h2>
+<table>
+<tr><th>System</th><th>VST3 folder</th><th>AU folder</th></tr>
+<tr><td>macOS</td><td><code>/Library/Audio/Plug-Ins/VST3</code></td><td><code>/Library/Audio/Plug-Ins/Components</code></td></tr>
+<tr><td>Windows</td><td><code>C:\Program Files\Common Files\VST3</code></td><td>—</td></tr>
+<tr><td>Linux</td><td><code>~/.vst3</code> or <code>/usr/lib/vst3</code></td><td>—</td></tr>
+</table>
+<p>Installers put files in these locations for you. When a plugin arrives as a loose file in a zip, copy it to the matching folder yourself — on macOS and Windows you will need administrator permission, which is normal. A plugin sitting in your Downloads folder is invisible to your DAW no matter how many times you restart it.</p>
+
+<h2>Make the DAW look again</h2>
+<p>DAWs scan for plugins at startup and cache the results. A newly installed plugin usually appears after a restart; if it does not, find the rescan command in your DAW's plugin preferences and run a full rescan. Some DAWs keep a blocklist of plugins that crashed during a previous scan and silently skip them forever after — if a plugin you trust never appears, check that list and clear the entry before rescanning. On macOS, Logic additionally validates Audio Units on first scan, which can take a minute and should not be interrupted.</p>
+
+<h2>Unsigned and alpha builds</h2>
+<p>Apple's notarization and Microsoft's code signing are paid developer programmes, and small independent developers — TizWildin included — sometimes ship alpha builds without them. The practical consequence: macOS may refuse to open an unsigned plugin or installer on first launch, and Windows may show a SmartScreen warning. On macOS, the standard route is to right-click the installer and choose Open, or to approve it under Privacy &amp; Security settings after the first blocked attempt. Only do this for software from a source you trust, downloaded from the developer's own site — which is why every TizWildin download is served from the official catalogue pages. An alpha label also means what it says: expect rough edges, keep the previous version's installer, and do not debut an alpha in a paid session.</p>
+
+<h2>Older machines</h2>
+<p>TizWildin plugins are tested on older hardware, including Intel Macs running macOS Catalina, because a studio computer is often the last machine in the building to be replaced. When a release states a minimum system version, believe it: a plugin built for a newer system may install without complaint and then fail to load, which is far more confusing than an installer that refuses up front. Check the release notes for your exact system before downloading.</p>
+
+<h2>Troubleshooting, in order</h2>
+<ol>
+<li>Confirm the format matches your DAW (VST3 almost everywhere; AU for Logic).</li>
+<li>Confirm the file is in the system plugin folder, not Downloads.</li>
+<li>Restart the DAW, then run a full rescan from plugin preferences.</li>
+<li>Check the DAW's blocklist or failed-validation list and clear stale entries.</li>
+<li>On macOS, check Privacy &amp; Security for a blocked unsigned component.</li>
+<li>Still stuck: report it with your system, DAW and plugin versions — that combination is what makes a bug reproducible.</li>
+</ol>
+
+<div class="callout"><h3 style="margin-top:0">Checklist</h3>
+<ul>
+<li>Right format, right folder, DAW rescanned</li>
+<li>Unsigned-build warnings approved only for trusted sources</li>
+<li>Minimum system version checked against your machine</li>
+<li>Previous version kept until the new one survives a real session</li>
+</ul></div>
+<p>Downloads and per-release system requirements are in the <a href="https://garebear99.github.io/TizWildinEntertainmentHUB/">TizWildin catalogue</a>.</p>
+
+<p><a href="../../guides/">← All guides</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<nav aria-label="Footer">
+<a href="../../index.html#screen-homepage">🏠 Homepage</a><a href="../../index.html">🎛️ HUB Catalog</a>
+<a href="https://garebear99.github.io/TizWildinEntertainmentHUB/">Plugins</a>
+<a href="../../guides/">Guides</a>
+<a href="../../pages/about.html">About</a>
+<a href="../../pages/contact.html">Contact</a>
+<a href="../../pages/privacy-policy.html">Privacy Policy</a>
+<a href="https://github.com/GareBear99">GitHub</a>
+</nav>
+<p>TizWildin Entertainment is an independent studio by Gary Doman, Williams Lake, BC, Canada.</p>
+<p>&copy; 2026 Gary Doman</p>
+</div></footer>
+</body></html>

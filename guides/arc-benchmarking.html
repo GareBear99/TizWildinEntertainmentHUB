@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARC Benchmarking: Measuring Audio Software Without Fooling Yourself | TizWildin Entertainment HUB</title>
+<meta name="description" content="How to benchmark audio plugins and engines honestly: test signals, CPU measurement, null tests, repeatability, and reporting results others can reproduce.">
+<meta name="author" content="Gary Doman">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><div class="brand">TizWildin Entertainment HUB</div><nav aria-label="Main"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="../index.html">🎛️ HUB Catalog</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav></header>
+<main>
+<article>
+<h1>ARC Benchmarking: Measuring Audio Software Without Fooling Yourself</h1>
+<p class="byline">By Gary Doman &middot; December 27, 2026</p>
+<p>Benchmarks are where audio software marketing goes to be believed or exposed. A claim that a plugin is fast, transparent, or bit-identical to another version means nothing without a method someone else can repeat. This guide describes a benchmarking discipline in the spirit of the ARC audio bench work: define the question, choose test signals that can actually answer it, measure with tools that do not disturb the result, and publish enough detail that a sceptic can reproduce your numbers. The goal is not impressive figures. The goal is figures that survive scrutiny.</p>
+<h2>Start with a question that can fail</h2>
+<p>A useful benchmark is a hypothesis with a failure condition. This build uses less CPU than the last at the same settings. This processing change is inaudible, meaning the output nulls against the previous version. This effect adds no latency. Each claim suggests its own test and its own way to be proven wrong. Vague goals like measuring performance produce vague numbers that can be arranged to support any conclusion, which is how benchmarketing happens. Write the question down before running anything, including what result would make you change your mind.</p>
+<p>Separate the kinds of measurement. CPU load, latency, aliasing, noise floor, and subjective quality are different axes, and excellence on one says nothing about the others. A plugin can be astonishingly efficient and sound poor, or sound glorious and melt a laptop. Reporting axes separately, with methods for each, lets users weight what matters for their work instead of swallowing a single score whose weighting was chosen to flatter the product.</p>
+<h2>Test signals and null tests</h2>
+<p>Choose signals that expose the behaviour under test. Sine sweeps reveal frequency response and aliasing products. Impulses reveal latency and filter ringing. Pink noise exercises broadband behaviour. Real music reveals whether any of it matters, but music alone is a poor measurement signal because its complexity hides causes. A serious bench uses synthetic signals to find mechanisms and musical material to judge significance, in that order.</p>
+<p>The null test is the most underused tool in audio. Render the same material through two versions or settings, align the results sample-accurately, invert one, and sum them. Silence means identical output, whatever anyone&#x27;s ears claimed. A residue means difference, and listening to the residue alone, amplified, tells you exactly what changed. Null tests settle arguments about whether a code refactor altered the sound, whether a bypass is truly clean, and whether a claimed improvement exists outside the imagination. Every serious release process should include them.</p>
+<h2>Measuring CPU without disturbing it</h2>
+<p>CPU measurement is easily corrupted. Other applications, thermal throttling, background indexing, and even the act of watching a meter can move results. Measure on a quiet machine, repeat runs, report medians rather than best cases, and state buffer size and sample rate, because both change the load profile completely. A plugin that is efficient at large buffers may be inefficient at small ones if its per-block overhead is high, and live performers live at small buffers. Report the conditions or the number is theatre.</p>
+<p>Instance counts need the same care. Claiming hundreds of instances means little if each instance was processing silence, since many algorithms cost less on silent input, or if denormal numbers were allowed to slow some paths and not others. Feed instances realistic material, enable the features users actually enable, and count until dropouts, not until a meter looks scary. The honest figure is the one a customer can reproduce in a session, and customers reproduce figures with enthusiasm when they feel misled.</p>
+<h2>Publishing results people can trust</h2>
+<p>A trustworthy benchmark report includes the machine, operating system, host and version, sample rate, buffer size, test signals, settings, number of repetitions, and the raw results, not just a summary. It states what was not measured. It distinguishes measured facts from estimates in plain language. When a later version changes the numbers, the report is updated rather than quietly replaced, so progress and regressions are both visible. This is slower than publishing a bar chart, and it is the only version worth believing.</p>
+<p>Apply the same standard to other people&#x27;s benchmarks before repeating them. Ask what signal, what settings, what machine, and whether the test could have failed. Developers who welcome those questions are telling you something about their engineering culture that no specification sheet conveys. Measurement discipline is a character trait expressed in numbers, and in audio, where ears are suggestible and marketing is loud, it is the closest thing to ground truth the field possesses.</p>
+
+</article>
+<aside class="related"><h2>Related guides</h2><ul><li><a href="itch-packs-guide.html">Selling Asset and Sample Packs on itch.io: Listings That Convert Honestly</a></li><li><a href="nco-plain-guide.html">NCO in Plain Language: Streaming Matrices, Shells, and an Open Problem</a></li><li><a href="freeeq8-tutorial.html">FreeEQ8 Tutorial: Eight Bands, Flat Start, Decisions You Can Defend</a></li></ul>
+<p><a href="index.html">Browse all guides</a> &middot; <a href="../pages/about.html">About the author</a></p></aside>
+</main>
+<footer><nav aria-label="Footer"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav><p>Written by Gary Doman. &copy; 2026 Gary Doman. All rights reserved.</p></footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalina-Safe Plugin Builds: Shipping Audio Software for Older Macs | TizWildin Entertainment HUB</title>
+<meta name="description" content="Why Catalina compatibility still matters, hardened runtime and notarisation basics, universal versus Intel builds, testing on old hardware, and honest installer notes.">
+<meta name="author" content="Gary Doman">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><div class="brand">TizWildin Entertainment HUB</div><nav aria-label="Main"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="../index.html">🎛️ HUB Catalog</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav></header>
+<main>
+<article>
+<h1>Catalina-Safe Plugin Builds: Shipping Audio Software for Older Macs</h1>
+<p class="byline">By Gary Doman &middot; December 27, 2026</p>
+<p>macOS Catalina, version 10.15, is years old, and a surprising number of working studios still run it. Audio hardware, beloved plugins, and stable sessions create powerful inertia: a machine that records reliably every day is not upgraded on a whim. Developers who want those musicians as customers must build for the oldest system they claim to support, and prove it. This guide explains what Catalina-safe building involves, from compiler deployment targets to code signing, and how to communicate support limits honestly instead of discovering them in a one-star review.</p>
+<h2>Deployment targets and SDK discipline</h2>
+<p>Every macOS binary declares a minimum system version, set at build time by the deployment target. Build with a target newer than Catalina and the resulting plugin simply refuses to load on Catalina, whatever your website claims. Building with an older target while using a newer SDK requires care: newer APIs must be guarded by availability checks, or the plugin will crash on the old system when it reaches for a function that does not exist there. Compilers warn about some of this, but only testing on the actual old system catches the rest.</p>
+<p>Language and library choices echo the same constraint. Newer C++ standard library features may require a newer runtime than Catalina provides. Third-party dependencies must themselves support the target, all the way down. A single dependency that quietly raised its minimum version can break your compatibility promise, which is why professional release processes record exact dependency versions and rebuild from a clean environment rather than trusting a developer machine that has accumulated years of local state.</p>
+<h2>Signing, notarisation, and Gatekeeper</h2>
+<p>Since Catalina, macOS Gatekeeper expects distributed software to be signed with a Developer ID and notarised by Apple, meaning uploaded for automated malware checks and issued a ticket. Unsigned or unnotarised plugins trigger warnings or outright refusal, and while users can override some of these through system settings, every warning costs trust and support time. Small developers sometimes ship unsigned alpha builds and say so plainly; that honesty is acceptable for testers, but a paid release should be signed and notarised, full stop.</p>
+<p>Audio Units add their own validation through Apple&#x27;s auval tool, and hosts differ in strictness. A plugin that loads in one host and fails validation in another is a common Catalina-era headache, often traced to sandboxing, entitlements, or component registration details. Run validation on the oldest supported system, in the strictest host you can, and keep the output. When a user reports a load failure, that record lets you distinguish a genuine regression from a machine-specific problem in minutes instead of days.</p>
+<h2>Intel, Apple Silicon, and universal binaries</h2>
+<p>Catalina itself runs only on Intel Macs, since Apple Silicon arrived with the following release. Supporting Catalina therefore means shipping an Intel binary, while current Macs expect Apple Silicon code. A universal binary contains both architectures in one file and is the cleanest answer for a plugin spanning old and new machines, at the cost of larger downloads and double the testing surface. Each architecture slice must be tested, because compiler optimisations and library behaviour differ in ways that occasionally matter to digital signal processing code.</p>
+<p>Performance testing belongs on real old hardware, not just a virtual machine. A 2018 Intel Mac mini, for example, is a genuinely useful test bench: its processor, thermal limits, and integrated graphics resemble what many working musicians still use. If a plugin&#x27;s interface lags there or its processing spikes under a realistic session, that is the experience a meaningful slice of customers will have, and it should shape optimisation priorities more than benchmarks on the newest machine in the building.</p>
+<h2>Installers and honest communication</h2>
+<p>Package installers for the oldest system too. A disk image or installer built with tools that assume a newer macOS can fail before your plugin gets a chance to run. Test the full journey on Catalina: download, open, install, launch each host format, load the plugin, save and reopen a session. State supported systems, formats, and known limitations on the download page in plain language, including whether a build is an alpha, whether it is signed, and which platforms are not yet available. A macOS-only alpha labelled as such respects Windows users&#x27; time.</p>
+<p>Compatibility is a promise kept in public. Publish checksums so users can verify downloads, keep older versions available for sessions that depend on them, and note in release notes when support for an old system ends, with enough warning for studios to plan. Musicians keep machines for a decade; developers who honour that reality earn loyalty that no launch discount can purchase. Catalina-safe building is simply that honour, expressed in compiler flags and test benches.</p>
+
+</article>
+<aside class="related"><h2>Related guides</h2><ul><li><a href="arc-benchmarking.html">ARC Benchmarking: Measuring Audio Software Without Fooling Yourself</a></li><li><a href="itch-packs-guide.html">Selling Asset and Sample Packs on itch.io: Listings That Convert Honestly</a></li><li><a href="gluemaid-tutorial.html">GlueMaid Lite Tutorial: Gentle Bus Glue Without the Mystery</a></li></ul>
+<p><a href="index.html">Browse all guides</a> &middot; <a href="../pages/about.html">About the author</a></p></aside>
+</main>
+<footer><nav aria-label="Footer"><a href="../index.html#screen-homepage">🏠 Homepage</a><a href="index.html">Guides</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy</a></nav><p>Written by Gary Doman. &copy; 2026 Gary Doman. All rights reserved.</p></footer>
+</body>
+</html>
