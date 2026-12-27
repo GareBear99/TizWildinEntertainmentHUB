@@ -1,15 +1,8 @@
 {
   "categories": [
-    {
-      "id": "social",
-      "name": "Social & Community",
-      "icon": "🌐"
-    },
-    {
-      "id": "music",
-      "name": "Music & Releases",
-      "icon": "🎵"
-    }
+    { "id": "social", "name": "Social & Community", "icon": "🌐" },
+    { "id": "music", "name": "Music & Releases", "icon": "🎵" },
+    { "id": "coming_soon", "name": "Coming Soon", "icon": "🚧" }
   ],
   "promotionals": [
     {
@@ -18,12 +11,7 @@
       "description": "Community group for producers, plugin users, and TizWildin ecosystem supporters. Share tracks, get feedback, plugin updates.",
       "category": "social",
       "url": "https://www.facebook.com/share/g/1H1tLXiQvS/",
-      "tags": [
-        "facebook",
-        "community",
-        "producers",
-        "feedback"
-      ],
+      "tags": ["facebook", "community", "producers", "feedback"],
       "status": "active"
     },
     {
@@ -32,12 +20,7 @@
       "description": "Partnered promotional group. Creator is partnered with TizWildin Entertainment for cross-promotion, track submissions, and member routing. Members tracked from source-of-truth static site.",
       "category": "social",
       "url": "https://www.facebook.com/share/g/1Tw4c3gSNg/",
-      "tags": [
-        "facebook",
-        "partner",
-        "cross-promotion",
-        "network"
-      ],
+      "tags": ["facebook", "partner", "cross-promotion", "network"],
       "status": "active"
     },
     {
@@ -46,11 +29,7 @@
       "description": "Official page for TizWildin Entertainment updates, plugin releases, and media.",
       "category": "social",
       "url": "https://www.facebook.com/profile.php?id=61564485196765",
-      "tags": [
-        "facebook",
-        "official",
-        "updates"
-      ],
+      "tags": ["facebook", "official", "updates"],
       "status": "active"
     },
     {
@@ -59,12 +38,7 @@
       "description": "Original music, remixes, VIP mixes, experimental drops, and underground releases.",
       "category": "music",
       "url": "https://soundcloud.com/tizwildin",
-      "tags": [
-        "soundcloud",
-        "music",
-        "releases",
-        "remixes"
-      ],
+      "tags": ["soundcloud", "music", "releases", "remixes"],
       "status": "active"
     },
     {
@@ -73,12 +47,7 @@
       "description": "Music, visuals, demos, plugin walkthroughs, and releases.",
       "category": "music",
       "url": "https://www.youtube.com/@gfgfvmhj",
-      "tags": [
-        "youtube",
-        "video",
-        "demos",
-        "music"
-      ],
+      "tags": ["youtube", "video", "demos", "music"],
       "status": "active"
     },
     {
@@ -87,12 +56,26 @@
       "description": "Official monetized releases, distributed tracks, and catalog proof.",
       "category": "music",
       "url": "https://ffm.bio/no4km87",
-      "tags": [
-        "releases",
-        "distribution",
-        "catalog"
-      ],
+      "tags": ["releases", "distribution", "catalog"],
       "status": "active"
+    },
+    {
+      "id": "radio_stream",
+      "name": "TizWildin 24/7 Radio Stream",
+      "description": "Coming soon — 24/7 live radio stream connected to YouTube, with future song-submission routing for the promotional roster and badge-gated daily submissions.",
+      "category": "coming_soon",
+      "url": "",
+      "tags": ["radio", "24-7", "youtube", "stream", "submit"],
+      "status": "planned"
+    },
+    {
+      "id": "song_submission",
+      "name": "Song Submission Portal",
+      "description": "Coming soon — public song-submission portal for the TizWildin promotional roster, designed for one daily submission from purchase or donation badge holders.",
+      "category": "coming_soon",
+      "url": "",
+      "tags": ["submission", "promotion", "roster", "badge"],
+      "status": "planned"
     }
   ]
 }

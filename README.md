@@ -121,7 +121,7 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | Plugin | Description | Status |
 |--------|-------------|--------|
 | [**FreeEQ8**](https://github.com/GareBear99/FreeEQ8) | 8-band parametric EQ — dynamic EQ, linear phase, match EQ, M/S, spectrum analyzer | ✅ Production |
-| [**ProEQ8**](https://github.com/GareBear99/FreeEQ8) | Commercial 24-band parametric EQ — the pro companion to FreeEQ8. Checkout is not live. | ⚠️ Beta |
+| [**ProEQ8**](https://github.com/GareBear99/FreeEQ8) | Commercial 24-band parametric EQ — the pro companion to FreeEQ8. Checkout coming soon. | ⚠️ Beta |
 | [**FreeVox8**](https://github.com/GareBear99/FreeVox8) | Spectral vocoder, ghost-resynthesis, and dynamic masking plugin | ⚠️ Beta |
 
 ## 🎹 Instruments
@@ -142,7 +142,7 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 | [**MixMaid**](https://github.com/GareBear99/MixMaid) | Spectral balance and mix correction | ✅ Production |
 | [**MultiMaid**](https://github.com/GareBear99/MultiMaid) | Focused multiband dynamics, non-overlapping with the rest of the Maid suite | ⚠️ Beta |
 | [**MeterMaid**](https://github.com/GareBear99/MeterMaid) | ITU-R BS.1770-4 / EBU R128 mastering & metering suite with an octagonal target radar | ⚠️ Beta |
-| [**ChainMaid**](https://github.com/GareBear99/ChainMaid) | Chain utility + sidechain engine — prototype only, nothing published | 🚧 Dev |
+| [**ChainMaid**](https://github.com/GareBear99/ChainMaid) | Chain utility + sidechain engine — prototype only, nothing published; Coming Soon in the MasterMaid chain | 🚧 Dev |
 
 ## 🔊 Sound Design
 
@@ -181,6 +181,10 @@ The HUB is its own **TizWildinEntertainment product** — a **VST3/AU plugin + S
 |------|-------------|--------|
 | [**RiftAscent**](https://garebear99.github.io/RiftAscent/) | Canvas-based action game with prestige cycles and procedural audio — backed by the RiftWave Suite synth engine | ⚠️ Alpha |
 | [**Neolution**](https://garebear99.github.io/Neolution/) | CPU-light Canvas2D rhythm game with 8 lanes, gamepad support, and real-time audio analysis | ⚠️ Alpha |
+| **WraithEternal** | Dark action game (coming soon) | 🚧 Planned |
+| **SlimeVeil** | Stylized slime-horror game (coming soon) | 🚧 Planned |
+| **ThingsHappening** | Experimental game (coming soon) | 🚧 Planned |
+| **M.O.M** | Game (coming soon) | 🚧 Planned |
 
 ## 📄 Academics & Papers
 

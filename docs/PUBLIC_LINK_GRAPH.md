@@ -6,7 +6,7 @@ This file documents every static route generated for the TizWildinEntertainmentH
 
 ## Summary
 
-- Total indexed records: **270**
+- Total indexed records: **276**
 - Total clusters: **12**
 - Generator: `scripts/build_public_index.py`
 - Validator: `scripts/validate_public_index.py`
@@ -277,6 +277,10 @@ This file documents every static route generated for the TizWildinEntertainmentH
 |---|---|---|---|
 | [Neolution](pages/neolution.html) | Playable Game / Demo | https://github.com/GareBear99/Neolution | rhythm, canvas2d, gamepad, audio-analysis, 8-lane, game, interactive-demo |
 | [RiftAscent](pages/riftascent.html) | Playable Game / Demo | https://github.com/GareBear99/RiftAscent | action, canvas, procedural-audio, prestige, mobile, game, interactive-demo |
+| [M.O.M](pages/m-o-m.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/m-o-m.html | game, game, interactive-demo |
+| [SlimeVeil](pages/slimeveil.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/slimeveil.html | game, game, interactive-demo |
+| [ThingsHappening](pages/thingshappening.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/thingshappening.html | game, game, interactive-demo |
+| [WraithEternal](pages/wraitheternal.html) | Coming Soon Game | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/wraitheternal.html | game, game, interactive-demo |
 
 ### HUB Site Pages
 
@@ -298,6 +302,8 @@ This file documents every static route generated for the TizWildinEntertainmentH
 | [TizWildin / GareBearProductionz (Facebook Page)](pages/tizwildin-garebearproductionz-facebook-page.html) | Promotional Route | https://www.facebook.com/profile.php?id=61564485196765 | facebook, official, updates, promotion, community |
 | [TizWildin on SoundCloud](pages/tizwildin-on-soundcloud.html) | Promotional Route | https://soundcloud.com/tizwildin | soundcloud, music, releases, remixes, promotion, community |
 | [TizWildin YouTube](pages/tizwildin-youtube.html) | Promotional Route | https://www.youtube.com/@gfgfvmhj | youtube, video, demos, music, promotion, community |
+| [Song Submission Portal](pages/song-submission-portal.html) | Coming Soon Promotional Route | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/song-submission-portal.html | submission, promotion, roster, badge, promotion, community |
+| [TizWildin 24/7 Radio Stream](pages/tizwildin-24-7-radio-stream.html) | Coming Soon Promotional Route | https://garebear99.github.io/TizWildinEntertainmentHUB/pages/tizwildin-24-7-radio-stream.html | radio, 24-7, youtube, stream, submit, promotion, community |
 
 ### TizWildin Audio Plugins
 
